@@ -2,6 +2,13 @@
 
 ## Pick up here (next session)
 
+**Update (2026-11-21).** The weekly run of 2026-11-21 (data through 2026-11-20) has 6 Leads of 24, all QQQ, and no
+verdict changed. The forward record has 0 closed trades. QQQ fell 5.7% on Nov 20, which fired Bollinger and RSI(14);
+the research app logged a long stance for the Nov 23 open. The RSI(2)-at-close rule trade from Nov 17 is still open,
+at -7.4%. The research app has had a Review page since 2026-11-19. Its v2 spec went to the research chat today:
+`docs/REVIEW_PAGE_V2_2026-11-21.md`. The paragraph below is from 2026-11-18, before the perps were removed (it counts
+48 strategies; 24 remain).
+
 **Where it stands (2026-11-18).** The 2026-11-17 audit's fixes are in (`docs/CHANGES_2026-11-18.md`): the verdict is
 now Lead v3 (`backtester/lead_v3.py`): v2's tests on a development window fixed at 2010-01-01 to 2026-11-13, plus a
 forward record of trades signalled after it. The indicator studies use the same fixed window (method 3). Reports now
@@ -29,7 +36,6 @@ Open items:
   commits and pushes the results (`run_weekly.ps1`, log in `work\weekly_run.log`). If the export ever goes stale,
   check that log first. Since 2026-11-15 the task wakes the laptop from sleep (not from a shutdown); a timer wake
   has not yet been seen on this laptop (the System log showed only power-button and USB wakes).
-- Not verified: whether a Kalshi perp can be bought near the ETF close at 4:05 PM (no perp prices inspected).
 - `snapshots/` is on this machine only. It is inside `C:\Claude`, so the manual backup covers it.
 - Full audit of 2026-11-17: `docs/reviews/BACKTESTER_AUDIT_2026-11-17.md`. What is left, merged with the Codex review
   of 2026-11-14: `docs/reviews/APP_REVIEW_2026-11-18.md`, section 4. Top two (backtester): a settings-and-method
@@ -40,6 +46,19 @@ Open items:
 
 Next ideas (each a new registered version, never an edit): watch the forward record and the gap-up effect forward;
 a credit-spread split; a leveraged-ETF verdict once a loss limit is set; stops once intraday bars exist.
+
+## 2026-11-21: Review page v2 spec sent to the research chat
+- The user asked what the research app's Review tab should hold, with profit and finding edges as the focus, then
+  added "being presented information to establish thesis, a combination of these 3". The answer is
+  `docs/REVIEW_PAGE_V2_2026-11-21.md`. The user approved sending it ("Yes, send it").
+- The spec builds on the research app's Review page of 2026-11-19 (`thesis/review.py`, read here, not changed). Two
+  of its fixes come from reading that code:
+  - The exit level shown is today's 5-day average. The close that exits is the mean of the last 4 closes (642.49
+    against 646.34 after Nov 20).
+  - Session counts use business days, so Thanksgiving counts as a session.
+- Numbers in its example come from read-only checks of the research app's prices and this app's exports.
+- The 10 of 192 RSI(2) trades that reached -7.7% come from the 2026-11-21 trade list.
+- Nothing in either app's code changed.
 
 ## 2026-11-19: Kalshi and perpetuals removed (user decision)
 - User: "as for anything kalshi or perpetual information weve been tracking i want that gone ... no more tracking
