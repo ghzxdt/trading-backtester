@@ -1,10 +1,10 @@
 {
  "kind": "filter_tests",
  "schema": 1,
- "generated_at": "2026-11-18T07:08:30+00:00",
- "code": "43f0869",
- "data_fingerprint": "d09e16aa32e780ea",
- "report": "2026-11-18-070830-filter-tests.md",
+ "generated_at": "2026-11-29T20:09:50+00:00",
+ "code": "d3196f1",
+ "data_fingerprint": "9887aeffc84b3eb5",
+ "report": "2026-11-29-200950-filter-tests.md",
  "development": {
   "start": "2010-01-01",
   "end": "2026-11-13"
@@ -146,54 +146,54 @@
    "group_label": "gap up 0.5% or more",
    "group": 29,
    "rest": 75,
-   "diff": -0.01270335584465623,
+   "diff": -0.01270340344539932,
    "ci90": [
-    -0.025296626782290475,
-    -0.0024280525344051156
+    -0.025296637024994788,
+    -0.002428154664090505
    ],
    "p": 0.029797020297970205,
    "q": 0.1084891510848915,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 63,
-    "measured": 63,
-    "group": 17,
-    "rest": 46,
-    "group_mean": 0.01893776883603725,
-    "rest_mean": 0.012732849239960004,
-    "strategy_mean": 0.014407192623028472,
     "buckets": [
      {
       "label": "gap down more than 0.5%",
-      "trades": 16,
-      "mean_excess": 0.00861551880484851
+      "mean_excess": 0.00861551880484851,
+      "trades": 16
      },
      {
       "label": "within 0.5%",
-      "trades": 30,
-      "mean_excess": 0.014928758805352806
+      "mean_excess": 0.014928758805352806,
+      "trades": 30
      },
      {
       "label": "gap up 0.5% to 1.5%",
-      "trades": 13,
-      "mean_excess": 0.013665499987252779
+      "mean_excess": 0.013665499987252779,
+      "trades": 13
      },
      {
       "label": "gap up 1.5% or more",
-      "trades": 4,
-      "mean_excess": 0.0360726425945868
+      "mean_excess": 0.0360726425945868,
+      "trades": 4
      }
     ],
-    "status": "ok",
-    "quarters": 32,
-    "diff": 0.006204919596077246,
     "ci90": [
      -0.00799826579694762,
      0.020019927649892133
     ],
-    "p": 0.4567543245675432
+    "diff": 0.006204919596077246,
+    "group": 17,
+    "group_mean": 0.01893776883603725,
+    "measured": 63,
+    "p": 0.4567543245675432,
+    "quarters": 32,
+    "rest": 46,
+    "rest_mean": 0.012732849239960004,
+    "status": "ok",
+    "strategy_mean": 0.014407192623028472,
+    "trades": 63
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "spy_200d_trend",
@@ -205,33 +205,33 @@
    "group_label": "SPY below its 200-day average",
    "group": 30,
    "rest": 74,
-   "diff": -0.002667544458055079,
+   "diff": -0.0026675154838950756,
    "ci90": [
-    -0.016879598294746556,
-    0.00965697232455546
+    -0.0168795442950587,
+    0.00965695755115646
    ],
    "p": 0.7481251874812519,
    "q": 0.941905809419058,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 63,
-    "measured": 63,
-    "group": 38,
-    "rest": 25,
-    "group_mean": 0.021768175826561775,
-    "rest_mean": 0.0032184981536578427,
-    "strategy_mean": 0.014407192623028472,
     "buckets": [],
-    "status": "ok",
-    "quarters": 32,
-    "diff": 0.01854967767290393,
     "ci90": [
      0.0045227424415369925,
      0.0323342062988862
     ],
-    "p": 0.031996800319968
+    "diff": 0.01854967767290393,
+    "group": 38,
+    "group_mean": 0.021768175826561775,
+    "measured": 63,
+    "p": 0.031996800319968,
+    "quarters": 32,
+    "rest": 25,
+    "rest_mean": 0.0032184981536578427,
+    "status": "ok",
+    "strategy_mean": 0.014407192623028472,
+    "trades": 63
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_level",
@@ -243,54 +243,54 @@
    "group_label": "VIX 20 or higher",
    "group": 60,
    "rest": 44,
-   "diff": 0.001976953107786475,
+   "diff": 0.0019768942102148914,
    "ci90": [
-    -0.006031615071969373,
-    0.009337209881299768
+    -0.006031652238158297,
+    0.009337137747795887
    ],
    "p": 0.642935706429357,
    "q": 0.941905809419058,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 63,
-    "measured": 63,
-    "group": 42,
-    "rest": 21,
-    "group_mean": 0.0208827445344332,
-    "rest_mean": 0.0014560888002190164,
-    "strategy_mean": 0.014407192623028472,
     "buckets": [
      {
       "label": "VIX below 15",
-      "trades": 12,
-      "mean_excess": 9.459171289795817e-05
+      "mean_excess": 9.459171289795817e-05,
+      "trades": 12
      },
      {
       "label": "VIX 15-20",
-      "trades": 9,
-      "mean_excess": 0.003271418249980428
+      "mean_excess": 0.003271418249980428,
+      "trades": 9
      },
      {
       "label": "VIX 20-30",
-      "trades": 30,
-      "mean_excess": 0.019370556781151023
+      "mean_excess": 0.019370556781151023,
+      "trades": 30
      },
      {
       "label": "VIX 30 and up",
-      "trades": 12,
-      "mean_excess": 0.02466321391763863
+      "mean_excess": 0.02466321391763863,
+      "trades": 12
      }
     ],
-    "status": "ok",
-    "quarters": 32,
-    "diff": 0.019426655734214184,
     "ci90": [
      0.0076462246192076444,
      0.030231656897746356
     ],
-    "p": 0.010798920107989201
+    "diff": 0.019426655734214184,
+    "group": 42,
+    "group_mean": 0.0208827445344332,
+    "measured": 63,
+    "p": 0.010798920107989201,
+    "quarters": 32,
+    "rest": 21,
+    "rest_mean": 0.0014560888002190164,
+    "status": "ok",
+    "strategy_mean": 0.014407192623028472,
+    "trades": 63
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_term_structure",
@@ -302,10 +302,10 @@
    "group_label": "VIX above VIX3M",
    "group": 38,
    "rest": 66,
-   "diff": 0.003917476736138097,
+   "diff": 0.003917383151107735,
    "ci90": [
-    -0.0075852429489544695,
-    0.015072301235789442
+    -0.007585287213079507,
+    0.015072299346660305
    ],
    "p": 0.5475452454754525,
    "q": 0.941905809419058,
@@ -323,10 +323,10 @@
    "group_label": "a release within 5 sessions",
    "group": 51,
    "rest": 53,
-   "diff": -0.0011679322572554123,
+   "diff": -0.0011678643863408137,
    "ci90": [
-    -0.009698096579241014,
-    0.006339504991988916
+    -0.009698006779857736,
+    0.006339569646981353
    ],
    "p": 0.8115188481151885,
    "q": 0.941905809419058,
@@ -344,28 +344,28 @@
    "group_label": null,
    "group": null,
    "rest": null,
-   "diff": 0.004971486621817155,
+   "diff": 0.004971510663249009,
    "ci90": [
-    0.0009030101332600798,
-    0.008318135555367786
+    0.0009029979781192005,
+    0.008318182812665914
    ],
    "p": 0.025097490250974904,
    "q": 0.1084891510848915,
    "label": "Not shown beyond volatility",
    "holdout": {
-    "trades": 63,
-    "measured": 63,
-    "v2_mean_excess": 0.014407192623028472,
-    "mean_excess": 0.014044925918634788,
-    "status": "ok",
-    "quarters": 32,
     "ci90": [
      0.006724601616709925,
      0.021177006880219514
     ],
-    "p": 0.000999900009999
+    "mean_excess": 0.014044925918634788,
+    "measured": 63,
+    "p": 0.000999900009999,
+    "quarters": 32,
+    "status": "ok",
+    "trades": 63,
+    "v2_mean_excess": 0.014407192623028472
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "gap_at_next_open",
@@ -377,54 +377,54 @@
    "group_label": "gap up 0.5% or more",
    "group": 24,
    "rest": 75,
-   "diff": -0.014278411132381014,
+   "diff": -0.01427849706246969,
    "ci90": [
-    -0.03179749619160763,
-    -0.0019841273595247997
+    -0.031797595007532216,
+    -0.001984165568884928
    ],
    "p": 0.0287971202879712,
    "q": 0.1084891510848915,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 96,
-    "measured": 96,
-    "group": 25,
-    "rest": 71,
-    "group_mean": 0.003346814513102151,
-    "rest_mean": 0.005367029717624041,
-    "strategy_mean": 0.004840932008113132,
     "buckets": [
      {
       "label": "gap down more than 0.5%",
-      "trades": 11,
-      "mean_excess": 0.033089094710768624
+      "mean_excess": 0.033089094710768624,
+      "trades": 11
      },
      {
       "label": "within 0.5%",
-      "trades": 60,
-      "mean_excess": 0.0002846511355475335
+      "mean_excess": 0.0002846511355475335,
+      "trades": 60
      },
      {
       "label": "gap up 0.5% to 1.5%",
-      "trades": 21,
-      "mean_excess": 0.002888187170855001
+      "mean_excess": 0.002888187170855001,
+      "trades": 21
      },
      {
       "label": "gap up 1.5% or more",
-      "trades": 4,
-      "mean_excess": 0.005754608059899677
+      "mean_excess": 0.005754608059899677,
+      "trades": 4
      }
     ],
-    "status": "ok",
-    "quarters": 52,
-    "diff": -0.0020202152045218896,
     "ci90": [
      -0.01437252908869856,
      0.010509955488772933
     ],
-    "p": 0.8153184681531847
+    "diff": -0.0020202152045218896,
+    "group": 25,
+    "group_mean": 0.003346814513102151,
+    "measured": 96,
+    "p": 0.8153184681531847,
+    "quarters": 52,
+    "rest": 71,
+    "rest_mean": 0.005367029717624041,
+    "status": "ok",
+    "strategy_mean": 0.004840932008113132,
+    "trades": 96
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "spy_200d_trend",
@@ -436,33 +436,33 @@
    "group_label": "SPY below its 200-day average",
    "group": 29,
    "rest": 70,
-   "diff": -0.001949643666144681,
+   "diff": -0.0019496270006384138,
    "ci90": [
-    -0.018511424558701486,
-    0.01132601940009758
+    -0.018511405144829598,
+    0.011326034748216158
    ],
    "p": 0.9011098890110989,
    "q": 0.941905809419058,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 96,
-    "measured": 92,
-    "group": 47,
-    "rest": 45,
-    "group_mean": 0.0025517653605231423,
-    "rest_mean": 0.007507990456281784,
-    "strategy_mean": 0.004976005896492044,
     "buckets": [],
-    "status": "ok",
-    "quarters": 49,
-    "diff": -0.004956225095758642,
     "ci90": [
      -0.01383530884277816,
      0.003960021375224392
     ],
-    "p": 0.36876312368763126
+    "diff": -0.004956225095758642,
+    "group": 47,
+    "group_mean": 0.0025517653605231423,
+    "measured": 92,
+    "p": 0.36876312368763126,
+    "quarters": 49,
+    "rest": 45,
+    "rest_mean": 0.007507990456281784,
+    "status": "ok",
+    "strategy_mean": 0.004976005896492044,
+    "trades": 96
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_level",
@@ -474,54 +474,54 @@
    "group_label": "VIX 20 or higher",
    "group": 62,
    "rest": 37,
-   "diff": 0.002146303902688914,
+   "diff": 0.002146201927673834,
    "ci90": [
-    -0.006246871523897892,
-    0.00924106646606997
+    -0.006247068375937526,
+    0.009240896529344024
    ],
    "p": 0.6039396060393961,
    "q": 0.941905809419058,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 96,
-    "measured": 96,
-    "group": 66,
-    "rest": 30,
-    "group_mean": 0.006098369751092028,
-    "rest_mean": 0.0020745689735595634,
-    "strategy_mean": 0.004840932008113132,
     "buckets": [
      {
       "label": "VIX below 15",
-      "trades": 14,
-      "mean_excess": -0.0011080455041623876
+      "mean_excess": -0.0011080455041623876,
+      "trades": 14
      },
      {
       "label": "VIX 15-20",
-      "trades": 16,
-      "mean_excess": 0.00485935664156627
+      "mean_excess": 0.00485935664156627,
+      "trades": 16
      },
      {
       "label": "VIX 20-30",
-      "trades": 50,
-      "mean_excess": 0.006224943550301223
+      "mean_excess": 0.006224943550301223,
+      "trades": 50
      },
      {
       "label": "VIX 30 and up",
-      "trades": 16,
-      "mean_excess": 0.0057028266285632885
+      "mean_excess": 0.0057028266285632885,
+      "trades": 16
      }
     ],
-    "status": "ok",
-    "quarters": 52,
-    "diff": 0.004023800777532465,
     "ci90": [
      -0.002698657006433801,
      0.01095832100344134
     ],
-    "p": 0.32256774322567744
+    "diff": 0.004023800777532465,
+    "group": 66,
+    "group_mean": 0.006098369751092028,
+    "measured": 96,
+    "p": 0.32256774322567744,
+    "quarters": 52,
+    "rest": 30,
+    "rest_mean": 0.0020745689735595634,
+    "status": "ok",
+    "strategy_mean": 0.004840932008113132,
+    "trades": 96
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_term_structure",
@@ -533,10 +533,10 @@
    "group_label": "VIX above VIX3M",
    "group": 41,
    "rest": 58,
-   "diff": -1.1932834826687902e-06,
+   "diff": -1.240833298882596e-06,
    "ci90": [
-    -0.012262675063922214,
-    0.011165545947979036
+    -0.01226274184450889,
+    0.01116556107957482
    ],
    "p": 0.922107789221078,
    "q": 0.941905809419058,
@@ -554,10 +554,10 @@
    "group_label": "a release within 5 sessions",
    "group": 51,
    "rest": 48,
-   "diff": -0.009329738571917644,
+   "diff": -0.009329740202138684,
    "ci90": [
-    -0.018825326736956756,
-    -0.001003440926229924
+    -0.018825286098671387,
+    -0.0010034220881946863
    ],
    "p": 0.06079392060793921,
    "q": 0.18238176182381763,
@@ -575,28 +575,28 @@
    "group_label": null,
    "group": null,
    "rest": null,
-   "diff": 0.002382846488712756,
+   "diff": 0.0023828500324555983,
    "ci90": [
-    -0.0030541777942760624,
-    0.006621756706189781
+    -0.00305418411324371,
+    0.006621751118654718
    ],
    "p": 0.1987801219878012,
    "q": 0.4638202846382028,
    "label": "Not shown beyond volatility",
    "holdout": {
-    "trades": 96,
-    "measured": 96,
-    "v2_mean_excess": 0.004840932008113132,
-    "mean_excess": 0.004747084441158371,
-    "status": "ok",
-    "quarters": 52,
     "ci90": [
      0.00040212972306903546,
      0.009156232157298572
     ],
-    "p": 0.03519648035196481
+    "mean_excess": 0.004747084441158371,
+    "measured": 96,
+    "p": 0.03519648035196481,
+    "quarters": 52,
+    "status": "ok",
+    "trades": 96,
+    "v2_mean_excess": 0.004840932008113132
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "gap_at_next_open",
@@ -608,54 +608,54 @@
    "group_label": "gap up 0.5% or more",
    "group": 14,
    "rest": 12,
-   "diff": -0.027231785344195,
+   "diff": -0.027231873085487246,
    "ci90": [
-    -0.04961856189456387,
-    -0.0063566174579938965
+    -0.04961871739693096,
+    -0.006356710610691524
    ],
    "p": 0.030996900309969003,
    "q": 0.1084891510848915,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 23,
-    "measured": 23,
-    "group": 11,
-    "rest": 12,
-    "group_mean": 0.023773471491929047,
-    "rest_mean": 0.023008314759759053,
-    "strategy_mean": 0.02337425928384036,
     "buckets": [
      {
       "label": "gap down more than 0.5%",
-      "trades": 3,
-      "mean_excess": 0.029608910525871165
+      "mean_excess": 0.029608910525871165,
+      "trades": 3
      },
      {
       "label": "within 0.5%",
-      "trades": 9,
-      "mean_excess": 0.020808116171055033
+      "mean_excess": 0.020808116171055033,
+      "trades": 9
      },
      {
       "label": "gap up 0.5% to 1.5%",
-      "trades": 8,
-      "mean_excess": 0.014681624712819856
+      "mean_excess": 0.014681624712819856,
+      "trades": 8
      },
      {
       "label": "gap up 1.5% or more",
-      "trades": 3,
-      "mean_excess": 0.048018396236220236
+      "mean_excess": 0.048018396236220236,
+      "trades": 3
      }
     ],
-    "status": "ok",
-    "quarters": 14,
-    "diff": 0.0007651567321699942,
     "ci90": [
      -0.03558284135446842,
      0.03592773255507938
     ],
-    "p": 0.9713028697130287
+    "diff": 0.0007651567321699942,
+    "group": 11,
+    "group_mean": 0.023773471491929047,
+    "measured": 23,
+    "p": 0.9713028697130287,
+    "quarters": 14,
+    "rest": 12,
+    "rest_mean": 0.023008314759759053,
+    "status": "ok",
+    "strategy_mean": 0.02337425928384036,
+    "trades": 23
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "spy_200d_trend",
@@ -667,26 +667,26 @@
    "group_label": "SPY below its 200-day average",
    "group": 17,
    "rest": 9,
-   "diff": 0.014186113499602478,
+   "diff": 0.014186042437755942,
    "ci90": [
-    0.0007526341053038726,
-    0.031814332732594465
+    0.0007524354171362235,
+    0.03181416418776983
    ],
    "p": 0.0788,
    "q": 0.20684999999999998,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 23,
-    "measured": 23,
-    "group": 21,
-    "rest": 2,
-    "group_mean": 0.025504314879576856,
-    "rest_mean": 0.0010086755286071803,
-    "strategy_mean": 0.02337425928384036,
     "buckets": [],
-    "status": "too few"
+    "group": 21,
+    "group_mean": 0.025504314879576856,
+    "measured": 23,
+    "rest": 2,
+    "rest_mean": 0.0010086755286071803,
+    "status": "too few",
+    "strategy_mean": 0.02337425928384036,
+    "trades": 23
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_level",
@@ -704,38 +704,38 @@
    "q": null,
    "label": "Too few trades",
    "holdout": {
-    "trades": 23,
-    "measured": 23,
-    "group": 19,
-    "rest": 4,
-    "group_mean": 0.02670355110695659,
-    "rest_mean": 0.007560123124038284,
-    "strategy_mean": 0.02337425928384036,
     "buckets": [
      {
       "label": "VIX below 15",
-      "trades": 2,
-      "mean_excess": 0.0010086755286071803
+      "mean_excess": 0.0010086755286071803,
+      "trades": 2
      },
      {
       "label": "VIX 15-20",
-      "trades": 2,
-      "mean_excess": 0.014111570719469387
+      "mean_excess": 0.014111570719469387,
+      "trades": 2
      },
      {
       "label": "VIX 20-30",
-      "trades": 9,
-      "mean_excess": 0.027074298750684848
+      "mean_excess": 0.027074298750684848,
+      "trades": 9
      },
      {
       "label": "VIX 30 and up",
-      "trades": 10,
-      "mean_excess": 0.026369878227601153
+      "mean_excess": 0.026369878227601153,
+      "trades": 10
      }
     ],
-    "status": "too few"
+    "group": 19,
+    "group_mean": 0.02670355110695659,
+    "measured": 23,
+    "rest": 4,
+    "rest_mean": 0.007560123124038284,
+    "status": "too few",
+    "strategy_mean": 0.02337425928384036,
+    "trades": 23
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_term_structure",
@@ -765,10 +765,10 @@
    "group_label": "a release within 5 sessions",
    "group": 13,
    "rest": 13,
-   "diff": 0.0014314786243917743,
+   "diff": 0.0014314021713346392,
    "ci90": [
-    -0.01570155431020292,
-    0.021292975235383736
+    -0.015701717770027813,
+    0.021292924205612827
    ],
    "p": 0.9419058094190581,
    "q": 0.941905809419058,
@@ -786,28 +786,28 @@
    "group_label": null,
    "group": null,
    "rest": null,
-   "diff": 0.02497106583236482,
+   "diff": 0.024971121889637207,
    "ci90": [
-    0.016882521593980248,
-    0.03517764423743978
+    0.01688256439365903,
+    0.03517775761429897
    ],
    "p": 9.999000099990002e-05,
    "q": 0.0020997900209979003,
    "label": "Edge beyond volatility",
    "holdout": {
-    "trades": 23,
-    "measured": 23,
-    "v2_mean_excess": 0.02337425928384036,
-    "mean_excess": 0.02102011054637445,
-    "status": "ok",
-    "quarters": 14,
     "ci90": [
      -0.0006980497474071869,
      0.043809581776386615
     ],
-    "p": 0.0552944705529447
+    "mean_excess": 0.02102011054637445,
+    "measured": 23,
+    "p": 0.0552944705529447,
+    "quarters": 14,
+    "status": "ok",
+    "trades": 23,
+    "v2_mean_excess": 0.02337425928384036
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "spy_200d_trend",
@@ -819,33 +819,33 @@
    "group_label": "SPY below its 200-day average",
    "group": 44,
    "rest": 148,
-   "diff": 0.0003969131929666839,
+   "diff": 0.0003968962460983911,
    "ci90": [
-    -0.008668277624366809,
-    0.008525138919024209
+    -0.008668213224039904,
+    0.008525090225593859
    ],
    "p": 0.9277072292770723,
    "q": 0.941905809419058,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 143,
-    "measured": 143,
-    "group": 71,
-    "rest": 72,
-    "group_mean": 0.008160717116901944,
-    "rest_mean": 0.009680332022804392,
-    "strategy_mean": 0.008925837908684994,
     "buckets": [],
-    "status": "ok",
-    "quarters": 44,
-    "diff": -0.0015196149059024475,
     "ci90": [
      -0.011677979361849269,
      0.00818685671470324
     ],
-    "p": 0.8329167083291671
+    "diff": -0.0015196149059024475,
+    "group": 71,
+    "group_mean": 0.008160717116901944,
+    "measured": 143,
+    "p": 0.8329167083291671,
+    "quarters": 44,
+    "rest": 72,
+    "rest_mean": 0.009680332022804392,
+    "status": "ok",
+    "strategy_mean": 0.008925837908684994,
+    "trades": 143
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_level",
@@ -857,54 +857,54 @@
    "group_label": "VIX 20 or higher",
    "group": 84,
    "rest": 108,
-   "diff": 0.0031465042163281447,
+   "diff": 0.0031465127293354056,
    "ci90": [
-    -0.0024789165737072343,
-    0.008434724946261322
+    -0.002478919204722695,
+    0.008434715648502737
    ],
    "p": 0.3291670832916708,
    "q": 0.6912508749125087,
    "label": "Insufficient evidence",
    "holdout": {
-    "trades": 143,
-    "measured": 143,
-    "group": 93,
-    "rest": 50,
-    "group_mean": 0.012320304409604244,
-    "rest_mean": 0.002612130216975198,
-    "strategy_mean": 0.008925837908684994,
     "buckets": [
      {
       "label": "VIX below 15",
-      "trades": 28,
-      "mean_excess": 0.0020218190164123335
+      "mean_excess": 0.0020218190164123335,
+      "trades": 28
      },
      {
       "label": "VIX 15-20",
-      "trades": 22,
-      "mean_excess": 0.0033634353813279355
+      "mean_excess": 0.0033634353813279355,
+      "trades": 22
      },
      {
       "label": "VIX 20-30",
-      "trades": 69,
-      "mean_excess": 0.009269065973663929
+      "mean_excess": 0.009269065973663929,
+      "trades": 69
      },
      {
       "label": "VIX 30 and up",
-      "trades": 24,
-      "mean_excess": 0.02109261491293263
+      "mean_excess": 0.02109261491293263,
+      "trades": 24
      }
     ],
-    "status": "ok",
-    "quarters": 44,
-    "diff": 0.009708174192629045,
     "ci90": [
      0.0020803154802512946,
      0.017239429446421005
     ],
-    "p": 0.0357964203579642
+    "diff": 0.009708174192629045,
+    "group": 93,
+    "group_mean": 0.012320304409604244,
+    "measured": 143,
+    "p": 0.0357964203579642,
+    "quarters": 44,
+    "rest": 50,
+    "rest_mean": 0.002612130216975198,
+    "status": "ok",
+    "strategy_mean": 0.008925837908684994,
+    "trades": 143
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   },
   {
    "test": "vix_term_structure",
@@ -916,10 +916,10 @@
    "group_label": "VIX above VIX3M",
    "group": 35,
    "rest": 157,
-   "diff": -0.0011114858578451414,
+   "diff": -0.0011115223217936466,
    "ci90": [
-    -0.010741438891094213,
-    0.007832736300475188
+    -0.010741490953239969,
+    0.007832640351630957
    ],
    "p": 0.8861113888611138,
    "q": 0.941905809419058,
@@ -937,10 +937,10 @@
    "group_label": "a release within 5 sessions",
    "group": 98,
    "rest": 94,
-   "diff": -0.0006490341120565474,
+   "diff": -0.0006490866158119471,
    "ci90": [
-    -0.006004536881063059,
-    0.004523318385514418
+    -0.0060046314541371245,
+    0.004523222779310151
    ],
    "p": 0.8555144485551445,
    "q": 0.941905809419058,
@@ -958,28 +958,28 @@
    "group_label": null,
    "group": null,
    "rest": null,
-   "diff": 0.002933958578360766,
+   "diff": 0.0029339474809289465,
    "ci90": [
-    0.000572919934140363,
-    0.005111798847986185
+    0.0005729105008689141,
+    0.005111777469051802
    ],
    "p": 0.021397860213978603,
    "q": 0.1084891510848915,
    "label": "Not shown beyond volatility",
    "holdout": {
-    "trades": 143,
-    "measured": 143,
-    "v2_mean_excess": 0.008925837908684994,
-    "mean_excess": 0.008853026687856856,
-    "status": "ok",
-    "quarters": 44,
     "ci90": [
      0.004131788149683263,
      0.013574456741400691
     ],
-    "p": 0.000999900009999
+    "mean_excess": 0.008853026687856856,
+    "measured": 143,
+    "p": 0.000999900009999,
+    "quarters": 44,
+    "status": "ok",
+    "trades": 143,
+    "v2_mean_excess": 0.008925837908684994
    },
-   "holdout_source": "first look, stored in the ledger"
+   "holdout_source": "ledger, first computed 2026-11-18"
   }
  ]
 }

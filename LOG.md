@@ -7,6 +7,10 @@ settings validation with read-only legacy provenance recovery, and weekly clean-
 Indicator-study method 4 blocks new holdout looks and removes confirmation labels from boundary-contaminated
 legacy results; bounded outcomes are tested synthetically. Trade/filter method 3 and registered rule locks stay
 unchanged. Details: docs/INTEGRITY_UPDATE_2026-11-29.md. No new signal or parameter optimization.
+- Validated 57 tests plus the final ten-test provenance check. Regenerated the trade simulation and filter tests
+  on committed code d3196f1; six Leads unchanged. Original holdout ledger unchanged; two normal trials appended.
+- Research rebuilt and restarted successfully; watchlist, drill-down, evidence compatibility and account table
+  checked in the browser. Usage and conversation notes are in the research app's docs directory.
 
 ## Pick up here (next session)
 

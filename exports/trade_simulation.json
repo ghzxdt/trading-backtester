@@ -1,10 +1,10 @@
 {
  "kind": "trade_simulation",
  "schema": 1,
- "generated_at": "2026-11-29T00:48:40+00:00",
- "code": "9e6666a",
+ "generated_at": "2026-11-29T20:09:32+00:00",
+ "code": "d3196f1",
  "data_fingerprint": "9887aeffc84b3eb5",
- "report": "2026-11-29-004840-trade-simulation.md",
+ "report": "2026-11-29-200932-trade-simulation.md",
  "verdict_definition": "v3, registered 2026-11-18: v2's tests and thresholds on a development window fixed at 2010-01-01 to 2026-11-13, so a verdict no longer moves as data is added. Lead: the average trade beats the average of every possible trade of the same length (development p < 0.05 by resampling the rule's trades by calendar quarter, q < 0.10 across the run's strategy-and-entry tests; 1993-2009 p < 0.10), and CAGR is above buy-and-hold scaled to the same time in the market and volatility in a trade, in both periods. Trades signalled after 2026-11-13 are kept apart as the forward record; from 5 forward trades, a Lead whose forward mean excess falls below its development mean minus 2 standard errors is labelled 'Forward below band'. 1993-2009 also helped choose these signals, so it can remove a Lead but not confirm one.",
  "verdict_version": "v3",
  "verdict_parameters": {
@@ -58,7 +58,8 @@
   },
   "verdict_cost": "etf"
  },
- "trade_list": "exports/trades/2026-11-29-004840-trade-simulation.csv",
+ "trade_list": "exports/trades/2026-11-29-200932-trade-simulation.csv",
+ "trade_list_sha256": "b5f27e0bfd287e0ae4d271633db5fa8fa53ba366e5b0595fa693f6ba08107284",
  "periods": {
   "development": {
    "start": "2010-01-01",
@@ -258,6 +259,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.6489806765791067,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.11071474297584831,
+     "benchmark_annual_volatility": 0.11071474297584831,
+     "strategy": {
+      "cagr": 0.06110942317263057,
+      "max_drawdown": -0.306540429534651,
+      "return_per_drawdown": 0.19935191995848245
+     },
+     "benchmark": {
+      "cagr": 0.09245023602536007,
+      "max_drawdown": -0.2289564472686768,
+      "return_per_drawdown": 0.403789616445573
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.06110942317263057,
      "max_drawdown": -0.306540429534651,
@@ -295,6 +314,7 @@
     "per_volatility": 0.9020273680696476,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.10736655888335966,
      "max_drawdown": -0.20637333800893198,
@@ -467,6 +487,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.6275324533701675,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.10705572105799482,
+     "benchmark_annual_volatility": 0.10705572105799482,
+     "strategy": {
+      "cagr": 0.03875037155812744,
+      "max_drawdown": -0.3410392585825389,
+      "return_per_drawdown": 0.11362437192476187
+     },
+     "benchmark": {
+      "cagr": 0.08947692808065932,
+      "max_drawdown": -0.22198985897366286,
+      "return_per_drawdown": 0.40306763783869504
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.03875037155812744,
      "max_drawdown": -0.3410392585825389,
@@ -504,6 +542,7 @@
     "per_volatility": 0.7197970394640693,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.08100721056426807,
      "max_drawdown": -0.2275647758164272,
@@ -676,6 +715,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5839902864546922,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.09962751865901213,
+     "benchmark_annual_volatility": 0.09962751865901212,
+     "strategy": {
+      "cagr": 0.04161300044495975,
+      "max_drawdown": -0.27091769905593666,
+      "return_per_drawdown": 0.1536001545486619
+     },
+     "benchmark": {
+      "cagr": 0.08342073580910525,
+      "max_drawdown": -0.20772081710419288,
+      "return_per_drawdown": 0.4016002679561065
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.04161300044495975,
      "max_drawdown": -0.27091769905593666,
@@ -713,6 +770,7 @@
     "per_volatility": 0.781882329460493,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.0859650135151766,
      "max_drawdown": -0.237463628586285,
@@ -885,6 +943,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5646800892637337,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.096333239497914,
+     "benchmark_annual_volatility": 0.096333239497914,
+     "strategy": {
+      "cagr": 0.028283038342990174,
+      "max_drawdown": -0.30097270782826246,
+      "return_per_drawdown": 0.09397210314208526
+     },
+     "benchmark": {
+      "cagr": 0.08072649007643284,
+      "max_drawdown": -0.2013386143124991,
+      "return_per_drawdown": 0.4009488708963531
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.028283038342990174,
      "max_drawdown": -0.30097270782826246,
@@ -922,6 +998,7 @@
     "per_volatility": 0.5950488057212533,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.061695837056119585,
      "max_drawdown": -0.237463628586285,
@@ -1074,6 +1151,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.4494906313419211,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07668215944640148,
+     "benchmark_annual_volatility": 0.07668215944640148,
+     "strategy": {
+      "cagr": 0.018719587095234802,
+      "max_drawdown": -0.17645676810572497,
+      "return_per_drawdown": 0.10608596823001352
+     },
+     "benchmark": {
+      "cagr": 0.06455184447204121,
+      "max_drawdown": -0.1625757961816987,
+      "return_per_drawdown": 0.39705691737715054
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.018719587095234802,
      "max_drawdown": -0.17645676810572497,
@@ -1111,6 +1206,7 @@
     "per_volatility": 0.13457623359774934,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.007054677006588239,
      "max_drawdown": -0.18945449000494152,
@@ -1263,6 +1359,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.4287046215040205,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07313610974145915,
+     "benchmark_annual_volatility": 0.07313610974145915,
+     "strategy": {
+      "cagr": 0.01772152285545392,
+      "max_drawdown": -0.2104393628407386,
+      "return_per_drawdown": 0.08421201535791402
+     },
+     "benchmark": {
+      "cagr": 0.06161509551347644,
+      "max_drawdown": -0.1554547925495876,
+      "return_per_drawdown": 0.3963537855793169
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.01772152285545392,
      "max_drawdown": -0.2104393628407386,
@@ -1300,6 +1414,7 @@
     "per_volatility": 0.14660464408315557,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.007999418969999228,
      "max_drawdown": -0.1554164024670729,
@@ -1452,6 +1567,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.42123994585241764,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07186265172338434,
+     "benchmark_annual_volatility": 0.07186265172338434,
+     "strategy": {
+      "cagr": 0.007387253290346951,
+      "max_drawdown": -0.23456859119038043,
+      "return_per_drawdown": 0.03149293455214263
+     },
+     "benchmark": {
+      "cagr": 0.06055915622416963,
+      "max_drawdown": -0.1528880768292077,
+      "return_per_drawdown": 0.3961012361468885
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.007387253290346951,
      "max_drawdown": -0.23456859119038043,
@@ -1489,6 +1622,7 @@
     "per_volatility": 0.24025002186537742,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.013477385114722962,
      "max_drawdown": -0.15708250405350221,
@@ -1641,6 +1775,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.41493227915634584,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07078657700770244,
+     "benchmark_annual_volatility": 0.07078657700770244,
+     "strategy": {
+      "cagr": 0.008752508812611248,
+      "max_drawdown": -0.22661500463281936,
+      "return_per_drawdown": 0.03862281240729314
+     },
+     "benchmark": {
+      "cagr": 0.05966635754257932,
+      "max_drawdown": -0.15071531638547764,
+      "return_per_drawdown": 0.39588781667002854
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.008752508812611248,
      "max_drawdown": -0.22661500463281936,
@@ -1678,6 +1830,7 @@
     "per_volatility": 0.20537701554512486,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.011438325007724348,
      "max_drawdown": -0.15993104959357296,
@@ -1850,6 +2003,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5338431041347377,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.09107251447802091,
+     "benchmark_annual_volatility": 0.09107251447802091,
+     "strategy": {
+      "cagr": 0.028580093821070296,
+      "max_drawdown": -0.19885034225515774,
+      "return_per_drawdown": 0.14372665139493362
+     },
+     "benchmark": {
+      "cagr": 0.07641348258047032,
+      "max_drawdown": -0.1910776916192437,
+      "return_per_drawdown": 0.39990792191868096
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.028580093821070296,
      "max_drawdown": -0.19885034225515774,
@@ -1887,6 +2058,7 @@
     "per_volatility": 0.5823953003120038,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.050553196688050805,
      "max_drawdown": -0.20187124761785935,
@@ -2059,6 +2231,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5243299706846328,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.08944959385367329,
+     "benchmark_annual_volatility": 0.08944959385367328,
+     "strategy": {
+      "cagr": 0.024197201617924602,
+      "max_drawdown": -0.2340491462726052,
+      "return_per_drawdown": 0.10338513087221979
+     },
+     "benchmark": {
+      "cagr": 0.07508036504608562,
+      "max_drawdown": -0.18789508775944952,
+      "return_per_drawdown": 0.3995866307170647
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.024197201617924602,
      "max_drawdown": -0.2340491462726052,
@@ -2096,6 +2286,7 @@
     "per_volatility": 0.5220816502381888,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.04493862151428818,
      "max_drawdown": -0.18205109840544076,
@@ -2268,6 +2459,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5214460605698452,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.08895760483358844,
+     "benchmark_annual_volatility": 0.08895760483358844,
+     "strategy": {
+      "cagr": 0.03137119790113774,
+      "max_drawdown": -0.22289075952871762,
+      "return_per_drawdown": 0.14074696486955898
+     },
+     "benchmark": {
+      "cagr": 0.07467599364062161,
+      "max_drawdown": -0.18692868395933215,
+      "return_per_drawdown": 0.3994892172721227
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.03137119790113774,
      "max_drawdown": -0.22289075952871762,
@@ -2305,6 +2514,7 @@
     "per_volatility": 0.4587567110770731,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.0387349602555358,
      "max_drawdown": -0.237463628586285,
@@ -2477,6 +2687,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5132745868546297,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.08756356854751157,
+     "benchmark_annual_volatility": 0.08756356854751157,
+     "strategy": {
+      "cagr": 0.0257089233738792,
+      "max_drawdown": -0.22675068750426797,
+      "return_per_drawdown": 0.11337969316364388
+     },
+     "benchmark": {
+      "cagr": 0.07352962532985852,
+      "max_drawdown": -0.18418637386004344,
+      "return_per_drawdown": 0.39921316538720186
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.0257089233738792,
      "max_drawdown": -0.22675068750426797,
@@ -2514,6 +2742,7 @@
     "per_volatility": 0.3614170799638873,
     "index_per_volatility": 0.467410507421113,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.02962315674017546,
      "max_drawdown": -0.237463628586285,
@@ -2686,6 +2915,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5941254745031304,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.123129484228169,
+     "benchmark_annual_volatility": 0.123129484228169,
+     "strategy": {
+      "cagr": 0.029302156004178626,
+      "max_drawdown": -0.3037705911831722,
+      "return_per_drawdown": 0.09646146419259384
+     },
+     "benchmark": {
+      "cagr": 0.11127469311230898,
+      "max_drawdown": -0.21837394613613859,
+      "return_per_drawdown": 0.5095602982003089
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.029302156004178626,
      "max_drawdown": -0.3037705911831722,
@@ -2723,6 +2970,7 @@
     "per_volatility": 0.4389594440119475,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.07344802661155092,
      "max_drawdown": -0.36152808439449224,
@@ -2895,6 +3143,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5757487034135678,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.11932099184206268,
+     "benchmark_annual_volatility": 0.11932099184206267,
+     "strategy": {
+      "cagr": 0.01197832123465492,
+      "max_drawdown": -0.40350216149210283,
+      "return_per_drawdown": 0.02968589112474768
+     },
+     "benchmark": {
+      "cagr": 0.10790687137401922,
+      "max_drawdown": -0.2120473426035293,
+      "return_per_drawdown": 0.5088810359475979
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.01197832123465492,
      "max_drawdown": -0.40350216149210283,
@@ -2932,6 +3198,7 @@
     "per_volatility": 0.40711212267275915,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.06604157777400665,
      "max_drawdown": -0.32789334574316586,
@@ -3104,6 +3371,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5635891806129373,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.11680099255713992,
+     "benchmark_annual_volatility": 0.1168009925571399,
+     "strategy": {
+      "cagr": 0.06672907239509973,
+      "max_drawdown": -0.1888107890758074,
+      "return_per_drawdown": 0.35341768720805494
+     },
+     "benchmark": {
+      "cagr": 0.10567520154598364,
+      "max_drawdown": -0.20784533623345003,
+      "return_per_drawdown": 0.5084319112519812
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.06672907239509973,
      "max_drawdown": -0.1888107890758074,
@@ -3141,6 +3426,7 @@
     "per_volatility": 0.6815496977208763,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.1201668247393628,
      "max_drawdown": -0.3420418036971241,
@@ -3313,6 +3599,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5403419905755737,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.11198313060390747,
+     "benchmark_annual_volatility": 0.11198313060390747,
+     "strategy": {
+      "cagr": 0.05165068381209714,
+      "max_drawdown": -0.22231344736759717,
+      "return_per_drawdown": 0.23233270152431354
+     },
+     "benchmark": {
+      "cagr": 0.10140151185483703,
+      "max_drawdown": -0.19977678792542142,
+      "return_per_drawdown": 0.5075740425493837
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.05165068381209714,
      "max_drawdown": -0.22231344736759717,
@@ -3350,6 +3654,7 @@
     "per_volatility": 0.6570388484171946,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.11357966905775085,
      "max_drawdown": -0.34766906537163633,
@@ -3510,6 +3815,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.360422608082446,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07469575324047016,
+     "benchmark_annual_volatility": 0.07469575324047016,
+     "strategy": {
+      "cagr": 0.046148435379444575,
+      "max_drawdown": -0.11978788477253821,
+      "return_per_drawdown": 0.3852512753445352
+     },
+     "benchmark": {
+      "cagr": 0.06803659459965306,
+      "max_drawdown": -0.13580688651819262,
+      "return_per_drawdown": 0.5009804461612403
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.046148435379444575,
      "max_drawdown": -0.11978788477253821,
@@ -3547,6 +3870,7 @@
     "per_volatility": 0.3326718653780982,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.03380640587775963,
      "max_drawdown": -0.1584012361504784,
@@ -3707,6 +4031,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.34021145619743137,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07050709475996947,
+     "benchmark_annual_volatility": 0.07050709475996947,
+     "strategy": {
+      "cagr": 0.04336135347287451,
+      "max_drawdown": -0.12266298728735903,
+      "return_per_drawdown": 0.35349989782405283
+     },
+     "benchmark": {
+      "cagr": 0.06425941319011419,
+      "max_drawdown": -0.1284556205932006,
+      "return_per_drawdown": 0.5002460218818605
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.04336135347287451,
      "max_drawdown": -0.12266298728735903,
@@ -3744,6 +4086,7 @@
     "per_volatility": 0.25893036360673677,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.02463784043114181,
      "max_drawdown": -0.16813480189306906,
@@ -3904,6 +4247,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.3471201961074067,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.07193889598427018,
+     "benchmark_annual_volatility": 0.07193889598427018,
+     "strategy": {
+      "cagr": 0.04581243548456593,
+      "max_drawdown": -0.11978788477253821,
+      "return_per_drawdown": 0.38244631810268503
+     },
+     "benchmark": {
+      "cagr": 0.06555116678211403,
+      "max_drawdown": -0.13097217251612725,
+      "return_per_drawdown": 0.5004969034475044
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.04581243548456593,
      "max_drawdown": -0.11978788477253821,
@@ -3941,6 +4302,7 @@
     "per_volatility": 0.5494764988287153,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.05481056886238678,
      "max_drawdown": -0.22123212853736407,
@@ -4101,6 +4463,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.3261122845277272,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.06758511310754675,
+     "benchmark_annual_volatility": 0.06758511310754675,
+     "strategy": {
+      "cagr": 0.043037908924113744,
+      "max_drawdown": -0.11978788477253821,
+      "return_per_drawdown": 0.359284321664392
+     },
+     "benchmark": {
+      "cagr": 0.06162131293783313,
+      "max_drawdown": -0.1233080839507189,
+      "return_per_drawdown": 0.4997345750864201
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.043037908924113744,
      "max_drawdown": -0.11978788477253821,
@@ -4138,6 +4518,7 @@
     "per_volatility": 0.47396587406452934,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.046863017078778046,
      "max_drawdown": -0.23267669228219678,
@@ -4310,6 +4691,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5213248221417154,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.10804191912379131,
+     "benchmark_annual_volatility": 0.10804191912379131,
+     "strategy": {
+      "cagr": 0.033289508836625625,
+      "max_drawdown": -0.19233576641202554,
+      "return_per_drawdown": 0.17308017878126822
+     },
+     "benchmark": {
+      "cagr": 0.09789869048330946,
+      "max_drawdown": -0.1931424058006903,
+      "return_per_drawdown": 0.5068731026594656
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.033289508836625625,
      "max_drawdown": -0.19233576641202554,
@@ -4347,6 +4746,7 @@
     "per_volatility": 0.42188276978688827,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.05506911136796511,
      "max_drawdown": -0.2079770627911457,
@@ -4519,6 +4919,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.5108620745690964,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.10587356787895791,
+     "benchmark_annual_volatility": 0.1058735678789579,
+     "strategy": {
+      "cagr": 0.0289091705689124,
+      "max_drawdown": -0.23659107165698934,
+      "return_per_drawdown": 0.12219045446831159
+     },
+     "benchmark": {
+      "cagr": 0.09596898527250741,
+      "max_drawdown": -0.18947936002265453,
+      "return_per_drawdown": 0.5064878056429638
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.0289091705689124,
      "max_drawdown": -0.23659107165698934,
@@ -4556,6 +4974,7 @@
     "per_volatility": 0.42797344530649534,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.05502246044326453,
      "max_drawdown": -0.19030223714514394,
@@ -4728,6 +5147,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.49517872996054274,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.10262327443843708,
+     "benchmark_annual_volatility": 0.10262327443843708,
+     "strategy": {
+      "cagr": 0.05127206602013623,
+      "max_drawdown": -0.1705452853870968,
+      "return_per_drawdown": 0.3006360797588803
+     },
+     "benchmark": {
+      "cagr": 0.09307309060293023,
+      "max_drawdown": -0.18397136863233043,
+      "return_per_drawdown": 0.505910736517584
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.05127206602013623,
      "max_drawdown": -0.1705452853870968,
@@ -4765,6 +5202,7 @@
     "per_volatility": 0.6586071975701792,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.08681286669079435,
      "max_drawdown": -0.19506561969393277,
@@ -4937,6 +5375,24 @@
       ]
      }
     },
+    "equal_account_volatility": {
+     "status": "ok",
+     "fraction": 0.48771799162780816,
+     "sessions": 4243,
+     "strategy_annual_volatility": 0.10107707434722032,
+     "benchmark_annual_volatility": 0.10107707434722031,
+     "strategy": {
+      "cagr": 0.04770345668596576,
+      "max_drawdown": -0.1743446646422102,
+      "return_per_drawdown": 0.2736158102908552
+     },
+     "benchmark": {
+      "cagr": 0.09169410031366199,
+      "max_drawdown": -0.18134393646590596,
+      "return_per_drawdown": 0.5056364282182723
+     },
+     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+    },
     "strategy": {
      "cagr": 0.04770345668596576,
      "max_drawdown": -0.1743446646422102,
@@ -4974,6 +5430,7 @@
     "per_volatility": 0.6445488613838058,
     "index_per_volatility": 0.14925640623983255,
     "risk": null,
+    "equal_account_volatility": null,
     "strategy": {
      "cagr": 0.08205061266462121,
      "max_drawdown": -0.19506561969393288,

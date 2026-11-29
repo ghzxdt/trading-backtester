@@ -3,22 +3,23 @@
  "schema": 1,
  "generated_from": {
   "trade_simulation": {
-   "generated_at": "2026-11-29T00:48:40+00:00",
-   "report": "2026-11-29-004840-trade-simulation.md",
-   "code": "9e6666a",
-   "data_fingerprint": "9887aeffc84b3eb5"
+   "generated_at": "2026-11-29T20:09:32+00:00",
+   "report": "2026-11-29-200932-trade-simulation.md",
+   "code": "d3196f1",
+   "data_fingerprint": "9887aeffc84b3eb5",
+   "sha256": "325e48ce2894b7413c0f4095a639f0d54eef4ba5f1035ff20fc31afeac22bbec"
   },
   "filter_tests": {
-   "generated_at": "2026-11-18T07:08:30+00:00",
-   "report": "2026-11-18-070830-filter-tests.md",
-   "code": "43f0869"
+   "generated_at": "2026-11-29T20:09:50+00:00",
+   "report": "2026-11-29-200950-filter-tests.md",
+   "code": "d3196f1"
   }
  },
  "data_through": {
   "SPY": "2026-11-27",
   "QQQ": "2026-11-27"
  },
- "trade_list": "exports/trades/2026-11-29-004840-trade-simulation.csv",
+ "trade_list": "exports/trades/2026-11-29-200932-trade-simulation.csv",
  "wording": "Historical tendencies with their sample sizes and intervals, not probabilities of success.",
  "cards": [
   {
@@ -76,6 +77,24 @@
     "10": 0.004851540176149879,
     "20": 0.0038456827785761506
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.6489806765791067,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.11071474297584831,
+    "benchmark_annual_volatility": 0.11071474297584831,
+    "strategy": {
+     "cagr": 0.06110942317263057,
+     "max_drawdown": -0.306540429534651,
+     "return_per_drawdown": 0.19935191995848245
+    },
+    "benchmark": {
+     "cagr": 0.09245023602536007,
+     "max_drawdown": -0.2289564472686768,
+     "return_per_drawdown": 0.403789616445573
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.007300486459835239,
    "holdout": {
     "trades": 218,
@@ -128,7 +147,7 @@
     "1993-2009 helped choose this signal (2026-11-08), so it can remove a Lead but cannot confirm one.",
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Worst point inside a trade: -13.4% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -186,6 +205,24 @@
     "5": 0.0034446141976858893,
     "10": 0.002942640903940108,
     "20": 0.0019386943164486764
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.6275324533701675,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.10705572105799482,
+    "benchmark_annual_volatility": 0.10705572105799482,
+    "strategy": {
+     "cagr": 0.03875037155812744,
+     "max_drawdown": -0.3410392585825389,
+     "return_per_drawdown": 0.11362437192476187
+    },
+    "benchmark": {
+     "cagr": 0.08947692808065932,
+     "max_drawdown": -0.22198985897366286,
+     "return_per_drawdown": 0.40306763783869504
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.005380974251636095,
    "holdout": {
@@ -298,6 +335,24 @@
     "10": 0.0031463336041707667,
     "20": 0.0021421831200825075
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5839902864546922,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.09962751865901213,
+    "benchmark_annual_volatility": 0.09962751865901212,
+    "strategy": {
+     "cagr": 0.04161300044495975,
+     "max_drawdown": -0.27091769905593666,
+     "return_per_drawdown": 0.1536001545486619
+    },
+    "benchmark": {
+     "cagr": 0.08342073580910525,
+     "max_drawdown": -0.20772081710419288,
+     "return_per_drawdown": 0.4016002679561065
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.004857695712299542,
    "holdout": {
     "trades": 212,
@@ -350,7 +405,7 @@
     "1993-2009 helped choose this signal (2026-11-08), so it can remove a Lead but cannot confirm one.",
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Worst point inside a trade: -19.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -409,6 +464,24 @@
     "5": 0.002525603287837689,
     "10": 0.002024089729414497,
     "20": 0.0010210626125682501
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5646800892637337,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.096333239497914,
+    "benchmark_annual_volatility": 0.096333239497914,
+    "strategy": {
+     "cagr": 0.028283038342990174,
+     "max_drawdown": -0.30097270782826246,
+     "return_per_drawdown": 0.09397210314208526
+    },
+    "benchmark": {
+     "cagr": 0.08072649007643284,
+     "max_drawdown": -0.2013386143124991,
+     "return_per_drawdown": 0.4009488708963531
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.003718145257998146,
    "holdout": {
@@ -521,6 +594,24 @@
     "10": 0.013500788484350717,
     "20": 0.012486273180562571
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.4494906313419211,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07668215944640148,
+    "benchmark_annual_volatility": 0.07668215944640148,
+    "strategy": {
+     "cagr": 0.018719587095234802,
+     "max_drawdown": -0.17645676810572497,
+     "return_per_drawdown": 0.10608596823001352
+    },
+    "benchmark": {
+     "cagr": 0.06455184447204121,
+     "max_drawdown": -0.1625757961816987,
+     "return_per_drawdown": 0.39705691737715054
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.019053443437606263,
    "holdout": {
     "trades": 27,
@@ -575,7 +666,7 @@
     "Only 24 development trades.",
     "More than half of the gross profit came from 5 trades.",
     "Worst point inside a trade: -13.4% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -633,6 +724,24 @@
     "5": 0.013443282659456338,
     "10": 0.012936307530562107,
     "20": 0.01192235727277379
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.4287046215040205,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07313610974145915,
+    "benchmark_annual_volatility": 0.07313610974145915,
+    "strategy": {
+     "cagr": 0.01772152285545392,
+     "max_drawdown": -0.2104393628407386,
+     "return_per_drawdown": 0.08421201535791402
+    },
+    "benchmark": {
+     "cagr": 0.06161509551347644,
+     "max_drawdown": -0.1554547925495876,
+     "return_per_drawdown": 0.3963537855793169
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.018475239674162872,
    "holdout": {
@@ -746,6 +855,24 @@
     "10": 0.005444275992666721,
     "20": 0.00443782526594734
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.42123994585241764,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07186265172338434,
+    "benchmark_annual_volatility": 0.07186265172338434,
+    "strategy": {
+     "cagr": 0.007387253290346951,
+     "max_drawdown": -0.23456859119038043,
+     "return_per_drawdown": 0.03149293455214263
+    },
+    "benchmark": {
+     "cagr": 0.06055915622416963,
+     "max_drawdown": -0.1528880768292077,
+     "return_per_drawdown": 0.3961012361468885
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.00603020522072123,
    "holdout": {
     "trades": 24,
@@ -800,7 +927,7 @@
     "Only 24 development trades.",
     "More than half of the gross profit came from 5 trades.",
     "Worst point inside a trade: -19.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -859,6 +986,24 @@
     "5": 0.0074288967131041815,
     "10": 0.006924930281531789,
     "20": 0.005916997418387138
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.41493227915634584,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07078657700770244,
+    "benchmark_annual_volatility": 0.07078657700770244,
+    "strategy": {
+     "cagr": 0.008752508812611248,
+     "max_drawdown": -0.22661500463281936,
+     "return_per_drawdown": 0.03862281240729314
+    },
+    "benchmark": {
+     "cagr": 0.05966635754257932,
+     "max_drawdown": -0.15071531638547764,
+     "return_per_drawdown": 0.39588781667002854
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.007372255203709978,
    "holdout": {
@@ -973,6 +1118,24 @@
     "10": 0.004630337523518523,
     "20": 0.003624701550021505
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5338431041347377,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.09107251447802091,
+    "benchmark_annual_volatility": 0.09107251447802091,
+    "strategy": {
+     "cagr": 0.028580093821070296,
+     "max_drawdown": -0.19885034225515774,
+     "return_per_drawdown": 0.14372665139493362
+    },
+    "benchmark": {
+     "cagr": 0.07641348258047032,
+     "max_drawdown": -0.1910776916192437,
+     "return_per_drawdown": 0.39990792191868096
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.008095252502130333,
    "holdout": {
     "trades": 97,
@@ -1026,7 +1189,7 @@
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "More than half of the gross profit came from 5 trades.",
     "Worst point inside a trade: -13.4% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -1084,6 +1247,24 @@
     "5": 0.004448799088289925,
     "10": 0.003946323450927031,
     "20": 0.0029413721762013823
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5243299706846328,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.08944959385367329,
+    "benchmark_annual_volatility": 0.08944959385367328,
+    "strategy": {
+     "cagr": 0.024197201617924602,
+     "max_drawdown": -0.2340491462726052,
+     "return_per_drawdown": 0.10338513087221979
+    },
+    "benchmark": {
+     "cagr": 0.07508036504608562,
+     "max_drawdown": -0.18789508775944952,
+     "return_per_drawdown": 0.3995866307170647
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.007399292027225561,
    "holdout": {
@@ -1196,6 +1377,24 @@
     "10": 0.004802198513145214,
     "20": 0.003796390506625546
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5214460605698452,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.08895760483358844,
+    "benchmark_annual_volatility": 0.08895760483358844,
+    "strategy": {
+     "cagr": 0.03137119790113774,
+     "max_drawdown": -0.22289075952871762,
+     "return_per_drawdown": 0.14074696486955898
+    },
+    "benchmark": {
+     "cagr": 0.07467599364062161,
+     "max_drawdown": -0.18692868395933215,
+     "return_per_drawdown": 0.3994892172721227
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.006001978520788852,
    "holdout": {
     "trades": 96,
@@ -1248,7 +1447,7 @@
     "1993-2009 helped choose this signal (2026-11-08), so it can remove a Lead but cannot confirm one.",
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Worst point inside a trade: -19.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -1308,6 +1507,24 @@
     "10": 0.003962583541349836,
     "20": 0.0029576159902574032
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5132745868546297,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.08756356854751157,
+    "benchmark_annual_volatility": 0.08756356854751157,
+    "strategy": {
+     "cagr": 0.0257089233738792,
+     "max_drawdown": -0.22675068750426797,
+     "return_per_drawdown": 0.11337969316364388
+    },
+    "benchmark": {
+     "cagr": 0.07352962532985852,
+     "max_drawdown": -0.18418637386004344,
+     "return_per_drawdown": 0.39921316538720186
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.005119667159481531,
    "holdout": {
     "trades": 96,
@@ -1346,10 +1563,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 24,
      "rest": 75,
-     "diff": -0.014278411132381014,
+     "diff": -0.01427849706246969,
      "ci90": [
-      -0.03179749619160763,
-      -0.0019841273595247997
+      -0.031797595007532216,
+      -0.001984165568884928
      ],
      "p": 0.0287971202879712,
      "q": 0.1084891510848915
@@ -1360,10 +1577,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 29,
      "rest": 70,
-     "diff": -0.001949643666144681,
+     "diff": -0.0019496270006384138,
      "ci90": [
-      -0.018511424558701486,
-      0.01132601940009758
+      -0.018511405144829598,
+      0.011326034748216158
      ],
      "p": 0.9011098890110989,
      "q": 0.941905809419058
@@ -1374,10 +1591,10 @@
      "group_label": "VIX 20 or higher",
      "group": 62,
      "rest": 37,
-     "diff": 0.002146303902688914,
+     "diff": 0.002146201927673834,
      "ci90": [
-      -0.006246871523897892,
-      0.00924106646606997
+      -0.006247068375937526,
+      0.009240896529344024
      ],
      "p": 0.6039396060393961,
      "q": 0.941905809419058
@@ -1388,10 +1605,10 @@
      "group_label": "VIX above VIX3M",
      "group": 41,
      "rest": 58,
-     "diff": -1.1932834826687902e-06,
+     "diff": -1.240833298882596e-06,
      "ci90": [
-      -0.012262675063922214,
-      0.011165545947979036
+      -0.01226274184450889,
+      0.01116556107957482
      ],
      "p": 0.922107789221078,
      "q": 0.941905809419058
@@ -1402,10 +1619,10 @@
      "group_label": "a release within 5 sessions",
      "group": 51,
      "rest": 48,
-     "diff": -0.009329738571917644,
+     "diff": -0.009329740202138684,
      "ci90": [
-      -0.018825326736956756,
-      -0.001003440926229924
+      -0.018825286098671387,
+      -0.0010034220881946863
      ],
      "p": 0.06079392060793921,
      "q": 0.18238176182381763
@@ -1416,10 +1633,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.002382846488712756,
+     "diff": 0.0023828500324555983,
      "ci90": [
-      -0.0030541777942760624,
-      0.006621756706189781
+      -0.00305418411324371,
+      0.006621751118654718
      ],
      "p": 0.1987801219878012,
      "q": 0.4638202846382028
@@ -1519,6 +1736,24 @@
     "10": 0.0022251206653354505,
     "20": 0.0012218923163210987
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5941254745031304,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.123129484228169,
+    "benchmark_annual_volatility": 0.123129484228169,
+    "strategy": {
+     "cagr": 0.029302156004178626,
+     "max_drawdown": -0.3037705911831722,
+     "return_per_drawdown": 0.09646146419259384
+    },
+    "benchmark": {
+     "cagr": 0.11127469311230898,
+     "max_drawdown": -0.21837394613613859,
+     "return_per_drawdown": 0.5095602982003089
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.005613079137015052,
    "holdout": {
     "trades": 145,
@@ -1572,7 +1807,7 @@
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "More than half of the gross profit came from 5 trades.",
     "Worst point inside a trade: -20.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -1630,6 +1865,24 @@
     "5": 0.001215830434209402,
     "10": 0.0007149720898200428,
     "20": -0.00028674459895856034
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5757487034135678,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.11932099184206268,
+    "benchmark_annual_volatility": 0.11932099184206267,
+    "strategy": {
+     "cagr": 0.01197832123465492,
+     "max_drawdown": -0.40350216149210283,
+     "return_per_drawdown": 0.02968589112474768
+    },
+    "benchmark": {
+     "cagr": 0.10790687137401922,
+     "max_drawdown": -0.2120473426035293,
+     "return_per_drawdown": 0.5088810359475979
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.0040907762869666665,
    "holdout": {
@@ -1742,6 +1995,24 @@
     "10": 0.005080359994148645,
     "20": 0.004074273547708064
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5635891806129373,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.11680099255713992,
+    "benchmark_annual_volatility": 0.1168009925571399,
+    "strategy": {
+     "cagr": 0.06672907239509973,
+     "max_drawdown": -0.1888107890758074,
+     "return_per_drawdown": 0.35341768720805494
+    },
+    "benchmark": {
+     "cagr": 0.10567520154598364,
+     "max_drawdown": -0.20784533623345003,
+     "return_per_drawdown": 0.5084319112519812
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.006381601103204557,
    "holdout": {
     "trades": 143,
@@ -1780,10 +2051,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 44,
      "rest": 148,
-     "diff": 0.0003969131929666839,
+     "diff": 0.0003968962460983911,
      "ci90": [
-      -0.008668277624366809,
-      0.008525138919024209
+      -0.008668213224039904,
+      0.008525090225593859
      ],
      "p": 0.9277072292770723,
      "q": 0.941905809419058
@@ -1794,10 +2065,10 @@
      "group_label": "VIX 20 or higher",
      "group": 84,
      "rest": 108,
-     "diff": 0.0031465042163281447,
+     "diff": 0.0031465127293354056,
      "ci90": [
-      -0.0024789165737072343,
-      0.008434724946261322
+      -0.002478919204722695,
+      0.008434715648502737
      ],
      "p": 0.3291670832916708,
      "q": 0.6912508749125087
@@ -1808,10 +2079,10 @@
      "group_label": "VIX above VIX3M",
      "group": 35,
      "rest": 157,
-     "diff": -0.0011114858578451414,
+     "diff": -0.0011115223217936466,
      "ci90": [
-      -0.010741438891094213,
-      0.007832736300475188
+      -0.010741490953239969,
+      0.007832640351630957
      ],
      "p": 0.8861113888611138,
      "q": 0.941905809419058
@@ -1822,10 +2093,10 @@
      "group_label": "a release within 5 sessions",
      "group": 98,
      "rest": 94,
-     "diff": -0.0006490341120565474,
+     "diff": -0.0006490866158119471,
      "ci90": [
-      -0.006004536881063059,
-      0.004523318385514418
+      -0.0060046314541371245,
+      0.004523222779310151
      ],
      "p": 0.8555144485551445,
      "q": 0.941905809419058
@@ -1836,10 +2107,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.002933958578360766,
+     "diff": 0.0029339474809289465,
      "ci90": [
-      0.000572919934140363,
-      0.005111798847986185
+      0.0005729105008689141,
+      0.005111777469051802
      ],
      "p": 0.021397860213978603,
      "q": 0.1084891510848915
@@ -1879,7 +2150,7 @@
     "1993-2009 helped choose this signal (2026-11-08), so it can remove a Lead but cannot confirm one.",
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Worst point inside a trade: -20.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -1938,6 +2209,24 @@
     "5": 0.004346263719056985,
     "10": 0.003843839375025392,
     "20": 0.0028389906869622943
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5403419905755737,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.11198313060390747,
+    "benchmark_annual_volatility": 0.11198313060390747,
+    "strategy": {
+     "cagr": 0.05165068381209714,
+     "max_drawdown": -0.22231344736759717,
+     "return_per_drawdown": 0.23233270152431354
+    },
+    "benchmark": {
+     "cagr": 0.10140151185483703,
+     "max_drawdown": -0.19977678792542142,
+     "return_per_drawdown": 0.5075740425493837
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.005126999721089129,
    "holdout": {
@@ -2050,6 +2339,24 @@
     "10": 0.030347524693825928,
     "20": 0.029316145790228516
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.360422608082446,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07469575324047016,
+    "benchmark_annual_volatility": 0.07469575324047016,
+    "strategy": {
+     "cagr": 0.046148435379444575,
+     "max_drawdown": -0.11978788477253821,
+     "return_per_drawdown": 0.3852512753445352
+    },
+    "benchmark": {
+     "cagr": 0.06803659459965306,
+     "max_drawdown": -0.13580688651819262,
+     "return_per_drawdown": 0.5009804461612403
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.03225340716558152,
    "holdout": {
     "trades": 26,
@@ -2103,7 +2410,7 @@
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Only 25 development trades.",
     "Worst point inside a trade: -17.2% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -2161,6 +2468,24 @@
     "5": 0.02942071498785473,
     "10": 0.02890574714644004,
     "20": 0.02787581146361078
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.34021145619743137,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07050709475996947,
+    "benchmark_annual_volatility": 0.07050709475996947,
+    "strategy": {
+     "cagr": 0.04336135347287451,
+     "max_drawdown": -0.12266298728735903,
+     "return_per_drawdown": 0.35349989782405283
+    },
+    "benchmark": {
+     "cagr": 0.06425941319011419,
+     "max_drawdown": -0.1284556205932006,
+     "return_per_drawdown": 0.5002460218818605
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.030712992984274445,
    "holdout": {
@@ -2274,6 +2599,24 @@
     "10": 0.028814100048641468,
     "20": 0.027784256104648835
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.3471201961074067,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.07193889598427018,
+    "benchmark_annual_volatility": 0.07193889598427018,
+    "strategy": {
+     "cagr": 0.04581243548456593,
+     "max_drawdown": -0.11978788477253821,
+     "return_per_drawdown": 0.38244631810268503
+    },
+    "benchmark": {
+     "cagr": 0.06555116678211403,
+     "max_drawdown": -0.13097217251612725,
+     "return_per_drawdown": 0.5004969034475044
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.029165354203435554,
    "holdout": {
     "trades": 23,
@@ -2327,7 +2670,7 @@
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Only 26 development trades.",
     "Worst point inside a trade: -17.2% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -2387,6 +2730,24 @@
     "10": 0.027324023120463756,
     "20": 0.026295670744967786
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.3261122845277272,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.06758511310754675,
+    "benchmark_annual_volatility": 0.06758511310754675,
+    "strategy": {
+     "cagr": 0.043037908924113744,
+     "max_drawdown": -0.11978788477253821,
+     "return_per_drawdown": 0.359284321664392
+    },
+    "benchmark": {
+     "cagr": 0.06162131293783313,
+     "max_drawdown": -0.1233080839507189,
+     "return_per_drawdown": 0.4997345750864201
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.02769518993917674,
    "holdout": {
     "trades": 23,
@@ -2425,10 +2786,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 14,
      "rest": 12,
-     "diff": -0.027231785344195,
+     "diff": -0.027231873085487246,
      "ci90": [
-      -0.04961856189456387,
-      -0.0063566174579938965
+      -0.04961871739693096,
+      -0.006356710610691524
      ],
      "p": 0.030996900309969003,
      "q": 0.1084891510848915
@@ -2439,10 +2800,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 17,
      "rest": 9,
-     "diff": 0.014186113499602478,
+     "diff": 0.014186042437755942,
      "ci90": [
-      0.0007526341053038726,
-      0.031814332732594465
+      0.0007524354171362235,
+      0.03181416418776983
      ],
      "p": 0.0788,
      "q": 0.20684999999999998
@@ -2475,10 +2836,10 @@
      "group_label": "a release within 5 sessions",
      "group": 13,
      "rest": 13,
-     "diff": 0.0014314786243917743,
+     "diff": 0.0014314021713346392,
      "ci90": [
-      -0.01570155431020292,
-      0.021292975235383736
+      -0.015701717770027813,
+      0.021292924205612827
      ],
      "p": 0.9419058094190581,
      "q": 0.941905809419058
@@ -2489,10 +2850,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.02497106583236482,
+     "diff": 0.024971121889637207,
      "ci90": [
-      0.016882521593980248,
-      0.03517764423743978
+      0.01688256439365903,
+      0.03517775761429897
      ],
      "p": 9.999000099990002e-05,
      "q": 0.0020997900209979003
@@ -2593,6 +2954,24 @@
     "10": 0.005457195707492948,
     "20": 0.004450732048126085
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5213248221417154,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.10804191912379131,
+    "benchmark_annual_volatility": 0.10804191912379131,
+    "strategy": {
+     "cagr": 0.033289508836625625,
+     "max_drawdown": -0.19233576641202554,
+     "return_per_drawdown": 0.17308017878126822
+    },
+    "benchmark": {
+     "cagr": 0.09789869048330946,
+     "max_drawdown": -0.1931424058006903,
+     "return_per_drawdown": 0.5068731026594656
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.008645255088591548,
    "holdout": {
     "trades": 66,
@@ -2646,7 +3025,7 @@
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "More than half of the gross profit came from 5 trades.",
     "Worst point inside a trade: -20.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
   },
@@ -2704,6 +3083,24 @@
     "5": 0.00529895898488703,
     "10": 0.004796058054929552,
     "20": 0.003790256195014692
+   },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.5108620745690964,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.10587356787895791,
+    "benchmark_annual_volatility": 0.1058735678789579,
+    "strategy": {
+     "cagr": 0.0289091705689124,
+     "max_drawdown": -0.23659107165698934,
+     "return_per_drawdown": 0.12219045446831159
+    },
+    "benchmark": {
+     "cagr": 0.09596898527250741,
+     "max_drawdown": -0.18947936002265453,
+     "return_per_drawdown": 0.5064878056429638
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
    "mean_gross_if_sold_next_open": 0.007963723224937602,
    "holdout": {
@@ -2816,6 +3213,24 @@
     "10": 0.007563329967615191,
     "20": 0.0065547580657457005
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.49517872996054274,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.10262327443843708,
+    "benchmark_annual_volatility": 0.10262327443843708,
+    "strategy": {
+     "cagr": 0.05127206602013623,
+     "max_drawdown": -0.1705452853870968,
+     "return_per_drawdown": 0.3006360797588803
+    },
+    "benchmark": {
+     "cagr": 0.09307309060293023,
+     "max_drawdown": -0.18397136863233043,
+     "return_per_drawdown": 0.505910736517584
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.008594102212994155,
    "holdout": {
     "trades": 63,
@@ -2868,7 +3283,7 @@
     "1993-2009 helped choose this signal (2026-11-08), so it can remove a Lead but cannot confirm one.",
     "Daily bars: no stops are simulated, and a day's high and low are not ordered.",
     "Worst point inside a trade: -20.9% at 1x.",
-    "Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).",
+    "Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.",
     "The exit decides at a close and sells at that close; the card shows the result if sold at the next open instead.",
     "No forward evidence yet (trades signalled after the development window)."
    ]
@@ -2928,6 +3343,24 @@
     "10": 0.0070822984248895705,
     "20": 0.006074208036075849
    },
+   "account_comparison": {
+    "status": "ok",
+    "fraction": 0.48771799162780816,
+    "sessions": 4243,
+    "strategy_annual_volatility": 0.10107707434722032,
+    "benchmark_annual_volatility": 0.10107707434722031,
+    "strategy": {
+     "cagr": 0.04770345668596576,
+     "max_drawdown": -0.1743446646422102,
+     "return_per_drawdown": 0.2736158102908552
+    },
+    "benchmark": {
+     "cagr": 0.09169410031366199,
+     "max_drawdown": -0.18134393646590596,
+     "return_per_drawdown": 0.5056364282182723
+    },
+    "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
+   },
    "mean_gross_if_sold_next_open": 0.008092833543826353,
    "holdout": {
     "trades": 63,
@@ -2966,10 +3399,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 29,
      "rest": 75,
-     "diff": -0.01270335584465623,
+     "diff": -0.01270340344539932,
      "ci90": [
-      -0.025296626782290475,
-      -0.0024280525344051156
+      -0.025296637024994788,
+      -0.002428154664090505
      ],
      "p": 0.029797020297970205,
      "q": 0.1084891510848915
@@ -2980,10 +3413,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 30,
      "rest": 74,
-     "diff": -0.002667544458055079,
+     "diff": -0.0026675154838950756,
      "ci90": [
-      -0.016879598294746556,
-      0.00965697232455546
+      -0.0168795442950587,
+      0.00965695755115646
      ],
      "p": 0.7481251874812519,
      "q": 0.941905809419058
@@ -2994,10 +3427,10 @@
      "group_label": "VIX 20 or higher",
      "group": 60,
      "rest": 44,
-     "diff": 0.001976953107786475,
+     "diff": 0.0019768942102148914,
      "ci90": [
-      -0.006031615071969373,
-      0.009337209881299768
+      -0.006031652238158297,
+      0.009337137747795887
      ],
      "p": 0.642935706429357,
      "q": 0.941905809419058
@@ -3008,10 +3441,10 @@
      "group_label": "VIX above VIX3M",
      "group": 38,
      "rest": 66,
-     "diff": 0.003917476736138097,
+     "diff": 0.003917383151107735,
      "ci90": [
-      -0.0075852429489544695,
-      0.015072301235789442
+      -0.007585287213079507,
+      0.015072299346660305
      ],
      "p": 0.5475452454754525,
      "q": 0.941905809419058
@@ -3022,10 +3455,10 @@
      "group_label": "a release within 5 sessions",
      "group": 51,
      "rest": 53,
-     "diff": -0.0011679322572554123,
+     "diff": -0.0011678643863408137,
      "ci90": [
-      -0.009698096579241014,
-      0.006339504991988916
+      -0.009698006779857736,
+      0.006339569646981353
      ],
      "p": 0.8115188481151885,
      "q": 0.941905809419058
@@ -3036,10 +3469,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.004971486621817155,
+     "diff": 0.004971510663249009,
      "ci90": [
-      0.0009030101332600798,
-      0.008318135555367786
+      0.0009029979781192005,
+      0.008318182812665914
      ],
      "p": 0.025097490250974904,
      "q": 0.1084891510848915
@@ -3083,5 +3516,6 @@
     "No forward evidence yet (trades signalled after the development window)."
    ]
   }
- ]
+ ],
+ "filter_status": "compatible"
 }

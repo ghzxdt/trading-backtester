@@ -11,3 +11,5 @@ November 29, 2026. The user authorized improvements across the existing research
 Use **Run trade simulation**, then **Run filter tests** against the same committed code and data snapshot, and rebuild Research. The Review page shows the added account comparison. Source metadata and incompatible-data warnings are preferable to silently mixing results from different runs.
 
 The research app's [usage guide](../../trading-research/docs/USING_INTRADAY_AND_REVIEW.md) describes the complete workflow.
+
+Validation: 57 tests passed; all ten provenance tests passed again after adding the trade-list CSV hash. Trade and filter runs on committed code `d3196f1` generated the November 29 reports at 20:09:32 and 20:09:50 UTC. They preserve the same six Lead verdicts, export compatible evidence and append two normal trial records (20 total). The original holdout ledger bytes remain unchanged. Research's offline rebuild and browser/API checks passed, including the six equal-volatility comparison rows.
