@@ -1,0 +1,3 @@
+# Evidence identities hash exact bytes; checkout must not rewrite line endings.
+exports/*.json -text
+exports/trades/*.csv -text
