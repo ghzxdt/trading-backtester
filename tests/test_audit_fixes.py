@@ -348,10 +348,8 @@ class RunnerTests(unittest.TestCase):
             self.assertTrue(all(t["holdout_source"] is None or t["holdout_source"].startswith("ledger") for t in again["tests"]))
             self.assertEqual([t["holdout_p"] for t in again["tests"]], [t["holdout_p"] for t in record["tests"]])
             self.assertEqual(len(registry.read(tmp / "holdout_ledger.jsonl")), stored)
-            self.assertEqual(run_splits.main(["--resamples", "200"]), 0)  # partial: no labels, nothing stored
-            partial = registry.read(tmp / "trials.jsonl")[-1]
-            self.assertEqual(partial["family"], "partial")
-            self.assertTrue(all(t["verdict"] == run_trades.PARTIAL for t in partial["tests"]))
+            with self.assertRaisesRegex(ValueError, "Holdout settings changed"):
+                run_splits.main(["--resamples", "200"])  # different statistical settings cannot borrow cached results
             self.assertEqual(len(registry.read(tmp / "holdout_ledger.jsonl")), stored)
             cards = json.loads((tmp / "exports" / "evidence.json").read_text(encoding="utf-8"))["cards"]
             self.assertEqual(len(cards), 24)

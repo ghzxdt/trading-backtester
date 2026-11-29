@@ -43,13 +43,50 @@ class HoldoutLedger:
 
     def __init__(self, path: Path | None):
         self.path, self.stored, self.pending = path, {}, {}
-        for row in registry.read(path) if path else []:
+        self.identity = None
+        self._trials = None
+        self.rows = registry.read(path) if path else []
+        for row in self.rows:
             for key, result in row["entries"].items():
                 self.stored.setdefault(key, {"result": result, "first_run_at": row["run_at"],
-                                             "code": row["code"], "data": row["data"]})
+                                             "code": row["code"], "data": row["data"], "row": row})
+
+    @staticmethod
+    def settings(cfg, seed, draws, method):
+        return {"holdout": cfg.get("holdout"), "development": cfg.get("development"),
+                "etf_cost_bps": cfg.get("costs_round_trip_bps", {}).get("etf"),
+                "verdict_cost": cfg.get("verdict_cost", "etf"), "seed": seed, "draws": draws, "method": method}
+
+    def configure(self, cfg, seed, draws, method):
+        self.identity = self.settings(cfg, seed, draws, method)
+
+    def _check(self, entry):
+        if self.identity is None:
+            return  # backwards-compatible low-level reader; all production runners configure it
+        row = entry["row"]
+        saved = row.get("holdout_identity")
+        if saved is None:
+            if self._trials is None:
+                self._trials = registry.read(self.path.with_name("trials.jsonl")) if self.path else []
+            trials = self._trials
+            matches = [t for t in trials if all(t.get(k) == row.get(k) for k in ("run_at", "code", "data"))]
+            if len(matches) != 1 or not isinstance(matches[0].get("settings"), dict):
+                raise ValueError("Holdout provenance is unavailable; cached results cannot be reused or recomputed.")
+            trial = matches[0]
+            # Methods 2 and 3 have the same historical holdout; 3 only freezes development.
+            if trial.get("method") not in (2, 3):
+                raise ValueError("Unknown legacy holdout method; refusing reuse.")
+            method = {None: "study-holdout-v2", "trade_simulation": "trade-holdout-v2",
+                      "filter_tests": "filter-holdout-v2"}.get(trial.get("kind"))
+            saved = self.settings(trial["settings"], row["seed"], row["draws"], method)
+        if saved != self.identity:
+            raise ValueError("Holdout settings changed (costs, windows, seed, draws or method). "
+                             "The saved first look is preserved; automatic recomputation is refused.")
 
     def get(self, key: str) -> dict | None:
         entry = self.stored.get(key)
+        if entry is not None:
+            self._check(entry)
         return None if entry is None else entry["result"]
 
     def source(self, key: str) -> str | None:
@@ -65,6 +102,7 @@ class HoldoutLedger:
         if not self.path or not self.pending:
             return 0
         registry.append(self.path, {"run_at": run_at, "code": code, "data": data, "seed": seed, "draws": draws,
+                                    "holdout_identity": self.identity,
                                     "entries": self.pending})
         added, self.pending = len(self.pending), {}
         return added

@@ -1,5 +1,13 @@
 # Trading backtester log
 
+## 2026-11-29: Evidence integrity and account comparisons
+User authorized implementing audit recommendations in both existing apps. Added an equal-account-volatility
+diagnostic and explicit legacy benchmark labels, export source hashes and compatible-filter gating, holdout
+settings validation with read-only legacy provenance recovery, and weekly clean-code/index/branch guards.
+Indicator-study method 4 blocks new holdout looks and removes confirmation labels from boundary-contaminated
+legacy results; bounded outcomes are tested synthetically. Trade/filter method 3 and registered rule locks stay
+unchanged. Details: docs/INTEGRITY_UPDATE_2026-11-29.md. No new signal or parameter optimization.
+
 ## Pick up here (next session)
 
 **Update (2026-11-21).** The weekly run of 2026-11-21 (data through 2026-11-20) has 6 Leads of 24, all QQQ, and no

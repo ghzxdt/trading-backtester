@@ -11,7 +11,7 @@ from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-CODE_PATHS = ("backtester", "run_studies.py", "run_trades.py", "config.json")  # what decides a result
+CODE_PATHS = ("backtester", "run_studies.py", "run_trades.py", "run_splits.py", "rule_lock.json", "config.json")
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 

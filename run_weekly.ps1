@@ -5,7 +5,7 @@
 #
 # Runs run_trades.py with the registered settings, then commits only the files a run writes (trial record,
 # holdout ledger, report, export, trade list) and pushes main. Code changes in progress are never committed; if
-# there are any, the run's record says "+dirty". Everything is logged to work\weekly_run.log.
+# there are any, the task refuses the run. Everything is logged to work\weekly_run.log.
 $ErrorActionPreference = 'Continue'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $python = Join-Path $here '..\trading-research\.venv\Scripts\python.exe'
@@ -28,6 +28,14 @@ function Invoke-Logged([string]$exe, [string[]]$arguments) {
 Set-Location $here
 $env:Path = 'C:\Program Files\Git\cmd;' + $env:Path  # so the run can name its commit
 Write-Log 'Weekly trade simulation starting.'
+
+# Never turn unfinished code or somebody else's staged changes into an automatic published run.
+$branch = & $git branch --show-current
+if ($LASTEXITCODE -ne 0 -or $branch -ne 'main') { Write-Log 'Refused: main is not checked out.'; exit 3 }
+& $git diff --cached --quiet
+if ($LASTEXITCODE -ne 0) { Write-Log 'Refused: the index already contains changes.'; exit 3 }
+$dirtyCode = & $git status --porcelain -- backtester run_trades.py run_studies.py run_splits.py config.json rule_lock.json run_weekly.ps1
+if ($LASTEXITCODE -ne 0 -or $dirtyCode) { Write-Log 'Refused: commit and validate code changes before a weekly run.'; exit 3 }
 
 $code = Invoke-Logged $python @('-B', 'run_trades.py')
 if ($code -ne 0) {

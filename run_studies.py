@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 REPORTS = HERE / "reports"
 TRIALS = HERE / "trials.jsonl"
 LEDGER = HERE / "holdout_ledger.jsonl"
-METHOD = 3  # 3 (2026-11-18): development window fixed at lead_v3.DEV_END, outcomes known by then; forward apart.
+METHOD = 4  # 4: bounded diagnostic outcomes; old holdout retained as historical only, new looks blocked.
 # 2 (2026-11-13): one random stream per test, holdout read from the ledger. 1: one shared stream.
 PARTIAL = "Partial run (no verdict)"
 
@@ -45,11 +45,19 @@ def is_registered(symbols, horizons, draws, seed) -> bool:
     return (tuple(symbols), tuple(horizons), draws, seed) == (catalog.SYMBOLS, catalog.HORIZONS, catalog.DRAWS, catalog.SEED)
 
 
+def bounded_forward(frame, horizon, end):
+    """An outcome beyond the period boundary is unknown inside that period."""
+    known = frame[frame.index <= pd.Timestamp(end)]
+    return forward_return(known, horizon, "close").reindex(frame.index)
+
+
 def run(symbols, horizons, draws, seed, cfg=None, root=None, ledger: HoldoutLedger | None = None) -> list[dict]:
     """`ledger=None` computes the holdout in memory and stores nothing (tests and rebuild checks)."""
     cfg = cfg or data.config()
     root = root or data.research_root(cfg)
     registered = is_registered(symbols, horizons, draws, seed)
+    if ledger is not None:
+        ledger.configure(cfg, seed, draws, "study-holdout-v2")
     cost = cfg["costs_round_trip_bps"][cfg.get("verdict_cost", "etf")] / 1e4
     rows = []
     for symbol in symbols:
@@ -66,10 +74,11 @@ def run(symbols, horizons, draws, seed, cfg=None, root=None, ledger: HoldoutLedg
             for h in horizons:
                 who = (study.name, study.version, symbol, h)  # each test draws from its own random stream
                 close_fwd = forward_return(frame, h, "close")
+                bounded_hold_fwd = bounded_forward(frame, h, cfg["holdout"]["end"])
                 dev_fwd = forward_return(known, h, "close").reindex(frame.index)
                 holdout, source = holdout_result(
-                    ledger, registered, f"study|{study.name}@{study.version}|{symbol}|h{h}", bool(hold_mask.any()),
-                    lambda: evaluate(signal, close_fwd, hold_mask, h, draws, rng_for(seed, *who, "holdout")))
+                    ledger, False, f"study|{study.name}@{study.version}|{symbol}|h{h}", bool(hold_mask.any()),
+                    lambda: evaluate(signal, bounded_hold_fwd, hold_mask, h, draws, rng_for(seed, *who, "holdout")))
                 dev = evaluate(signal, dev_fwd, dev_mask, h, draws, rng_for(seed, *who, "development"))
                 later = close_fwd[after & signal.to_numpy() & close_fwd.notna().to_numpy()]
                 rows.append({"study": study.name, "version": study.version, "description": study.description,
@@ -91,6 +100,10 @@ def run(symbols, horizons, draws, seed, cfg=None, root=None, ledger: HoldoutLedg
         row["q"] = q
     for row in rows:
         row["verdict"] = verdict(row["dev"], row["holdout"], row.get("q"), cost)
+        if ledger is not None:
+            row["verdict"] = "Historical only (holdout boundary review required)"
+            row["holdout_boundary_note"] = ("Stored legacy results can include outcomes after the holdout end. "
+                                            "No new holdout look or confirmation is permitted under this version.")
     return rows
 
 
@@ -107,6 +120,9 @@ def holdout_note(rows) -> list[str]:
     sources = [r.get("holdout_source") or "" for r in rows if r.get("holdout") is not None]
     first, stored = sum(s.startswith("first look") for s in sources), sum(s.startswith("ledger") for s in sources)
     lines = []
+    if any(r.get("holdout_boundary_note") for r in rows):
+        lines += ["**Boundary review:** legacy indicator-study holdouts may include outcomes after 2009. "
+                  "They are historical context only. No new holdout look is taken until a corrected method is preregistered.", ""]
     if rows and rows[0].get("verdict") == PARTIAL:
         lines += ["**Partial run.** This is not the registered set of symbols, horizons, seed and draws, so there are "
                   "no q-values or verdicts, and the holdout was not evaluated (stored results are shown where they "

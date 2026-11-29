@@ -14,6 +14,7 @@ and current stage. The links are kept here because the ledger has no structured 
 from __future__ import annotations
 
 import json
+import hashlib
 from pathlib import Path
 
 import pandas as pd
@@ -60,7 +61,7 @@ def _limitations(row: dict) -> list[str]:
     if risk.get("mae_worst") is not None and risk["mae_worst"] < -0.10:
         out.append(f"Worst point inside a trade: {risk['mae_worst']:.1%} at 1x.")
     if row["mode"] == "etf_close":
-        out.append("Needs a market-on-close order placed on an estimate of the close (about 3:50 PM ET).")
+        out.append("Close-price model: an executable auction policy, broker cutoff and fill rules are not validated.")
     if row["exit"] == "close_above_sma5":
         out.append("The exit decides at a close and sells at that close; the card shows the result if sold at the next "
                    "open instead.")
@@ -101,6 +102,7 @@ def build(trades: dict, filters: dict | None, ideas: dict[int, dict]) -> dict:
                                                        "trades_mae_below_10pct", "mfe_median")},
             "mean_net_without_best3": risk.get("mean_net_without_best3"), "profit_factor": risk.get("profit_factor"),
             "mean_net_at_cost_bp": risk.get("mean_net_at_cost_bp"),
+            "account_comparison": dev.get("equal_account_volatility"),
             "mean_gross_if_sold_next_open": risk.get("mean_gross_exit_next_open"),
             "holdout": {"trades": hold.get("trades"), "excess": hold_v2.get("mean_excess"), "p": hold_v2.get("p"),
                         "independent": False} if hold else None,
@@ -126,12 +128,20 @@ def write(exports: Path, research_root: Path | None) -> Path | None:
     source = exports / "trade_simulation.json"
     if not source.exists():
         return None
-    trades = json.loads(source.read_text(encoding="utf-8"))
+    raw = source.read_bytes()
+    trades = json.loads(raw)
     if trades.get("verdict_version") != lead_v3.VERSION:
         return None  # an export from before v3 lacks the fields a card needs
     filters_path = exports / "filter_tests.json"
     filters = json.loads(filters_path.read_text(encoding="utf-8")) if filters_path.exists() else None
+    compatible = bool(filters and all(filters.get(k) == trades.get(k) and trades.get(k)
+                                     for k in ("code", "data_fingerprint"))
+                      and filters.get("development") == trades.get("periods", {}).get("development"))
+    if not compatible:
+        filters = None
     payload = build(trades, filters, read_ideas(research_root))
+    payload["generated_from"]["trade_simulation"]["sha256"] = hashlib.sha256(raw).hexdigest()
+    payload["filter_status"] = "compatible" if compatible else "unavailable: different or missing input/run identity"
     target = exports / "evidence.json"
     tmp = target.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, indent=1, default=lambda x: x.item() if hasattr(x, "item") else str(x)),

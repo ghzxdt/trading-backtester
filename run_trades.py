@@ -14,6 +14,7 @@ trials.jsonl.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,7 +27,9 @@ from backtester.ledger import HoldoutLedger, holdout_result, rng_for
 from backtester.report_html import render
 from backtester.strategies import EXITS, MODES, SIGNALS, SYMBOLS, signal_rule
 from backtester.study import bh_qvalues
-from run_studies import METHOD, PARTIAL, code_version, period_mask
+from run_studies import PARTIAL, code_version, period_mask
+
+METHOD = 3  # trade outcomes and registered verdicts are unchanged
 
 HERE = Path(__file__).resolve().parent
 REPORTS = HERE / "reports"
@@ -79,6 +82,8 @@ def leveraged_pricing(frame: pd.DataFrame, lev: pd.DataFrame | None, name: str |
 def _evaluate(frame, signal, exit_rule, mask, mode, cfg, draws, seed, who, period, trades, priced) -> dict:
     out = simulate.evaluate(frame, signal, exit_rule, mask, mode, cfg, draws, rng_for(seed, *who, period), trades, priced)
     out.update(lead_v2.evaluate(frame, trades, priced, mask, mode, cfg, rng_for(seed, *who, period, "v2")))
+    from backtester.account_comparison import evaluate as account_comparison
+    out["equal_account_volatility"] = account_comparison(frame, trades, mask, mode, cfg)
     return out
 
 
@@ -91,6 +96,8 @@ def run(draws: int, seed: int, cfg=None, root=None, symbols=SYMBOLS,
     cfg = cfg or data.config()
     root = root or data.research_root(cfg)
     registered = is_registered(symbols, draws, seed)
+    if ledger is not None:
+        ledger.configure(cfg, seed, draws, "trade-holdout-v2")
     rows, signal_days, full, lists = [], {}, {}, []
     for symbol in symbols:
         frame = data.load(symbol, root)
@@ -264,7 +271,9 @@ def period_lines(label: str, results: list[dict | None]) -> list[str]:
         ("Excess, 90% interval, bp", lambda r: bp_range((r.get("v2") or {}).get("ci90"))),
         ("Quarters with trades", lambda r: "–" if not r.get("v2") else str(r["v2"]["quarters"])),
         ("Share of gross profit from the best 5 trades", lambda r: "–" if not r.get("v2") else pct(r["v2"]["top5_share"], 0)),
-        ("CAGR: strategy / risk-matched buy-and-hold", lambda r: f"{pct(r['strategy']['cagr'], 2, True)} / {pct((r.get('risk_matched') or {}).get('cagr'), 2, True)}"),
+        ("CAGR: strategy / legacy exposure-scaled benchmark (not equal account volatility)", lambda r: f"{pct(r['strategy']['cagr'], 2, True)} / {pct((r.get('risk_matched') or {}).get('cagr'), 2, True)}"),
+        ("Retrospective equal-account-volatility ETF CAGR", lambda r: pct(((r.get('equal_account_volatility') or {}).get('benchmark') or {}).get('cagr'), 2, True)),
+        ("Annual volatility: strategy / equal-vol ETF", lambda r: f"{pct((r.get('equal_account_volatility') or {}).get('strategy_annual_volatility'), 2)} / {pct((r.get('equal_account_volatility') or {}).get('benchmark_annual_volatility'), 2)}"),
         ("Return per unit of volatility: strategy / index", lambda r: f"{ratio(r.get('per_volatility'))} / {ratio(r.get('index_per_volatility'))}"),
         ("v1 random-entry percentile", lambda r: "–" if r.get("random_percentile") is None else f"{r['random_percentile']:.0f}"),
         ("CAGR: strategy / time-matched buy-and-hold", lambda r: f"{pct(r['strategy']['cagr'], 2, True)} / {pct(r['matched']['cagr'], 2, True)}"),
@@ -443,7 +452,7 @@ def compact(result: dict | None) -> dict | None:
     if result is None:
         return None
     keep = ("trades", "exposure", "win_rate", "mean_gross", "mean_net", "avg_win", "avg_loss", "mean_sessions",
-            "random_percentile", "v2", "risk_matched", "risk_fraction", "per_volatility", "index_per_volatility", "risk")
+            "random_percentile", "v2", "risk_matched", "risk_fraction", "per_volatility", "index_per_volatility", "risk", "equal_account_volatility")
     return {**{k: result.get(k) for k in keep}, "strategy": result["strategy"], "matched": result["matched"]}
 
 
@@ -548,7 +557,7 @@ def main(argv=None) -> int:
     write_json(EXPORTS / "trade_simulation.json",
                export(rows, signal_days, cfg, fingerprint, version, started, path.name, full,
                       {"seed": args.seed, "draws": args.draws, "settings": runlog.settings(cfg),
-                       "trade_list": trades_name}, changes))
+                       "trade_list": trades_name, "trade_list_sha256": hashlib.sha256(trades_path.read_bytes()).hexdigest()}, changes))
     evidence.write(EXPORTS, data.research_root(cfg))
     print(f"Wrote {path}, {trades_name} ({len(trades)} trades), exports/trade_simulation.json ({len(rows)} results) and "
           f"exports/evidence.json; {registry.total_tests(TRIALS)} tests recorded in total.")

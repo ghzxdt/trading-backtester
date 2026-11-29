@@ -23,7 +23,9 @@ from backtester import data, evidence, lead_v3, lock, registry, runlog, splits
 from backtester.ledger import HoldoutLedger, holdout_result, rng_for
 from backtester.report_html import render
 from backtester.study import bh_qvalues
-from run_studies import METHOD, PARTIAL, code_version, period_mask
+from run_studies import PARTIAL, code_version, period_mask
+
+METHOD = 3  # filter calculations are unchanged
 
 HERE = Path(__file__).resolve().parent
 REPORTS = HERE / "reports"
@@ -42,6 +44,8 @@ def run(resamples: int, seed: int, cfg=None, root=None, ledger: HoldoutLedger | 
     cfg = cfg or data.config()
     root = root or data.research_root(cfg)
     registered = is_registered(resamples, seed)
+    if ledger is not None:
+        ledger.configure(cfg, seed, resamples, "filter-holdout-v2")
     context = data.load_context(root)
     spy = data.load("SPY", root)
     frames, rows = {}, []

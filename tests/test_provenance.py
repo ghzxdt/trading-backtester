@@ -191,17 +191,17 @@ class SeedAndLedgerTests(unittest.TestCase):
             self.assertFalse((tmp / "holdout_ledger.jsonl").exists())
             self.assertEqual(run_studies.main([]), 0)                                         # registered: first look
             first_looks = calls.count("2004")
-            self.assertEqual(first_looks, 90)
+            self.assertEqual(first_looks, 0)  # boundary repair cannot silently consume a new holdout look
             self.assertEqual(run_studies.main([]), 0)                                         # again: ledger only
             self.assertEqual(calls.count("2004"), first_looks)
             one, two = registry.read(tmp / "trials.jsonl")[-2:]
-            self.assertTrue(all(t["holdout_source"].startswith("first look") for t in one["tests"]))
-            self.assertTrue(all(t["holdout_source"].startswith("ledger") for t in two["tests"]))
+            self.assertTrue(all(t["holdout_p"] is None for t in one["tests"]))
+            self.assertTrue(all(t["holdout_p"] is None for t in two["tests"]))
             self.assertEqual([(t["holdout_p"], t["verdict"]) for t in one["tests"]],
                              [(t["holdout_p"], t["verdict"]) for t in two["tests"]])
             self.assertEqual((one["family"], registry.read(tmp / "trials.jsonl")[0]["family"]), ("registered", "partial"))
             text = (tmp / "reports" / two["report"]).read_text(encoding="utf-8")
-            self.assertIn("90 results read from `holdout_ledger.jsonl`", text)
+            self.assertIn("Historical only (holdout boundary review required)", text)
 
     def test_a_rule_changed_under_its_version_stops_the_run(self):
         self.assertEqual(lock.check(), lock.marks())  # the code matches rule_lock.json
