@@ -3,23 +3,23 @@
  "schema": 1,
  "generated_from": {
   "trade_simulation": {
-   "generated_at": "2026-11-30T01:04:33+00:00",
-   "report": "2026-11-30-010433-trade-simulation.md",
-   "code": "efa4f03",
-   "data_fingerprint": "77739ebb47203c9b",
-   "sha256": "c7182da70d892efe9597bee9d776dc87bcfae8dc3aa1a6ff021c5ee5c577b4ea"
+   "generated_at": "2026-11-30T21:52:51+00:00",
+   "report": "2026-11-30-215251-trade-simulation.md",
+   "code": "e56b5d3",
+   "data_fingerprint": "4fe13489f584c632",
+   "sha256": "079126fda16eac4725df79b9dd2472d96124733d16df5b27caeddb2efa1686c3"
   },
   "filter_tests": {
-   "generated_at": "2026-11-30T01:04:41+00:00",
-   "report": "2026-11-30-010441-filter-tests.md",
-   "code": "efa4f03"
+   "generated_at": "2026-11-30T21:52:56+00:00",
+   "report": "2026-11-30-215256-filter-tests.md",
+   "code": "e56b5d3"
   }
  },
  "data_through": {
-  "SPY": "2026-11-27",
-  "QQQ": "2026-11-27"
+  "SPY": "2026-11-30",
+  "QQQ": "2026-11-30"
  },
- "trade_list": "exports/trades/2026-11-30-010433-trade-simulation.csv",
+ "trade_list": "exports/trades/2026-11-30-215251-trade-simulation.csv",
  "wording": "Historical tendencies with their sample sizes and intervals, not probabilities of success.",
  "cards": [
   {
@@ -45,57 +45,57 @@
    "trades": 192,
    "quarters": 67,
    "win_rate": 0.6354166666666666,
-   "mean_net": 0.0056562348815225065,
-   "excess": 0.0030253972872183415,
+   "mean_net": 0.0056562116997624845,
+   "excess": 0.003025374254587203,
    "excess_ci90": [
-    -0.0004939549806685712,
-    0.006332548039009077
+    -0.0004939845615692843,
+    0.0063325273857135055
    ],
    "p": 0.07739226077392261,
    "q": 0.16478352164783522,
-   "best5_share": 0.41437077217471296,
+   "best5_share": 0.4143717693153071,
    "net_distribution": {
-    "net_p10": -0.024426748130236108,
-    "median_net": 0.00541569949340015,
-    "net_p90": 0.03788938257675707,
-    "worst_net": -0.12554423824161665,
-    "best_net": 0.17334706958500923
+    "net_p10": -0.02442650459183756,
+    "median_net": 0.005415655712322609,
+    "net_p90": 0.037888790812587184,
+    "worst_net": -0.12554429175397408,
+    "best_net": 0.17334666953516153
    },
    "inside_trades": {
-    "mae_median": -0.011758227100627239,
-    "mae_p10": -0.04403793805025772,
-    "mae_worst": -0.13444930027135438,
+    "mae_median": -0.011758227485121064,
+    "mae_p10": -0.044038003048818164,
+    "mae_worst": -0.13444935323876628,
     "trades_mae_below_5pct": 16,
     "trades_mae_below_10pct": 3,
-    "mfe_median": 0.01592445201676318
+    "mfe_median": 0.015924334311768318
    },
-   "mean_net_without_best3": 0.0039860095063480845,
-   "profit_factor": 1.7473308413819961,
+   "mean_net_without_best3": 0.003985987350865775,
+   "profit_factor": 1.7473270259130278,
    "mean_net_at_cost_bp": {
-    "2": 0.0056562348815225065,
-    "5": 0.005354477659613703,
-    "10": 0.004851548956432254,
-    "20": 0.0038456915500694436
+    "2": 0.0056562116997624845,
+    "5": 0.005354454484809596,
+    "10": 0.004851525793221347,
+    "20": 0.003845668410044941
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.648980223619751,
+    "fraction": 0.6489808896988022,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.11071467262470912,
-    "benchmark_annual_volatility": 0.11071467262470912,
+    "strategy_annual_volatility": 0.11071480408611985,
+    "benchmark_annual_volatility": 0.11071480408611985,
     "strategy": {
-     "cagr": 0.061109535208719645,
-     "max_drawdown": -0.3065391510118146,
-     "return_per_drawdown": 0.1993531169085947
+     "cagr": 0.061109254811030356,
+     "max_drawdown": -0.3065393379347001,
+     "return_per_drawdown": 0.1993520806261023
     },
     "benchmark": {
-     "cagr": 0.09245016978245935,
-     "max_drawdown": -0.2289564303554651,
-     "return_per_drawdown": 0.40378935694850904
+     "cagr": 0.09245026348421792,
+     "max_drawdown": -0.22895641147145118,
+     "return_per_drawdown": 0.4037897995083909
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.007300492596206185,
+   "mean_gross_if_sold_next_open": 0.00730047314943097,
    "holdout": {
     "trades": 218,
     "excess": 0.006850984587282217,
@@ -105,26 +105,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.02669853233842969,
+    "mean_excess": -0.026698532184663528,
     "mean_net": -0.02406174995820043,
-    "band_lower": -0.0567831799791664,
+    "band_lower": -0.056783206446585306,
     "status": "too few",
-    "development_mean_excess": 0.0030253972872183415,
-    "development_sd": 0.029904288633192368,
+    "development_mean_excess": 0.003025374254587203,
+    "development_sd": 0.029904290350586255,
     "last_signal": "2026-11-16"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 192,
-    "mean_net": 0.015652761679085917,
-    "median_net": 0.01354637521027835,
+    "mean_net": 0.015652734978274706,
+    "median_net": 0.01354628749802278,
     "win_rate": 0.6197916666666666,
-    "worst_net": -0.4175465145086341,
-    "mae_median": -0.03674857555908689,
-    "mae_worst": -0.4243624269905254,
-    "mean_gross": 0.015855932865659023,
-    "mean_gross_1x": 0.005857406362795044,
-    "ratio_to_1x": 2.706988705166918
+    "worst_net": -0.41754639965784546,
+    "mae_median": -0.03674880319124807,
+    "mae_worst": -0.4243623134837289,
+    "mean_gross": 0.015855906159506584,
+    "mean_gross_1x": 0.00585738317639774,
+    "ratio_to_1x": 2.7069948613568227
    },
    "filters": [],
    "ideas": [
@@ -174,57 +174,57 @@
    "trades": 192,
    "quarters": 67,
    "win_rate": 0.5833333333333334,
-   "mean_net": 0.0037458099531472618,
-   "excess": 0.0014772449886854319,
+   "mean_net": 0.003745805723182132,
+   "excess": 0.0014772408909665552,
    "excess_ci90": [
-    -0.001868347837412086,
-    0.0047332340915927475
+    -0.0018683650320948564,
+    0.0047331822436118
    ],
    "p": 0.22357764223577642,
    "q": 0.2682931706829317,
-   "best5_share": 0.5278006784129377,
+   "best5_share": 0.527800384524082,
    "net_distribution": {
-    "net_p10": -0.025710853271641253,
-    "median_net": 0.005329630978601174,
-    "net_p90": 0.032786286062891364,
-    "worst_net": -0.15752523227747905,
-    "best_net": 0.11593580366474354
+    "net_p10": -0.025711254193993702,
+    "median_net": 0.005329810804973523,
+    "net_p90": 0.03278623743466627,
+    "worst_net": -0.15752513423984205,
+    "best_net": 0.1159357433376329
    },
    "inside_trades": {
-    "mae_median": -0.012999956080528896,
-    "mae_p10": -0.042355162324026176,
-    "mae_worst": -0.16610461432646018,
+    "mae_median": -0.013000037713069845,
+    "mae_p10": -0.04235486774230792,
+    "mae_worst": -0.1661045172871941,
     "trades_mae_below_5pct": 16,
     "trades_mae_below_10pct": 2,
-    "mfe_median": 0.014119448959016512
+    "mfe_median": 0.01411927475975594
    },
-   "mean_net_without_best3": 0.002304715702394193,
-   "profit_factor": 1.4702050387820884,
+   "mean_net_without_best3": 0.0023047168736770166,
+   "profit_factor": 1.4702045231264416,
    "mean_net_at_cost_bp": {
-    "2": 0.0037458099531472618,
-    "5": 0.0034446259733653933,
-    "10": 0.0029426526737288353,
-    "20": 0.001938706074455841
+    "2": 0.003745805723182132,
+    "5": 0.0034446217446695115,
+    "10": 0.00294264844714835,
+    "20": 0.0019387018521061724
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.6275318342989549,
+    "fraction": 0.6275324779184387,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.10705562213972761,
-    "benchmark_annual_volatility": 0.10705562213972761,
+    "strategy_annual_volatility": 0.10705574918032214,
+    "benchmark_annual_volatility": 0.10705574918032212,
     "strategy": {
-     "cagr": 0.038750508244338455,
-     "max_drawdown": -0.34103905632213305,
-     "return_per_drawdown": 0.11362484010551606
+     "cagr": 0.03875046513450808,
+     "max_drawdown": -0.34103865843823855,
+     "return_per_drawdown": 0.11362484626218912
     },
     "benchmark": {
-     "cagr": 0.08947683879281265,
-     "max_drawdown": -0.22198978423071092,
-     "return_per_drawdown": 0.4030673713337214
+     "cagr": 0.0894769296128648,
+     "max_drawdown": -0.2219897643854286,
+     "return_per_drawdown": 0.40306781648504714
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.00538098347042609,
+   "mean_gross_if_sold_next_open": 0.005380982918228516,
    "holdout": {
     "trades": 218,
     "excess": 0.005358069577737672,
@@ -234,26 +234,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.02427359906240881,
+    "mean_excess": -0.02427359892931639,
     "mean_net": -0.021999883929136765,
-    "band_lower": -0.05530824017579933,
+    "band_lower": -0.05530820313825004,
     "status": "too few",
-    "development_mean_excess": 0.0014772449886854319,
-    "development_sd": 0.02839274258224238,
+    "development_mean_excess": 0.0014772408909665552,
+    "development_sd": 0.028392722014608296,
     "last_signal": "2026-11-16"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 192,
-    "mean_net": 0.010205114696334913,
-    "median_net": 0.014543795995877629,
+    "mean_net": 0.0102050925338669,
+    "median_net": 0.014543865221974706,
     "win_rate": 0.5833333333333334,
-    "worst_net": -0.4772155580126033,
-    "mae_median": -0.038634478223239344,
-    "mae_worst": -0.48333321906578497,
-    "mean_gross": 0.010407196135562007,
-    "mean_gross_1x": 0.003946599273001843,
-    "ratio_to_1x": 2.6370035100234883
+    "worst_net": -0.4772156025240609,
+    "mae_median": -0.038634509276221696,
+    "mae_worst": -0.48333326305636626,
+    "mean_gross": 0.010407173968660616,
+    "mean_gross_1x": 0.0039465950421905495,
+    "ratio_to_1x": 2.6370007202168213
    },
    "filters": [],
    "ideas": [
@@ -303,57 +303,57 @@
    "trades": 188,
    "quarters": 67,
    "win_rate": 0.723404255319149,
-   "mean_net": 0.0039496298537384815,
-   "excess": 0.0021629039341440294,
+   "mean_net": 0.00394962384985647,
+   "excess": 0.002162898052365643,
    "excess_ci90": [
-    -0.0010316627883006227,
-    0.005026677430307576
+    -0.0010316969946242488,
+    0.0050266746962011055
    ],
    "p": 0.12098790120987901,
    "q": 0.21289299641464426,
-   "best5_share": 0.24941015596808566,
+   "best5_share": 0.24941128452042782,
    "net_distribution": {
-    "net_p10": -0.016372543883893313,
-    "median_net": 0.008219592421186861,
-    "net_p90": 0.02105335711298913,
-    "worst_net": -0.18237939518732782,
-    "best_net": 0.04737516854627555
+    "net_p10": -0.016372091561963845,
+    "median_net": 0.008219558281333916,
+    "net_p90": 0.021053243574477094,
+    "worst_net": -0.18237932285604852,
+    "best_net": 0.04737577779017976
    },
    "inside_trades": {
-    "mae_median": -0.010498783666806122,
-    "mae_p10": -0.04455709534381106,
-    "mae_worst": -0.19941884246873653,
+    "mae_median": -0.010498822321732548,
+    "mae_p10": -0.0445571210118022,
+    "mae_worst": -0.19941877164486177,
     "trades_mae_below_5pct": 16,
     "trades_mae_below_10pct": 5,
-    "mfe_median": 0.011396536187193052
+    "mfe_median": 0.011396712083301397
    },
-   "mean_net_without_best3": 0.0033169953598899547,
-   "profit_factor": 1.7234402873488723,
+   "mean_net_without_best3": 0.0033169860631226318,
+   "profit_factor": 1.7234398430370286,
    "mean_net_at_cost_bp": {
-    "2": 0.0039496298537384815,
-    "5": 0.0036483847157547976,
-    "10": 0.0031463094857818747,
-    "20": 0.002142159025836143
+    "2": 0.00394962384985647,
+    "5": 0.0036483787136743122,
+    "10": 0.0031463034867039333,
+    "20": 0.0021421530327632903
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5839899262430644,
+    "fraction": 0.5839908897228062,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.09962746343717886,
-    "benchmark_annual_volatility": 0.09962746343717886,
+    "strategy_annual_volatility": 0.09962764384903065,
+    "benchmark_annual_volatility": 0.09962764384903065,
     "strategy": {
-     "cagr": 0.041612723462931545,
-     "max_drawdown": -0.2709175897663699,
-     "return_per_drawdown": 0.1535991941269555
+     "cagr": 0.041612654284876927,
+     "max_drawdown": -0.27091844550503286,
+     "return_per_drawdown": 0.15359845361324387
     },
     "benchmark": {
-     "cagr": 0.08342068251948764,
-     "max_drawdown": -0.2077208192329426,
-     "return_per_drawdown": 0.4016000072960327
+     "cagr": 0.083420818360461,
+     "max_drawdown": -0.20772091814745142,
+     "return_per_drawdown": 0.40160047001739346
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.004857683509511983,
+   "mean_gross_if_sold_next_open": 0.004857662137208374,
    "holdout": {
     "trades": 212,
     "excess": 0.005832470498311325,
@@ -363,26 +363,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.02669853233842969,
+    "mean_excess": -0.026698532184663528,
     "mean_net": -0.02406174995820043,
-    "band_lower": -0.04632053655063047,
+    "band_lower": -0.046320543182094435,
     "status": "too few",
-    "development_mean_excess": 0.0021629039341440294,
-    "development_sd": 0.024241720242387247,
+    "development_mean_excess": 0.002162898052365643,
+    "development_sd": 0.02424172061723004,
     "last_signal": "2026-11-16"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 188,
-    "mean_net": 0.010208008337053372,
-    "median_net": 0.023523682172530314,
+    "mean_net": 0.010208014908554209,
+    "median_net": 0.023523764243906564,
     "win_rate": 0.7074468085106383,
-    "worst_net": -0.5388394372336285,
-    "mae_median": -0.032631509724599495,
-    "mae_worst": -0.5664767992060663,
-    "mean_gross": 0.010410090355124376,
-    "mean_gross_1x": 0.004150459945727603,
-    "ratio_to_1x": 2.508177525201829
+    "worst_net": -0.5388394448724443,
+    "mae_median": -0.03263161335540332,
+    "mae_worst": -0.5664768063870878,
+    "mean_gross": 0.010410096927939773,
+    "mean_gross_1x": 0.00415045394064458,
+    "ratio_to_1x": 2.5081827377954347
    },
    "filters": [],
    "ideas": [
@@ -433,57 +433,57 @@
    "trades": 188,
    "quarters": 67,
    "win_rate": 0.723404255319149,
-   "mean_net": 0.0028264920682381737,
-   "excess": 0.0014009087009470348,
+   "mean_net": 0.002826494543126021,
+   "excess": 0.0014009112904814728,
    "excess_ci90": [
-    -0.0019118896657788318,
-    0.004235431307299016
+    -0.0019118935495148863,
+    0.004235453600021023
    ],
    "p": 0.21537846215378462,
    "q": 0.2682931706829317,
-   "best5_share": 0.3923582130697979,
+   "best5_share": 0.3923567235501689,
    "net_distribution": {
-    "net_p10": -0.014198017453887215,
-    "median_net": 0.006487886668957499,
-    "net_p90": 0.01867598217662362,
-    "worst_net": -0.21228178800081032,
-    "best_net": 0.05732578301917224
+    "net_p10": -0.014198147705764375,
+    "median_net": 0.0064878113647602875,
+    "net_p90": 0.01867611564401389,
+    "worst_net": -0.21228157844470152,
+    "best_net": 0.05732552699843296
    },
    "inside_trades": {
-    "mae_median": -0.01060699529896214,
-    "mae_p10": -0.04193000978011342,
-    "mae_worst": -0.22869806086252598,
+    "mae_median": -0.010607097545994482,
+    "mae_p10": -0.041929964821325424,
+    "mae_worst": -0.22869785567362644,
     "trades_mae_below_5pct": 15,
     "trades_mae_below_10pct": 3,
     "mfe_median": 0.009803137561109732
    },
-   "mean_net_without_best3": 0.002004369359617322,
-   "profit_factor": 1.5048656944690504,
+   "mean_net_without_best3": 0.002004375902880293,
+   "profit_factor": 1.504865685865855,
    "mean_net_at_cost_bp": {
-    "2": 0.0028264920682381737,
-    "5": 0.002525583938991881,
-    "10": 0.0020240703902479587,
-    "20": 0.0010210432927602203
+    "2": 0.002826494543126021,
+    "5": 0.002525586413137111,
+    "10": 0.0020240728631554946,
+    "20": 0.0010210457631923827
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5646795255832112,
+    "fraction": 0.5646804622858473,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.09633314935872664,
-    "benchmark_annual_volatility": 0.09633314935872662,
+    "strategy_annual_volatility": 0.09633332467193689,
+    "benchmark_annual_volatility": 0.09633332467193689,
     "strategy": {
-     "cagr": 0.02828281636314789,
-     "max_drawdown": -0.30097320588635956,
-     "return_per_drawdown": 0.09397121009445213
+     "cagr": 0.02828284681919513,
+     "max_drawdown": -0.30097393850899967,
+     "return_per_drawdown": 0.09397108254391076
     },
     "benchmark": {
-     "cagr": 0.08072640840309697,
-     "max_drawdown": -0.20133854559279374,
-     "return_per_drawdown": 0.4009486020941353
+     "cagr": 0.08072654077001595,
+     "max_drawdown": -0.20133864231156606,
+     "return_per_drawdown": 0.4009490669212611
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.0037181380929992717,
+   "mean_gross_if_sold_next_open": 0.0037181251301247817,
    "holdout": {
     "trades": 212,
     "excess": 0.004433263124968283,
@@ -493,26 +493,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.02427359906240881,
+    "mean_excess": -0.02427359892931639,
     "mean_net": -0.021999883929136765,
-    "band_lower": -0.04919082525468108,
+    "band_lower": -0.049190813823412526,
     "status": "too few",
-    "development_mean_excess": 0.0014009087009470348,
-    "development_sd": 0.02529586697781406,
+    "development_mean_excess": 0.0014009112904814728,
+    "development_sd": 0.025295862556946998,
     "last_signal": "2026-11-16"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 188,
-    "mean_net": 0.007538414545895981,
-    "median_net": 0.018589989735114276,
+    "mean_net": 0.0075384231187260705,
+    "median_net": 0.018590090019740546,
     "win_rate": 0.7180851063829787,
-    "worst_net": -0.5860827113618754,
+    "worst_net": -0.586082835078356,
     "mae_median": -0.030799957930006505,
-    "mae_worst": -0.610888782948134,
-    "mean_gross": 0.0077399625384036415,
-    "mean_gross_1x": 0.003027097487735696,
-    "ratio_to_1x": 2.5568923927168346
+    "mae_worst": -0.6108888992502834,
+    "mean_gross": 0.00773997111294863,
+    "mean_gross_1x": 0.0030270999631186193,
+    "ratio_to_1x": 2.5568931344357235
    },
    "filters": [],
    "ideas": [
@@ -562,57 +562,57 @@
    "trades": 24,
    "quarters": 17,
    "win_rate": 0.75,
-   "mean_net": 0.014312451310798816,
-   "excess": 0.011683345306098417,
+   "mean_net": 0.01431244802337866,
+   "excess": 0.011683342171786855,
    "excess_ci90": [
-    0.0037566215020708228,
-    0.020324221581651834
+    0.0037565347263282165,
+    0.02032433170181639
    ],
    "p": 0.0091990800919908,
    "q": 0.03153970317253989,
-   "best5_share": 1.0532803035792917,
+   "best5_share": 1.053279326230218,
    "net_distribution": {
-    "net_p10": -0.027992771996909836,
-    "median_net": 0.012857441058082064,
-    "net_p90": 0.05124679893641585,
-    "worst_net": -0.12554423824161665,
-    "best_net": 0.17334706958500923
+    "net_p10": -0.02799257282030282,
+    "median_net": 0.012857283359055893,
+    "net_p90": 0.051246739764943657,
+    "worst_net": -0.12554429175397408,
+    "best_net": 0.17334666953516153
    },
    "inside_trades": {
-    "mae_median": -0.019802242736201625,
-    "mae_p10": -0.08154789184127845,
-    "mae_worst": -0.13444930027135438,
+    "mae_median": -0.01980262995584603,
+    "mae_p10": -0.08154796528593881,
+    "mae_worst": -0.13444935323876628,
     "trades_mae_below_5pct": 5,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.030823729539833478
+    "mfe_median": 0.03082331248421699
    },
-   "mean_net_without_best3": 0.0026376013077813137,
-   "profit_factor": 2.384005244306578,
+   "mean_net_without_best3": 0.0026376127178031985,
+   "profit_factor": 2.3840049090828863,
    "mean_net_at_cost_bp": {
-    "2": 0.014312451310798816,
-    "5": 0.014008096704484335,
-    "10": 0.01350083902729344,
-    "20": 0.012486323672911767
+    "2": 0.01431244802337866,
+    "5": 0.014008093418050654,
+    "10": 0.013500835742503802,
+    "20": 0.0124863203914102
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.44949082403134205,
+    "fraction": 0.4494911289964684,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07668219711360433,
-    "benchmark_annual_volatility": 0.07668219711360433,
+    "strategy_annual_volatility": 0.07668226148906997,
+    "benchmark_annual_volatility": 0.07668226148906997,
     "strategy": {
-     "cagr": 0.018719660689806572,
-     "max_drawdown": -0.17645643368520048,
-     "return_per_drawdown": 0.10608658635367514
+     "cagr": 0.018719660079398848,
+     "max_drawdown": -0.17645554741180647,
+     "return_per_drawdown": 0.10608711572955815
     },
     "benchmark": {
-     "cagr": 0.0645518694438807,
-     "max_drawdown": -0.1625759617999526,
-     "return_per_drawdown": 0.3970566664911437
+     "cagr": 0.06455191400629756,
+     "max_drawdown": -0.16257588513765664,
+     "return_per_drawdown": 0.39705712782458485
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.01905348545890155,
+   "mean_gross_if_sold_next_open": 0.019053420014751864,
    "holdout": {
     "trades": 27,
     "excess": 0.003484902485801324,
@@ -621,27 +621,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.011683345306098417,
-    "development_sd": 0.0508688445916916,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 0.05966343983094639,
+    "mean_net": 0.062282949663006404,
+    "band_lower": -0.0900542127043869,
+    "status": "too few",
+    "development_mean_excess": 0.011683342171786855,
+    "development_sd": 0.05086877743808688,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 24,
-    "mean_net": 0.03783128002880528,
-    "median_net": 0.037091957183958746,
+    "mean_net": 0.03783132100469263,
+    "median_net": 0.037091774817768264,
     "win_rate": 0.75,
-    "worst_net": -0.4175465145086341,
-    "mae_median": -0.05857255277179718,
-    "mae_worst": -0.4243624269905254,
-    "mean_gross": 0.0380388878063665,
-    "mean_gross_1x": 0.014515354381675116,
-    "ratio_to_1x": 2.620596563208173
+    "worst_net": -0.41754639965784546,
+    "mae_median": -0.05857261326334995,
+    "mae_worst": -0.4243623134837289,
+    "mean_gross": 0.0380389287904507,
+    "mean_gross_1x": 0.014515351093597395,
+    "ratio_to_1x": 2.620599980335947
    },
    "filters": [],
    "ideas": [
@@ -693,57 +693,57 @@
    "trades": 24,
    "quarters": 17,
    "win_rate": 0.7083333333333334,
-   "mean_net": 0.013747484428230644,
-   "excess": 0.011480920198810826,
+   "mean_net": 0.013747487888058735,
+   "excess": 0.011480923792423464,
    "excess_ci90": [
-    -0.0010593634938079412,
-    0.02525794935001398
+    -0.0010593545951476436,
+    0.025257896436400605
    ],
    "p": 0.06669333066693331,
    "q": 0.16006399360063994,
-   "best5_share": 1.1177172895439802,
+   "best5_share": 1.1177160262187615,
    "net_distribution": {
-    "net_p10": -0.033743827877508875,
-    "median_net": 0.016264981054714855,
-    "net_p90": 0.05958826041978737,
-    "worst_net": -0.15752523227747905,
-    "best_net": 0.11593580366474354
+    "net_p10": -0.03374374023828672,
+    "median_net": 0.01626494211614271,
+    "net_p90": 0.05958815645784458,
+    "worst_net": -0.15752513423984205,
+    "best_net": 0.1159357433376329
    },
    "inside_trades": {
-    "mae_median": -0.01956816745383505,
-    "mae_p10": -0.08150213758542743,
-    "mae_worst": -0.16610461432646018,
+    "mae_median": -0.01956811227670452,
+    "mae_p10": -0.08150229777920989,
+    "mae_worst": -0.1661045172871941,
     "trades_mae_below_5pct": 4,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.027382770409088097
+    "mfe_median": 0.027382671333650244
    },
-   "mean_net_without_best3": 0.0028606274525526717,
-   "profit_factor": 2.1184619464929932,
+   "mean_net_without_best3": 0.0028606426154500117,
+   "profit_factor": 2.118463499916731,
    "mean_net_at_cost_bp": {
-    "2": 0.013747484428230644,
-    "5": 0.013443299345885748,
-    "10": 0.01293632420864412,
-    "20": 0.011922373934160993
+    "2": 0.013747487888058735,
+    "5": 0.013443302804675691,
+    "10": 0.0129363276657038,
+    "20": 0.01192237738776016
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.4287046982894848,
+    "fraction": 0.4287050818040535,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07313612741396099,
-    "benchmark_annual_volatility": 0.07313612741396099,
+    "strategy_annual_volatility": 0.0731362046187342,
+    "benchmark_annual_volatility": 0.0731362046187342,
     "strategy": {
-     "cagr": 0.017721545044725673,
-     "max_drawdown": -0.2104389951382436,
-     "return_per_drawdown": 0.08421226794532005
+     "cagr": 0.01772155379565432,
+     "max_drawdown": -0.21043842934938517,
+     "return_per_drawdown": 0.08421253594433414
     },
     "benchmark": {
-     "cagr": 0.06161510426850447,
-     "max_drawdown": -0.1554549151191762,
-     "return_per_drawdown": 0.39635352938997503
+     "cagr": 0.06161515999330991,
+     "max_drawdown": -0.15545487247218792,
+     "return_per_drawdown": 0.3963539965872304
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.018475247924517133,
+   "mean_gross_if_sold_next_open": 0.01847518880282413,
    "holdout": {
     "trades": 27,
     "excess": 0.004676344752688177,
@@ -752,27 +752,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.011480920198810826,
-    "development_sd": 0.05218815092912375,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 0.00938983381232968,
+    "mean_net": 0.011656816125960923,
+    "band_lower": -0.0928952735249205,
+    "status": "too few",
+    "development_mean_excess": 0.011480923792423464,
+    "development_sd": 0.05218809865867198,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 24,
-    "mean_net": 0.038954400476679696,
-    "median_net": 0.04517930562699124,
+    "mean_net": 0.038954451378167644,
+    "median_net": 0.045179589296274525,
     "win_rate": 0.7083333333333334,
-    "worst_net": -0.4772155580126033,
-    "mae_median": -0.05770182521087669,
-    "mae_worst": -0.48333321906578497,
-    "mean_gross": 0.039162232923264324,
-    "mean_gross_1x": 0.013950274483127236,
-    "ratio_to_1x": 2.807273288466889
+    "worst_net": -0.4772156025240609,
+    "mae_median": -0.05770182724089423,
+    "mae_worst": -0.48333326305636626,
+    "mean_gross": 0.03916228383493461,
+    "mean_gross_1x": 0.013950277943647458,
+    "ratio_to_1x": 2.8072762416011896
    },
    "filters": [],
    "ideas": [
@@ -823,57 +823,57 @@
    "trades": 24,
    "quarters": 17,
    "win_rate": 0.7916666666666666,
-   "mean_net": 0.006249551203481178,
-   "excess": 0.004487518302507885,
+   "mean_net": 0.0062495398345622,
+   "excess": 0.004487507043185795,
    "excess_ci90": [
-    -0.01355886641866475,
-    0.018944397954175456
+    -0.013558885606984174,
+    0.018944461692880932
    ],
    "p": 0.28777122287771223,
    "q": 0.3139322431393224,
-   "best5_share": 1.309036165962741,
+   "best5_share": 1.30903954939349,
    "net_distribution": {
-    "net_p10": -0.013760633855002202,
-    "median_net": 0.009886326061189776,
-    "net_p90": 0.028524685209553466,
-    "worst_net": -0.18237939518732782,
-    "best_net": 0.08555722135952926
+    "net_p10": -0.013760761161463086,
+    "median_net": 0.009886144816867004,
+    "net_p90": 0.02852457828922301,
+    "worst_net": -0.18237932285604852,
+    "best_net": 0.08555709858568772
    },
    "inside_trades": {
-    "mae_median": -0.019114827230951204,
-    "mae_p10": -0.08154789184127845,
-    "mae_worst": -0.19941884246873653,
+    "mae_median": -0.019115022746196086,
+    "mae_p10": -0.08154796528593881,
+    "mae_worst": -0.19941877164486177,
     "trades_mae_below_5pct": 5,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.020118672188543574
+    "mfe_median": 0.020118837396525868
    },
-   "mean_net_without_best3": 2.7985244391171533e-05,
-   "profit_factor": 1.6427282109745331,
+   "mean_net_without_best3": 2.796043714282606e-05,
+   "profit_factor": 1.6427264581012984,
    "mean_net_at_cost_bp": {
-    "2": 0.006249551203481178,
-    "5": 0.005947615951069661,
-    "10": 0.00544439053038373,
-    "20": 0.004437939689011942
+    "2": 0.0062495398345622,
+    "5": 0.005947604585562052,
+    "10": 0.005444379170561735,
+    "20": 0.004437928340561166
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.42124000249920546,
+    "fraction": 0.42124052628910325,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07186266588064305,
-    "benchmark_annual_volatility": 0.07186266588064305,
+    "strategy_annual_volatility": 0.07186276681101811,
+    "benchmark_annual_volatility": 0.07186276681101811,
     "strategy": {
-     "cagr": 0.007387416495739485,
-     "max_drawdown": -0.2345687116434243,
-     "return_per_drawdown": 0.03149361414820465
+     "cagr": 0.007387401156260243,
+     "max_drawdown": -0.23456856572776363,
+     "return_per_drawdown": 0.03149356834467725
     },
     "benchmark": {
-     "cagr": 0.060559162180558124,
-     "max_drawdown": -0.15288819120635933,
-     "return_per_drawdown": 0.39610097877879263
+     "cagr": 0.06055923777997951,
+     "max_drawdown": -0.15288819945903365,
+     "return_per_drawdown": 0.3961014518730489
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.0060302717053177385,
+   "mean_gross_if_sold_next_open": 0.006030207359002268,
    "holdout": {
     "trades": 24,
     "excess": 0.00883937227464863,
@@ -883,26 +883,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.04651097169267299,
+    "mean_excess": 0.04651097169284229,
     "mean_net": 0.04687598409357352,
-    "band_lower": -0.08757497421917967,
+    "band_lower": -0.0875749616324293,
     "status": "too few",
-    "development_mean_excess": 0.004487518302507885,
-    "development_sd": 0.04603124626084378,
+    "development_mean_excess": 0.004487507043185795,
+    "development_sd": 0.04603123433780754,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 24,
-    "mean_net": 0.012742032207116774,
+    "mean_net": 0.012742004024879234,
     "median_net": 0.02939587297501356,
     "win_rate": 0.7916666666666666,
-    "worst_net": -0.5388394372336285,
-    "mae_median": -0.05549105334333765,
-    "mae_worst": -0.5664767992060663,
-    "mean_gross": 0.012944621131343023,
-    "mean_gross_1x": 0.006450841371755477,
-    "ratio_to_1x": 2.006656246116991
+    "worst_net": -0.5388394448724443,
+    "mae_median": -0.05549093659205867,
+    "mae_worst": -0.5664768063870878,
+    "mean_gross": 0.012944592943467906,
+    "mean_gross_1x": 0.006450830000562295,
+    "ratio_to_1x": 2.0066554136970858
    },
    "filters": [],
    "ideas": [
@@ -955,57 +955,57 @@
    "trades": 24,
    "quarters": 17,
    "win_rate": 0.7916666666666666,
-   "mean_net": 0.007731358724118194,
-   "excess": 0.0063311556832084575,
+   "mean_net": 0.007731354701885143,
+   "excess": 0.006331151769652679,
    "excess_ci90": [
-    -0.014155368332611482,
-    0.024784603000268284
+    -0.014155361856525217,
+    0.024784582817647213
    ],
    "p": 0.27377262273772623,
    "q": 0.3128829974145443,
-   "best5_share": 1.4114151040793308,
+   "best5_share": 1.411415005075213,
    "net_distribution": {
-    "net_p10": -0.014230016902398522,
-    "median_net": 0.015445250341322936,
-    "net_p90": 0.028846463807341148,
-    "worst_net": -0.21228178800081032,
-    "best_net": 0.12126240414005496
+    "net_p10": -0.014230261225750938,
+    "median_net": 0.015445298248777273,
+    "net_p90": 0.02884660967309245,
+    "worst_net": -0.21228157844470152,
+    "best_net": 0.12126220836059787
    },
    "inside_trades": {
-    "mae_median": -0.016019267685030647,
-    "mae_p10": -0.08150213758542743,
-    "mae_worst": -0.22869806086252598,
+    "mae_median": -0.016019311020643356,
+    "mae_p10": -0.08150229777920989,
+    "mae_worst": -0.22869785567362644,
     "trades_mae_below_5pct": 4,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.019171883179799454
+    "mfe_median": 0.01917184375493719
    },
-   "mean_net_without_best3": -0.0013178259424371337,
-   "profit_factor": 1.6621619294234948,
+   "mean_net_without_best3": -0.0013178400379028224,
+   "profit_factor": 1.6621617795549053,
    "mean_net_at_cost_bp": {
-    "2": 0.007731358724118194,
-    "5": 0.007428978840524282,
-    "10": 0.006925012367867638,
-    "20": 0.005917079422554432
+    "2": 0.007731354701885143,
+    "5": 0.007428974819498123,
+    "10": 0.00692500834885298,
+    "20": 0.005917075407562876
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.4149322325485506,
+    "fraction": 0.4149327330031109,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07078657348265974,
-    "benchmark_annual_volatility": 0.07078657348265974,
+    "strategy_annual_volatility": 0.07078667025877833,
+    "benchmark_annual_volatility": 0.07078667025877833,
     "strategy": {
-     "cagr": 0.008752620822654267,
-     "max_drawdown": -0.22661498963425375,
-     "return_per_drawdown": 0.038623309238195576
+     "cagr": 0.0087526189795335,
+     "max_drawdown": -0.22661520783244504,
+     "return_per_drawdown": 0.03862326391618438
     },
     "benchmark": {
-     "cagr": 0.05966634892154987,
-     "max_drawdown": -0.15071539407984436,
-     "return_per_drawdown": 0.39588755538761017
+     "cagr": 0.059666421248457224,
+     "max_drawdown": -0.15071539659758493,
+     "return_per_drawdown": 0.39588802866483863
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.007372289827767488,
+   "mean_gross_if_sold_next_open": 0.007372232824481457,
    "holdout": {
     "trades": 24,
     "excess": 0.007923031301805779,
@@ -1015,26 +1015,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.0030294584401186473,
+    "mean_excess": -0.0030294584401186443,
     "mean_net": -0.003015886414430402,
-    "band_lower": -0.10541653071790892,
+    "band_lower": -0.10541644941425776,
     "status": "too few",
-    "development_mean_excess": 0.0063311556832084575,
-    "development_sd": 0.05587384320055869,
+    "development_mean_excess": 0.006331151769652679,
+    "development_sd": 0.05587380059195522,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 24,
-    "mean_net": 0.022182227808293375,
+    "mean_net": 0.022182231993926774,
     "median_net": 0.0452094743322069,
     "win_rate": 0.7916666666666666,
-    "worst_net": -0.5860827113618754,
+    "worst_net": -0.586082835078356,
     "mae_median": -0.0484653132031469,
-    "mae_worst": -0.610888782948134,
-    "mean_gross": 0.022386705149323227,
-    "mean_gross_1x": 0.007932945313180811,
-    "ratio_to_1x": 2.8219916141520716
+    "mae_worst": -0.6108888992502834,
+    "mean_gross": 0.02238670933579391,
+    "mean_gross_1x": 0.00793294129014315,
+    "ratio_to_1x": 2.8219935730029766
    },
    "filters": [],
    "ideas": [
@@ -1086,57 +1086,57 @@
    "trades": 96,
    "quarters": 57,
    "win_rate": 0.59375,
-   "mean_net": 0.005434841437827075,
-   "excess": 0.002803959555976661,
+   "mean_net": 0.005434832939427481,
+   "excess": 0.0028039512096432184,
    "excess_ci90": [
-    -0.0023138161998698305,
-    0.007530142852739028
+    -0.0023138241522453417,
+    0.00753009612336418
    ],
    "p": 0.1718828117188281,
    "q": 0.2584241575842416,
-   "best5_share": 0.5842374079707591,
+   "best5_share": 0.5842385943118487,
    "net_distribution": {
-    "net_p10": -0.029202454126410704,
-    "median_net": 0.0070110767130183715,
-    "net_p90": 0.04342083000666852,
-    "worst_net": -0.12554423824161665,
-    "best_net": 0.0875657031298791
+    "net_p10": -0.029202611073969265,
+    "median_net": 0.007010850520649536,
+    "net_p90": 0.04342090669485554,
+    "worst_net": -0.12554429175397408,
+    "best_net": 0.08756571894878529
    },
    "inside_trades": {
-    "mae_median": -0.013396469773300113,
-    "mae_p10": -0.04348211803809654,
-    "mae_worst": -0.13444930027135438,
+    "mae_median": -0.013396260247903913,
+    "mae_p10": -0.04348236784336029,
+    "mae_worst": -0.13444935323876628,
     "trades_mae_below_5pct": 9,
     "trades_mae_below_10pct": 5,
-    "mfe_median": 0.019402156385451508
+    "mfe_median": 0.01940206503734876
    },
-   "mean_net_without_best3": 0.003368226281593485,
-   "profit_factor": 1.6017570092784101,
+   "mean_net_without_best3": 0.003368217967992873,
+   "profit_factor": 1.6017559912794097,
    "mean_net_at_cost_bp": {
-    "2": 0.005434841437827075,
-    "5": 0.005133150647237638,
-    "10": 0.004630332662921809,
-    "20": 0.0036246966942902518
+    "2": 0.005434832939427481,
+    "5": 0.0051331421513880785,
+    "10": 0.004630324171322305,
+    "20": 0.0036246882111908526
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5338428181663344,
+    "fraction": 0.5338433565720184,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.09107247138699875,
-    "benchmark_annual_volatility": 0.09107247138699874,
+    "strategy_annual_volatility": 0.09107257790437945,
+    "benchmark_annual_volatility": 0.09107257790437943,
     "strategy": {
-     "cagr": 0.028580074282913204,
-     "max_drawdown": -0.19884932101826913,
-     "return_per_drawdown": 0.14372729128045367
+     "cagr": 0.02858002536116433,
+     "max_drawdown": -0.19884971091473758,
+     "return_per_drawdown": 0.14372676344205912
     },
     "benchmark": {
-     "cagr": 0.07641343977271586,
-     "max_drawdown": -0.19107770950741798,
-     "return_per_drawdown": 0.3999076604471719
+     "cagr": 0.0764135167449369,
+     "max_drawdown": -0.1910776840203645,
+     "return_per_drawdown": 0.3999081166212637
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.008095258298419903,
+   "mean_gross_if_sold_next_open": 0.00809523331577355,
    "holdout": {
     "trades": 97,
     "excess": 0.007547072239944474,
@@ -1146,26 +1146,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.014559433912606036,
+    "mean_excess": 0.0145594340663722,
     "mean_net": 0.017187964699585168,
-    "band_lower": -0.059109126487259044,
+    "band_lower": -0.059109127658660145,
     "status": "too few",
-    "development_mean_excess": 0.002803959555976661,
-    "development_sd": 0.030956543021617853,
+    "development_mean_excess": 0.0028039512096432184,
+    "development_sd": 0.03095653943415168,
     "last_signal": "2026-11-19"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 96,
-    "mean_net": 0.01414503203294055,
-    "median_net": 0.018093640191855664,
+    "mean_net": 0.014144983623921506,
+    "median_net": 0.018093616077629715,
     "win_rate": 0.59375,
-    "worst_net": -0.4175465145086341,
-    "mae_median": -0.04066445397857538,
-    "mae_worst": -0.4243624269905254,
-    "mean_gross": 0.014347901613263178,
-    "mean_gross_1x": 0.005635968631553363,
-    "ratio_to_1x": 2.5457738591615735
+    "worst_net": -0.41754639965784546,
+    "mae_median": -0.040664514619811576,
+    "mae_worst": -0.4243623134837289,
+    "mean_gross": 0.014347853194560408,
+    "mean_gross_1x": 0.005635960131453756,
+    "ratio_to_1x": 2.5457691076426197
    },
    "filters": [],
    "ideas": [
@@ -1216,57 +1216,57 @@
    "trades": 96,
    "quarters": 57,
    "win_rate": 0.59375,
-   "mean_net": 0.004750316782310155,
-   "excess": 0.00248195275940247,
+   "mean_net": 0.004750298200331934,
+   "excess": 0.0024819343067995314,
    "excess_ci90": [
-    -0.0031221566109470903,
-    0.007564609249827477
+    -0.0031221853036886233,
+    0.0075646024466848915
    ],
    "p": 0.2156784321567843,
    "q": 0.2682931706829317,
-   "best5_share": 0.6993070110919448,
+   "best5_share": 0.6993074536117064,
    "net_distribution": {
-    "net_p10": -0.030761125460170458,
-    "median_net": 0.005799887059054432,
-    "net_p90": 0.041913614993932535,
-    "worst_net": -0.15752523227747905,
-    "best_net": 0.10342534042244589
+    "net_p10": -0.030761026994133578,
+    "median_net": 0.005799956260319594,
+    "net_p90": 0.04191346528517337,
+    "worst_net": -0.15752513423984205,
+    "best_net": 0.10342486566802522
    },
    "inside_trades": {
-    "mae_median": -0.011672853321759658,
-    "mae_p10": -0.04050791152607619,
-    "mae_worst": -0.16610461432646018,
+    "mae_median": -0.011672899374592816,
+    "mae_p10": -0.040508125871761114,
+    "mae_worst": -0.1661045172871941,
     "trades_mae_below_5pct": 8,
     "trades_mae_below_10pct": 2,
-    "mfe_median": 0.017847912914640496
+    "mfe_median": 0.017847689968905178
    },
-   "mean_net_without_best3": 0.002484516046109315,
-   "profit_factor": 1.51664108435044,
+   "mean_net_without_best3": 0.002484506941619853,
+   "profit_factor": 1.5166395659776435,
    "mean_net_at_cost_bp": {
-    "2": 0.004750316782310155,
-    "5": 0.004448831390197094,
-    "10": 0.00394635573667516,
-    "20": 0.002941404429631443
+    "2": 0.004750298200331934,
+    "5": 0.004448812813794581,
+    "10": 0.003946337169565498,
+    "20": 0.002941385881107475
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5243297351832671,
+    "fraction": 0.5243301775400397,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.08944955927074434,
-    "benchmark_annual_volatility": 0.08944955927074434,
+    "strategy_annual_volatility": 0.08944964914102167,
+    "benchmark_annual_volatility": 0.08944964914102167,
     "strategy": {
-     "cagr": 0.024197386371759055,
-     "max_drawdown": -0.23404854734497482,
-     "return_per_drawdown": 0.10338618481615024
+     "cagr": 0.02419728489123818,
+     "max_drawdown": -0.23404893929148907,
+     "return_per_drawdown": 0.1033855780952821
     },
     "benchmark": {
-     "cagr": 0.07508032933842212,
-     "max_drawdown": -0.1878951208428712,
-     "return_per_drawdown": 0.39958637031990124
+     "cagr": 0.0750803929123125,
+     "max_drawdown": -0.18789506627003627,
+     "return_per_drawdown": 0.3995868247248683
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.007399335268485061,
+   "mean_gross_if_sold_next_open": 0.0073993002714961556,
    "holdout": {
     "trades": 97,
     "excess": 0.007055835465730556,
@@ -1276,26 +1276,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.018215675448467885,
+    "mean_excess": 0.018215675581560304,
     "mean_net": 0.02048089272683784,
-    "band_lower": -0.0632919532242424,
+    "band_lower": -0.06329190163796311,
     "status": "too few",
-    "development_mean_excess": 0.00248195275940247,
-    "development_sd": 0.032886952991822434,
+    "development_mean_excess": 0.0024819343067995314,
+    "development_sd": 0.03288691797238132,
     "last_signal": "2026-11-19"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 96,
-    "mean_net": 0.013307896682564024,
-    "median_net": 0.016230883592842305,
+    "mean_net": 0.01330785208539074,
+    "median_net": 0.016230983711208236,
     "win_rate": 0.5833333333333334,
-    "worst_net": -0.4772155580126033,
-    "mae_median": -0.035464126973868804,
-    "mae_worst": -0.48333321906578497,
-    "mean_gross": 0.013510598802324478,
-    "mean_gross_1x": 0.004951307043718882,
-    "ratio_to_1x": 2.7286933900541923
+    "worst_net": -0.4772156025240609,
+    "mae_median": -0.035464058806310594,
+    "mae_worst": -0.48333326305636626,
+    "mean_gross": 0.013510554196229959,
+    "mean_gross_1x": 0.004951288458023526,
+    "ratio_to_1x": 2.7286946237875127
    },
    "filters": [],
    "ideas": [
@@ -1345,57 +1345,57 @@
    "trades": 99,
    "quarters": 57,
    "win_rate": 0.7272727272727273,
-   "mean_net": 0.005606796201405014,
-   "excess": 0.003792122358577498,
+   "mean_net": 0.005606816638396906,
+   "excess": 0.0037921429280488397,
    "excess_ci90": [
-    -0.0008347588705815814,
-    0.007536559255335292
+    -0.0008346830902118982,
+    0.007536580311801361
    ],
    "p": 0.08239176082391761,
    "q": 0.16478352164783522,
-   "best5_share": 0.3123331808722609,
+   "best5_share": 0.3123326372291909,
    "net_distribution": {
-    "net_p10": -0.011956895535783718,
+    "net_p10": -0.011956580341561173,
     "median_net": 0.009465541871601868,
-    "net_p90": 0.022760069165850726,
-    "worst_net": -0.18237939518732782,
-    "best_net": 0.041199511985926085
+    "net_p90": 0.022759883116641885,
+    "worst_net": -0.18237932285604852,
+    "best_net": 0.041199515242986706
    },
    "inside_trades": {
-    "mae_median": -0.012428564908429252,
-    "mae_p10": -0.05613278474842507,
-    "mae_worst": -0.19941884246873653,
+    "mae_median": -0.012428765085714666,
+    "mae_p10": -0.05613259345527773,
+    "mae_worst": -0.19941877164486177,
     "trades_mae_below_5pct": 11,
     "trades_mae_below_10pct": 5,
-    "mfe_median": 0.016001230832090485
+    "mfe_median": 0.0160013597805595
    },
-   "mean_net_without_best3": 0.00454166504950792,
-   "profit_factor": 2.0595608052047067,
+   "mean_net_without_best3": 0.004541684213374767,
+   "profit_factor": 2.059565894116027,
    "mean_net_at_cost_bp": {
-    "2": 0.005606796201405014,
-    "5": 0.005305053814067155,
-    "10": 0.004802149835170619,
-    "20": 0.003796341877377659
+    "2": 0.005606816638396906,
+    "5": 0.005305074244926713,
+    "10": 0.004802170255809641,
+    "20": 0.0037963622775756033
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5214459382873773,
+    "fraction": 0.5214465332984711,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.08895758953480419,
-    "benchmark_annual_volatility": 0.08895758953480419,
+    "strategy_annual_volatility": 0.0889577053683668,
+    "benchmark_annual_volatility": 0.0889577053683668,
     "strategy": {
-     "cagr": 0.03137090805364884,
-     "max_drawdown": -0.2228908992052081,
-     "return_per_drawdown": 0.14074557626853443
+     "cagr": 0.031371033254012026,
+     "max_drawdown": -0.22289084998877962,
+     "return_per_drawdown": 0.14074616905804457
     },
     "benchmark": {
-     "cagr": 0.07467597381964186,
-     "max_drawdown": -0.1869287544882613,
-     "return_per_drawdown": 0.399488960508381
+     "cagr": 0.07467605881754369,
+     "max_drawdown": -0.18692875200788805,
+     "return_per_drawdown": 0.39948942051671377
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.006001932245165042,
+   "mean_gross_if_sold_next_open": 0.006001936717678565,
    "holdout": {
     "trades": 96,
     "excess": 0.005931708417781778,
@@ -1405,26 +1405,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.007830270900665891,
+    "mean_excess": 0.007830270936359312,
     "mean_net": 0.008766291306179674,
-    "band_lower": -0.04807372154597618,
+    "band_lower": -0.0480736810549706,
     "status": "too few",
-    "development_mean_excess": 0.003792122358577498,
-    "development_sd": 0.02593292195227684,
+    "development_mean_excess": 0.0037921429280488397,
+    "development_sd": 0.025932911991509718,
     "last_signal": "2026-11-19"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 99,
-    "mean_net": 0.014009802823344752,
-    "median_net": 0.026153599441318898,
+    "mean_net": 0.014009793104379657,
+    "median_net": 0.026153313495190122,
     "win_rate": 0.7070707070707071,
-    "worst_net": -0.5388394372336285,
-    "mae_median": -0.03803248286283856,
-    "mae_worst": -0.5664767992060663,
-    "mean_gross": 0.014212645352415221,
-    "mean_gross_1x": 0.005807957792963584,
-    "ratio_to_1x": 2.4470985945583186
+    "worst_net": -0.5388394448724443,
+    "mae_median": -0.038032128673928245,
+    "mae_worst": -0.5664768063870878,
+    "mean_gross": 0.014212635631505944,
+    "mean_gross_1x": 0.005807978234043689,
+    "ratio_to_1x": 2.447088308320102
    },
    "filters": [],
    "ideas": [
@@ -1475,57 +1475,57 @@
    "trades": 99,
    "quarters": 57,
    "win_rate": 0.696969696969697,
-   "mean_net": 0.004766536949082272,
-   "excess": 0.003312716326596048,
+   "mean_net": 0.00476655096797178,
+   "excess": 0.0033127304667648814,
    "excess_ci90": [
-    -0.001878537697212183,
-    0.007441436787504811
+    -0.0018785605744164205,
+    0.007441440636157071
    ],
    "p": 0.12418758124187582,
    "q": 0.21289299641464426,
-   "best5_share": 0.5199924110986855,
+   "best5_share": 0.5199901261031015,
    "net_distribution": {
-    "net_p10": -0.012145178330824869,
+    "net_p10": -0.012145216633734668,
     "median_net": 0.008130388204361516,
-    "net_p90": 0.02511123066841572,
-    "worst_net": -0.21228178800081032,
-    "best_net": 0.06482032100715918
+    "net_p90": 0.025111215601205307,
+    "worst_net": -0.21228157844470152,
+    "best_net": 0.06482032275221283
    },
    "inside_trades": {
-    "mae_median": -0.011260563837934945,
-    "mae_p10": -0.0486110476052465,
-    "mae_worst": -0.22869806086252598,
+    "mae_median": -0.011260679329053391,
+    "mae_p10": -0.04861102882192567,
+    "mae_worst": -0.22869785567362644,
     "trades_mae_below_5pct": 10,
     "trades_mae_below_10pct": 2,
     "mfe_median": 0.011717452467021605
    },
-   "mean_net_without_best3": 0.00316479627782902,
-   "profit_factor": 1.836653222756878,
+   "mean_net_without_best3": 0.003164815812506131,
+   "profit_factor": 1.8366571121840232,
    "mean_net_at_cost_bp": {
-    "2": 0.004766536949082272,
-    "5": 0.004465046689945762,
-    "10": 0.003962562924718114,
-    "20": 0.002957595394262918
+    "2": 0.00476655096797178,
+    "5": 0.004465060704628758,
+    "10": 0.003962576932390266,
+    "20": 0.002957609387913403
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5132744927471038,
+    "fraction": 0.5132750444397768,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.08756355796814724,
-    "benchmark_annual_volatility": 0.08756355796814724,
+    "strategy_annual_volatility": 0.08756366618717899,
+    "benchmark_annual_volatility": 0.08756366618717899,
     "strategy": {
-     "cagr": 0.02570879468161813,
-     "max_drawdown": -0.22675040761747334,
-     "return_per_drawdown": 0.1133792655622861
+     "cagr": 0.025708883818079453,
+     "max_drawdown": -0.2267508440785464,
+     "return_per_drawdown": 0.11337944042745837
     },
     "benchmark": {
-     "cagr": 0.07352960950167131,
-     "max_drawdown": -0.18418645248598486,
-     "return_per_drawdown": 0.3992129090344814
+     "cagr": 0.07352968848244767,
+     "max_drawdown": -0.1841864381821804,
+     "return_per_drawdown": 0.399213368845967
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.005119649114491219,
+   "mean_gross_if_sold_next_open": 0.005119647251210763,
    "holdout": {
     "trades": 96,
     "excess": 0.004840895027346382,
@@ -1535,26 +1535,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.011453651534365913,
+    "mean_excess": 0.01145365156734649,
     "mean_net": 0.012031955970793762,
-    "band_lower": -0.05490252535634618,
+    "band_lower": -0.05490246128474767,
     "status": "too few",
-    "development_mean_excess": 0.003312716326596048,
-    "development_sd": 0.029107620841471116,
+    "development_mean_excess": 0.0033127304667648814,
+    "development_sd": 0.029107595875756277,
     "last_signal": "2026-11-19"
    },
    "leveraged": {
     "instrument": "UPRO",
     "trades": 99,
-    "mean_net": 0.012829311361746733,
+    "mean_net": 0.012829315133549046,
     "median_net": 0.02400730920942684,
     "win_rate": 0.6868686868686869,
-    "worst_net": -0.5860827113618754,
-    "mae_median": -0.03405974176024906,
-    "mae_worst": -0.610888782948134,
-    "mean_gross": 0.013031917745295779,
-    "mean_gross_1x": 0.004967530455173279,
-    "ratio_to_1x": 2.623419798407898
+    "worst_net": -0.586082835078356,
+    "mae_median": -0.03405991816916287,
+    "mae_worst": -0.6108888992502834,
+    "mean_gross": 0.013031921517852608,
+    "mean_gross_1x": 0.0049675444768671325,
+    "ratio_to_1x": 2.6234131528242326
    },
    "filters": [
     {
@@ -1563,10 +1563,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 24,
      "rest": 75,
-     "diff": -0.014278519455511039,
+     "diff": -0.014278510307309445,
      "ci90": [
-      -0.0317976356753984,
-      -0.001984217696263195
+      -0.03179759634802312,
+      -0.001984188081516806
      ],
      "p": 0.0287971202879712,
      "q": 0.1084891510848915
@@ -1577,10 +1577,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 29,
      "rest": 70,
-     "diff": -0.0019496494379316325,
+     "diff": -0.0019495953977137592,
      "ci90": [
-      -0.018511453752326625,
-      0.011326079039636679
+      -0.018511297400830178,
+      0.011326145472836323
      ],
      "p": 0.9011098890110989,
      "q": 0.941905809419058
@@ -1591,10 +1591,10 @@
      "group_label": "VIX 20 or higher",
      "group": 62,
      "rest": 37,
-     "diff": 0.002146208956543094,
+     "diff": 0.0021461889534885974,
      "ci90": [
-      -0.006246969214091893,
-      0.009240869446751785
+      -0.006246997345571921,
+      0.009240901775133462
      ],
      "p": 0.6039396060393961,
      "q": 0.941905809419058
@@ -1605,10 +1605,10 @@
      "group_label": "VIX above VIX3M",
      "group": 41,
      "rest": 58,
-     "diff": -1.2860899898611312e-06,
+     "diff": -1.2986290367114454e-06,
      "ci90": [
-      -0.012262744242665652,
-      0.011165590307950743
+      -0.012262797801811193,
+      0.011165471698298568
      ],
      "p": 0.922107789221078,
      "q": 0.941905809419058
@@ -1619,10 +1619,10 @@
      "group_label": "a release within 5 sessions",
      "group": 51,
      "rest": 48,
-     "diff": -0.009329791168191857,
+     "diff": -0.009329669922796893,
      "ci90": [
-      -0.018825349916026215,
-      -0.0010035087552560384
+      -0.018825232657971452,
+      -0.0010033422251492022
      ],
      "p": 0.06079392060793921,
      "q": 0.18238176182381763
@@ -1633,10 +1633,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.002382829557402699,
+     "diff": 0.002382844994184625,
      "ci90": [
-      -0.003054183617990441,
-      0.006621773460659752
+      -0.003054183341454026,
+      0.006621709909934337
      ],
      "p": 0.1987801219878012,
      "q": 0.4638202846382028
@@ -1704,57 +1704,57 @@
    "trades": 193,
    "quarters": 67,
    "win_rate": 0.5854922279792746,
-   "mean_net": 0.003027714281308917,
-   "excess": -0.00048681988859065737,
+   "mean_net": 0.0030277339026172074,
+   "excess": -0.0004868001872887209,
    "excess_ci90": [
-    -0.004256738107675996,
-    0.0032276693769749155
+    -0.004256719276960994,
+    0.003227690605333804
    ],
    "p": 0.5832416758324167,
    "q": 0.6086000095642609,
-   "best5_share": 0.5802455062470177,
+   "best5_share": 0.580240864614818,
    "net_distribution": {
-    "net_p10": -0.03219721132262327,
-    "median_net": 0.006032885103030461,
-    "net_p90": 0.03700196068265789,
-    "worst_net": -0.12555613040619962,
-    "best_net": 0.09052110442816841
+    "net_p10": -0.03219724811617783,
+    "median_net": 0.0060329503503964155,
+    "net_p90": 0.03700206351640159,
+    "worst_net": -0.1255557923117827,
+    "best_net": 0.09052095611104982
    },
    "inside_trades": {
-    "mae_median": -0.014263362769482257,
-    "mae_p10": -0.04912841254602196,
-    "mae_worst": -0.20862914216339368,
+    "mae_median": -0.01426375180153261,
+    "mae_p10": -0.04912831774104394,
+    "mae_worst": -0.2086292698444855,
     "trades_mae_below_5pct": 19,
     "trades_mae_below_10pct": 4,
-    "mfe_median": 0.020164895341553857
+    "mfe_median": 0.020164810225199226
    },
-   "mean_net_without_best3": 0.0018116770700713374,
-   "profit_factor": 1.299017505820734,
+   "mean_net_without_best3": 0.001811700313298886,
+   "profit_factor": 1.2990200714471323,
    "mean_net_at_cost_bp": {
-    "2": 0.003027714281308917,
-    "5": 0.0027267457733229743,
-    "10": 0.0022251315933462645,
-    "20": 0.0012219032333929544
+    "2": 0.0030277339026172074,
+    "5": 0.0027267653887436873,
+    "10": 0.0022251511989543646,
+    "20": 0.0012219228193758268
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5941253319096507,
+    "fraction": 0.5941252187117071,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.12312945656938158,
-    "benchmark_annual_volatility": 0.12312945656938158,
+    "strategy_annual_volatility": 0.12312944515313824,
+    "benchmark_annual_volatility": 0.12312944515313824,
     "strategy": {
-     "cagr": 0.02930227870793556,
-     "max_drawdown": -0.303769440739611,
-     "return_per_drawdown": 0.09646223345110368
+     "cagr": 0.029302524163939747,
+     "max_drawdown": -0.3037682835376412,
+     "return_per_drawdown": 0.09646340895990463
     },
     "benchmark": {
-     "cagr": 0.11127466707032818,
-     "max_drawdown": -0.21837400669108853,
-     "return_per_drawdown": 0.5095600376455844
+     "cagr": 0.11127463996444642,
+     "max_drawdown": -0.21837398734366098,
+     "return_per_drawdown": 0.5095599586654547
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.005613087935404415,
+   "mean_gross_if_sold_next_open": 0.005613108936009489,
    "holdout": {
     "trades": 145,
     "excess": 0.005685265415287658,
@@ -1764,26 +1764,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.032408438492981285,
+    "mean_excess": -0.03240843841691268,
     "mean_net": -0.02888751999936079,
-    "band_lower": -0.06367134009883871,
+    "band_lower": -0.06367124378048364,
     "status": "too few",
-    "development_mean_excess": -0.00048681988859065737,
-    "development_sd": 0.031592260105124025,
+    "development_mean_excess": -0.0004868001872887209,
+    "development_sd": 0.03159222179659746,
     "last_signal": "2026-11-17"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 192,
-    "mean_net": 0.007839357260470713,
-    "median_net": 0.01585598559594903,
+    "mean_net": 0.007839370115074943,
+    "median_net": 0.015855878135947243,
     "win_rate": 0.5677083333333334,
-    "worst_net": -0.3917596207809324,
-    "mae_median": -0.04426847307059878,
-    "mae_worst": -0.3958842064191471,
-    "mean_gross": 0.008040965453561399,
-    "mean_gross_1x": 0.003406753734778601,
-    "ratio_to_1x": 2.3603013541816718
+    "worst_net": -0.39175963497451094,
+    "mae_median": -0.04426842917992674,
+    "mae_worst": -0.3958842205164764,
+    "mean_gross": 0.008040978310737072,
+    "mean_gross_1x": 0.003406774420583848,
+    "ratio_to_1x": 2.360290796523892
    },
    "filters": [],
    "ideas": [
@@ -1834,57 +1834,57 @@
    "trades": 193,
    "quarters": 67,
    "win_rate": 0.5803108808290155,
-   "mean_net": 0.001516323690797936,
-   "excess": -0.0014961075143241603,
+   "mean_net": 0.0015163610105927707,
+   "excess": -0.0014960700704355094,
    "excess_ci90": [
-    -0.005193831166752033,
-    0.001981944215858147
+    -0.005193812884302239,
+    0.001981973458986548
    ],
    "p": 0.7531246875312468,
    "q": 0.7531246875312468,
-   "best5_share": 0.9280745302435442,
+   "best5_share": 0.9280515161132402,
    "net_distribution": {
-    "net_p10": -0.03253794944044177,
-    "median_net": 0.0026470452877842554,
-    "net_p90": 0.036836171218238185,
-    "worst_net": -0.1583406724764902,
-    "best_net": 0.07633098303723318
+    "net_p10": -0.03253791065572618,
+    "median_net": 0.002647269782095618,
+    "net_p90": 0.036836587492904256,
+    "worst_net": -0.1583402126369562,
+    "best_net": 0.0763309130202805
    },
    "inside_trades": {
-    "mae_median": -0.015179636532534624,
-    "mae_p10": -0.04779247733881602,
-    "mae_worst": -0.1973098629402772,
+    "mae_median": -0.015179633604931464,
+    "mae_p10": -0.04779256176323758,
+    "mae_worst": -0.19731012502963996,
     "trades_mae_below_5pct": 18,
     "trades_mae_below_10pct": 4,
-    "mfe_median": 0.017214113198249503
+    "mfe_median": 0.017214345324423785
    },
-   "mean_net_without_best3": 0.0004948160007025968,
-   "profit_factor": 1.1506022204297623,
+   "mean_net_without_best3": 0.0004948557565850822,
+   "profit_factor": 1.150606352259773,
    "mean_net_at_cost_bp": {
-    "2": 0.001516323690797936,
-    "5": 0.0012158086906907072,
-    "10": 0.0007149503571785521,
-    "20": -0.0002867663098456548
+    "2": 0.0015163610105927707,
+    "5": 0.0012158459992873596,
+    "10": 0.000714987647111564,
+    "20": -0.00028672905723989414
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5757485891419059,
+    "fraction": 0.5757486526757291,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.11932096999427655,
-    "benchmark_annual_volatility": 0.11932096999427654,
+    "strategy_annual_volatility": 0.11932099483228438,
+    "benchmark_annual_volatility": 0.11932099483228438,
     "strategy": {
-     "cagr": 0.011978064697522717,
-     "max_drawdown": -0.40350217080798056,
-     "return_per_drawdown": 0.02968525466303591
+     "cagr": 0.011978505059137001,
+     "max_drawdown": -0.40350038931869603,
+     "return_per_drawdown": 0.02968647707964425
     },
     "benchmark": {
-     "cagr": 0.10790685048251603,
-     "max_drawdown": -0.21204741082786183,
-     "return_per_drawdown": 0.5088807736969438
+     "cagr": 0.10790685602422889,
+     "max_drawdown": -0.2120474507443636,
+     "return_per_drawdown": 0.5088807040378774
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.004090752338602266,
+   "mean_gross_if_sold_next_open": 0.004090791039486965,
    "holdout": {
     "trades": 145,
     "excess": 0.005698714845721378,
@@ -1894,26 +1894,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.03790114374215863,
+    "mean_excess": -0.037901143625530265,
     "mean_net": -0.03488143152979095,
-    "band_lower": -0.06257349807405364,
+    "band_lower": -0.06257341889733918,
     "status": "too few",
-    "development_mean_excess": -0.0014961075143241603,
-    "development_sd": 0.030538695279864744,
+    "development_mean_excess": -0.0014960700704355094,
+    "development_sd": 0.030538674413451837,
     "last_signal": "2026-11-17"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 192,
-    "mean_net": 0.004001034175320516,
-    "median_net": 0.008575494070362844,
+    "mean_net": 0.004001069254970748,
+    "median_net": 0.008575556936670892,
     "win_rate": 0.5416666666666666,
-    "worst_net": -0.4521543225058289,
-    "mae_median": -0.044979482515494884,
-    "mae_worst": -0.4558693609849441,
-    "mean_gross": 0.004201874550230539,
-    "mean_gross_1x": 0.0019178589316936848,
-    "ratio_to_1x": 2.190919509663733
+    "worst_net": -0.45215432562365176,
+    "mae_median": -0.044979209555825905,
+    "mae_worst": -0.4558693640816246,
+    "mean_gross": 0.004201909636898104,
+    "mean_gross_1x": 0.0019178964002322652,
+    "ratio_to_1x": 2.1908950016222124
    },
    "filters": [],
    "ideas": [
@@ -1963,57 +1963,57 @@
    "trades": 192,
    "quarters": 67,
    "win_rate": 0.703125,
-   "mean_net": 0.005885204764172008,
-   "excess": 0.003370903012092804,
+   "mean_net": 0.005885209442257802,
+   "excess": 0.0033709077050799226,
    "excess_ci90": [
-    0.0011356949936405303,
-    0.005505807225584514
+    0.0011356954394898453,
+    0.005505803469049022
    ],
    "p": 0.008399160083991601,
    "q": 0.03153970317253989,
-   "best5_share": 0.16390494290229185,
+   "best5_share": 0.16390529513366578,
    "net_distribution": {
-    "net_p10": -0.015025928414076795,
-    "median_net": 0.01091937968609491,
-    "net_p90": 0.02416709650668967,
-    "worst_net": -0.11768814986286225,
-    "best_net": 0.049315723259194755
+    "net_p10": -0.015025846623244054,
+    "median_net": 0.010919247185259606,
+    "net_p90": 0.024166751173783575,
+    "worst_net": -0.11768830414164744,
+    "best_net": 0.04931564880580841
    },
    "inside_trades": {
-    "mae_median": -0.011800624653341085,
-    "mae_p10": -0.05161375569095877,
-    "mae_worst": -0.20862914216339368,
+    "mae_median": -0.011800771849054092,
+    "mae_p10": -0.051614326623327066,
+    "mae_worst": -0.2086292698444855,
     "trades_mae_below_5pct": 20,
     "trades_mae_below_10pct": 5,
-    "mfe_median": 0.014917702169179092
+    "mfe_median": 0.01491781056455277
    },
-   "mean_net_without_best3": 0.005323382512997462,
-   "profit_factor": 2.197873657653442,
+   "mean_net_without_best3": 0.005323386064231964,
+   "profit_factor": 2.197875408878823,
    "mean_net_at_cost_bp": {
-    "2": 0.005885204764172008,
-    "5": 0.005583378837557461,
-    "10": 0.005080335626533119,
-    "20": 0.004074249204484527
+    "2": 0.005885209442257802,
+    "5": 0.005583383514239558,
+    "10": 0.005080340300875706,
+    "20": 0.004074253874148093
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.563588924323495,
+    "fraction": 0.5635885327977052,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.11680094123814798,
-    "benchmark_annual_volatility": 0.11680094123814797,
+    "strategy_annual_volatility": 0.11680087152086631,
+    "benchmark_annual_volatility": 0.11680087152086631,
     "strategy": {
-     "cagr": 0.06672877854094628,
-     "max_drawdown": -0.1888113383800375,
-     "return_per_drawdown": 0.35341510268114984
+     "cagr": 0.06672883693738396,
+     "max_drawdown": -0.18881123109493048,
+     "return_per_drawdown": 0.3534156127811806
     },
     "benchmark": {
-     "cagr": 0.10567515455155929,
-     "max_drawdown": -0.20784535389935443,
-     "return_per_drawdown": 0.5084316419347563
+     "cagr": 0.10567507671448206,
+     "max_drawdown": -0.20784523539457433,
+     "return_per_drawdown": 0.5084315573261423
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.0063816048957555825,
+   "mean_gross_if_sold_next_open": 0.0063816176506807125,
    "holdout": {
     "trades": 143,
     "excess": 0.00892583717795749,
@@ -2023,26 +2023,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.011992429057535394,
+    "mean_excess": -0.011992428956046425,
     "mean_net": -0.009209511840467033,
-    "band_lower": -0.03886586830693438,
+    "band_lower": -0.03886584703128075,
     "status": "too few",
-    "development_mean_excess": 0.003370903012092804,
-    "development_sd": 0.021118385659513593,
+    "development_mean_excess": 0.0033709077050799226,
+    "development_sd": 0.021118377368180338,
     "last_signal": "2026-11-17"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 190,
-    "mean_net": 0.013926928214612538,
-    "median_net": 0.031443531997901175,
+    "mean_net": 0.013926917123823025,
+    "median_net": 0.03144359516298234,
     "win_rate": 0.6789473684210526,
-    "worst_net": -0.41837535458607333,
-    "mae_median": -0.0375805911618598,
-    "mae_worst": -0.4729707273130803,
-    "mean_gross": 0.014129754165445605,
-    "mean_gross_1x": 0.0059803482777319,
-    "ratio_to_1x": 2.3626975402182495
+    "worst_net": -0.41837543078421013,
+    "mae_median": -0.03758063334386619,
+    "mae_worst": -0.4729707963587251,
+    "mean_gross": 0.014129743072437487,
+    "mean_gross_1x": 0.005980358794638315,
+    "ratio_to_1x": 2.3626915303318414
    },
    "filters": [
     {
@@ -2051,10 +2051,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 44,
      "rest": 148,
-     "diff": 0.00039688383560520894,
+     "diff": 0.0003968485466845223,
      "ci90": [
-      -0.008668357484083206,
-      0.008525070971677786
+      -0.008668326037429196,
+      0.008525021421892903
      ],
      "p": 0.9277072292770723,
      "q": 0.941905809419058
@@ -2065,10 +2065,10 @@
      "group_label": "VIX 20 or higher",
      "group": 84,
      "rest": 108,
-     "diff": 0.003146543438049242,
+     "diff": 0.0031464769455568998,
      "ci90": [
-      -0.0024788631481903927,
-      0.008434658659719338
+      -0.0024788903440291017,
+      0.008434659840158187
      ],
      "p": 0.3291670832916708,
      "q": 0.6912508749125087
@@ -2079,10 +2079,10 @@
      "group_label": "VIX above VIX3M",
      "group": 35,
      "rest": 157,
-     "diff": -0.001111559167997071,
+     "diff": -0.0011115674762665986,
      "ci90": [
-      -0.010741568015519625,
-      0.007832664707830148
+      -0.010741593077789064,
+      0.007832617604393334
      ],
      "p": 0.8861113888611138,
      "q": 0.941905809419058
@@ -2093,10 +2093,10 @@
      "group_label": "a release within 5 sessions",
      "group": 98,
      "rest": 94,
-     "diff": -0.0006490684584787494,
+     "diff": -0.0006490626568196041,
      "ci90": [
-      -0.006004519581333332,
-      0.004523224335876991
+      -0.006004539560600584,
+      0.004523330368427891
      ],
      "p": 0.8555144485551445,
      "q": 0.941905809419058
@@ -2107,10 +2107,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.0029339230311155977,
+     "diff": 0.0029339276872772948,
      "ci90": [
-      0.0005728831225794868,
-      0.005111764075453431
+      0.0005728813873012665,
+      0.005111764095443808
      ],
      "p": 0.021397860213978603,
      "q": 0.1084891510848915
@@ -2178,57 +2178,57 @@
    "trades": 192,
    "quarters": 67,
    "win_rate": 0.6979166666666666,
-   "mean_net": 0.004647671798564731,
-   "excess": 0.0026354861433251255,
+   "mean_net": 0.004647696821455869,
+   "excess": 0.0026355112302480117,
    "excess_ci90": [
-    0.00013533437695416363,
-    0.004868020590595488
+    0.00013536209466871263,
+    0.004868060769347537
    ],
    "p": 0.04179582041795821,
    "q": 0.11145552111455521,
-   "best5_share": 0.23120518104186874,
+   "best5_share": 0.23120455582365082,
    "net_distribution": {
-    "net_p10": -0.0127154852957168,
-    "median_net": 0.008196538624174687,
-    "net_p90": 0.02099646178519097,
-    "worst_net": -0.1507676772925346,
-    "best_net": 0.06337429050660748
+    "net_p10": -0.012715469621148778,
+    "median_net": 0.008196566435182517,
+    "net_p90": 0.0209964169458444,
+    "worst_net": -0.15076769015680458,
+    "best_net": 0.0633743678211589
    },
    "inside_trades": {
-    "mae_median": -0.013141941783264277,
-    "mae_p10": -0.04771403693083102,
-    "mae_worst": -0.1973098629402772,
+    "mae_median": -0.013141886894884713,
+    "mae_p10": -0.04771404673090108,
+    "mae_worst": -0.19731012502963996,
     "trades_mae_below_5pct": 19,
     "trades_mae_below_10pct": 4,
-    "mfe_median": 0.012579479557643936
+    "mfe_median": 0.012579575385759822
    },
-   "mean_net_without_best3": 0.003970913702359834,
-   "profit_factor": 1.9349499280264026,
+   "mean_net_without_best3": 0.003970935370768871,
+   "profit_factor": 1.9349563169238406,
    "mean_net_at_cost_bp": {
-    "2": 0.004647671798564731,
-    "5": 0.004346217206106708,
-    "10": 0.0038437928853432123,
-    "20": 0.0028389442438163464
+    "2": 0.004647696821455869,
+    "5": 0.004346242221489473,
+    "10": 0.003843817888212033,
+    "20": 0.002838969221657266
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5403417972954891,
+    "fraction": 0.5403415932096818,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.11198309226921521,
-    "benchmark_annual_volatility": 0.1119830922692152,
+    "strategy_annual_volatility": 0.11198306092668113,
+    "benchmark_annual_volatility": 0.11198306092668114,
     "strategy": {
-     "cagr": 0.05165013194738921,
-     "max_drawdown": -0.22231283379734412,
-     "return_per_drawdown": 0.23233086036981754
+     "cagr": 0.05165042705408762,
+     "max_drawdown": -0.22231329360086205,
+     "return_per_drawdown": 0.2323317072834161
     },
     "benchmark": {
-     "cagr": 0.1014014763566522,
-     "max_drawdown": -0.19977682445023892,
-     "return_per_drawdown": 0.5075737720613815
+     "cagr": 0.10140143318686468,
+     "max_drawdown": -0.19977676856775417,
+     "return_per_drawdown": 0.5075736979521442
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.005126981422397054,
+   "mean_gross_if_sold_next_open": 0.005127014552755996,
    "holdout": {
     "trades": 143,
     "excess": 0.009058488404844944,
@@ -2238,26 +2238,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.01760774931278712,
+    "mean_excess": -0.0176077491363432,
     "mean_net": -0.015324880197401414,
-    "band_lower": -0.04066340391256322,
+    "band_lower": -0.04066340860937595,
     "status": "too few",
-    "development_mean_excess": 0.0026354861433251255,
-    "development_sd": 0.021649445027944175,
+    "development_mean_excess": 0.0026355112302480117,
+    "development_sd": 0.021649459919811983,
     "last_signal": "2026-11-17"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 190,
-    "mean_net": 0.011219283202082018,
-    "median_net": 0.023040785992793578,
+    "mean_net": 0.011219290657953901,
+    "median_net": 0.02304083632472209,
     "win_rate": 0.6789473684210526,
-    "worst_net": -0.47612727007172917,
-    "mae_median": -0.03963377564780679,
-    "mae_worst": -0.5253016425428166,
-    "mean_gross": 0.011421567515585112,
-    "mean_gross_1x": 0.004775684371575521,
-    "ratio_to_1x": 2.3916085375250797
+    "worst_net": -0.47612732946041103,
+    "mae_median": -0.039633603333869394,
+    "mae_worst": -0.52530169635686,
+    "mean_gross": 0.01142157497294847,
+    "mean_gross_1x": 0.004775710514626363,
+    "ratio_to_1x": 2.3915970069727015
    },
    "filters": [],
    "ideas": [
@@ -2307,57 +2307,57 @@
    "trades": 25,
    "quarters": 21,
    "win_rate": 0.88,
-   "mean_net": 0.031172614121740893,
-   "excess": 0.027663710057830585,
+   "mean_net": 0.031172597963310796,
+   "excess": 0.02766369397223676,
    "excess_ci90": [
-    0.019771937494883714,
-    0.03623885474474694
+    0.019771919813648984,
+    0.03623880639027963
    ],
    "p": 9.999000099990002e-05,
    "q": 0.0005999400059994001,
-   "best5_share": 0.43854383684842124,
+   "best5_share": 0.4385442810838527,
    "net_distribution": {
-    "net_p10": -0.0019114415978524356,
-    "median_net": 0.0312391284508291,
-    "net_p90": 0.06991835991813172,
-    "worst_net": -0.018087608073944716,
-    "best_net": 0.07637747986130416
+    "net_p10": -0.0019115128420755122,
+    "median_net": 0.03123871680938528,
+    "net_p90": 0.06991841147523564,
+    "worst_net": -0.018087540102611044,
+    "best_net": 0.0763774870494871
    },
    "inside_trades": {
-    "mae_median": -0.013796461059164766,
-    "mae_p10": -0.049116258963197754,
-    "mae_worst": -0.1724609740067481,
+    "mae_median": -0.01379666741488128,
+    "mae_p10": -0.04911643922807483,
+    "mae_worst": -0.17246124420961462,
     "trades_mae_below_5pct": 2,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.043168828186968655
+    "mfe_median": 0.04316898080622433
    },
-   "mean_net_without_best3": 0.02517167083067513,
-   "profit_factor": 27.711730548115135,
+   "mean_net_without_best3": 0.025171644684004936,
+   "profit_factor": 27.711564818123428,
    "mean_net_at_cost_bp": {
-    "2": 0.031172614121740893,
-    "5": 0.03086320045477101,
-    "10": 0.03034751100982107,
-    "20": 0.029316132119921366
+    "2": 0.031172597963310796,
+    "5": 0.030863184301189374,
+    "10": 0.030347494864320302,
+    "20": 0.02931611599058226
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.36042282987650587,
+    "fraction": 0.3604225790065315,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07469580035453117,
-    "benchmark_annual_volatility": 0.07469580035453117,
+    "strategy_annual_volatility": 0.0746957556690951,
+    "benchmark_annual_volatility": 0.0746957556690951,
     "strategy": {
-     "cagr": 0.04614841823974847,
-     "max_drawdown": -0.1197879870317361,
-     "return_per_drawdown": 0.3852508033841667
+     "cagr": 0.04614839272763649,
+     "max_drawdown": -0.11978764716854229,
+     "return_per_drawdown": 0.38525168344533295
     },
     "benchmark": {
-     "cagr": 0.06803663609504929,
-     "max_drawdown": -0.13580704611292693,
-     "return_per_drawdown": 0.5009801629767805
+     "cagr": 0.06803658591444672,
+     "max_drawdown": -0.13580695870981796,
+     "return_per_drawdown": 0.5009801158998204
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.03225339595604625,
+   "mean_gross_if_sold_next_open": 0.032253412125750835,
    "holdout": {
     "trades": 26,
     "excess": 0.01494618893256322,
@@ -2366,27 +2366,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.027663710057830585,
-    "development_sd": 0.026292301707692187,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 0.0779678035687573,
+    "mean_net": 0.08146664673791193,
+    "band_lower": -0.024920972047827387,
+    "status": "too few",
+    "development_mean_excess": 0.02766369397223676,
+    "development_sd": 0.026292333010032073,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 25,
-    "mean_net": 0.08276790725533294,
-    "median_net": 0.07213105319662416,
+    "mean_net": 0.0827678843972311,
+    "median_net": 0.07213098762323633,
     "win_rate": 0.8,
-    "worst_net": -0.10160929910386807,
-    "mae_median": -0.04631329754423885,
+    "worst_net": -0.10160954969934788,
+    "mae_median": -0.04631335923711721,
     "mae_worst": -0.28959947300598454,
-    "mean_gross": 0.08298450415616415,
-    "mean_gross_1x": 0.0313788898997208,
-    "ratio_to_1x": 2.6445965558807907
+    "mean_gross": 0.08298448129348975,
+    "mean_gross_1x": 0.03137887373805837,
+    "ratio_to_1x": 2.6445971893771536
    },
    "filters": [],
    "ideas": [
@@ -2437,57 +2437,57 @@
    "trades": 25,
    "quarters": 21,
    "win_rate": 0.8,
-   "mean_net": 0.02972971816160741,
-   "excess": 0.026722930764141024,
+   "mean_net": 0.029729751614962625,
+   "excess": 0.026722964340816578,
    "excess_ci90": [
-    0.015549957322112807,
-    0.03885620998125724
+    0.015549992318254106,
+    0.038856223316914025
    ],
    "p": 9.999000099990002e-05,
    "q": 0.0005999400059994001,
-   "best5_share": 0.5724782064613814,
+   "best5_share": 0.5724777653275571,
    "net_distribution": {
-    "net_p10": -0.015348007770422977,
-    "median_net": 0.03259875482107555,
-    "net_p90": 0.0653466445254868,
-    "worst_net": -0.05049185734318029,
-    "best_net": 0.12065037660857891
+    "net_p10": -0.015348012400413724,
+    "median_net": 0.032598828897042464,
+    "net_p90": 0.06534676744125742,
+    "worst_net": -0.05049219008017247,
+    "best_net": 0.12065029518442238
    },
    "inside_trades": {
     "mae_median": -0.0153428007573162,
-    "mae_p10": -0.04680279805019327,
-    "mae_worst": -0.10835533831878652,
+    "mae_p10": -0.0468027467224831,
+    "mae_worst": -0.10835509142546562,
     "trades_mae_below_5pct": 2,
     "trades_mae_below_10pct": 2,
-    "mfe_median": 0.03651955168966725
+    "mfe_median": 0.03651962604690184
    },
-   "mean_net_without_best3": 0.02024079446478437,
-   "profit_factor": 7.725623567390543,
+   "mean_net_without_best3": 0.020240824447171065,
+   "profit_factor": 7.725617216775231,
    "mean_net_at_cost_bp": {
-    "2": 0.02972971816160741,
-    "5": 0.02942073745001668,
-    "10": 0.028905769597365266,
-    "20": 0.027875833892062597
+    "2": 0.029729751614962625,
+    "5": 0.029420770893333822,
+    "10": 0.028905803023952407,
+    "20": 0.027875867285189676
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.34021159708768006,
+    "fraction": 0.34021132848786156,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.0705071250427304,
-    "benchmark_annual_volatility": 0.0705071250427304,
+    "strategy_annual_volatility": 0.07050707627317389,
+    "benchmark_annual_volatility": 0.07050707627317389,
     "strategy": {
-     "cagr": 0.04336138748994567,
-     "max_drawdown": -0.12266295563052954,
-     "return_per_drawdown": 0.3535002663767012
+     "cagr": 0.043361437528006475,
+     "max_drawdown": -0.12266235970769146,
+     "return_per_drawdown": 0.35350239169813985
     },
     "benchmark": {
-     "cagr": 0.06425943961317215,
-     "max_drawdown": -0.12845574771531054,
-     "return_per_drawdown": 0.5002457325271801
+     "cagr": 0.06425938627900618,
+     "max_drawdown": -0.12845565249389013,
+     "return_per_drawdown": 0.5002456881534475
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.030713019034078387,
+   "mean_gross_if_sold_next_open": 0.03071308328032943,
    "holdout": {
     "trades": 26,
     "excess": 0.011760498619227707,
@@ -2496,27 +2496,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.026722930764141024,
-    "development_sd": 0.03970546378078727,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 9.532035221610034e-05,
+    "mean_net": 0.0031074331551599332,
+    "band_lower": -0.05268797136398159,
+    "status": "too few",
+    "development_mean_excess": 0.026722964340816578,
+    "development_sd": 0.03970546785239908,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 25,
-    "mean_net": 0.0815239391138242,
-    "median_net": 0.09704133423847727,
+    "mean_net": 0.08152393062041106,
+    "median_net": 0.09704134088127914,
     "win_rate": 0.8,
-    "worst_net": -0.23024567041995925,
+    "worst_net": -0.230245910132166,
     "mae_median": -0.04761904761904767,
-    "mae_worst": -0.37346848480730555,
-    "mean_gross": 0.08174028717125843,
-    "mean_gross_1x": 0.029935705302667936,
-    "ratio_to_1x": 2.7305281884898016
+    "mae_worst": -0.37346868136429123,
+    "mean_gross": 0.08174027867614626,
+    "mean_gross_1x": 0.029935738762715124,
+    "ratio_to_1x": 2.73052485272064
    },
    "filters": [],
    "ideas": [
@@ -2567,57 +2567,57 @@
    "trades": 26,
    "quarters": 21,
    "win_rate": 1.0,
-   "mean_net": 0.02963794496202639,
-   "excess": 0.02778111346169359,
+   "mean_net": 0.029637908722261217,
+   "excess": 0.02778107718616078,
    "excess_ci90": [
-    0.02088264028700077,
-    0.03516561464361826
+    0.020882563517133742,
+    0.03516554759557707
    ],
    "p": 9.999000099990002e-05,
    "q": 0.0005999400059994001,
-   "best5_share": 0.39492861824095254,
+   "best5_share": 0.3949284342003117,
    "net_distribution": {
-    "net_p10": 0.0064033297678554035,
-    "median_net": 0.02590738760756406,
-    "net_p90": 0.0507348330907097,
-    "worst_net": 0.00011272987520438704,
-    "best_net": 0.10229449078008668
+    "net_p10": 0.006403522698151476,
+    "median_net": 0.025907661068637067,
+    "net_p90": 0.050734539964994774,
+    "worst_net": 0.00011255124173548126,
+    "best_net": 0.10229457092440186
    },
    "inside_trades": {
-    "mae_median": -0.013186578543803118,
-    "mae_p10": -0.04892697323626782,
-    "mae_worst": -0.1724609740067481,
+    "mae_median": -0.013186505663585701,
+    "mae_p10": -0.04892713493783274,
+    "mae_worst": -0.17246124420961462,
     "trades_mae_below_5pct": 2,
     "trades_mae_below_10pct": 1,
-    "mfe_median": 0.029892591180488592
+    "mfe_median": 0.029892442821537024
    },
-   "mean_net_without_best3": 0.024535641240270606,
+   "mean_net_without_best3": 0.024535618924132044,
    "profit_factor": null,
    "mean_net_at_cost_bp": {
-    "2": 0.02963794496202639,
-    "5": 0.029328991787902995,
-    "10": 0.02881406983103055,
-    "20": 0.02778422591728576
+    "2": 0.029637908722261217,
+    "5": 0.02932895555901189,
+    "10": 0.028814033620262965,
+    "20": 0.027784189742765194
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.3471204741757384,
+    "fraction": 0.3471202040946731,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.07193895471850434,
-    "benchmark_annual_volatility": 0.07193895471850434,
+    "strategy_annual_volatility": 0.0719389057820161,
+    "benchmark_annual_volatility": 0.0719389057820161,
     "strategy": {
-     "cagr": 0.045812387207532,
-     "max_drawdown": -0.11978798703173599,
-     "return_per_drawdown": 0.38244558859975425
+     "cagr": 0.045812330537742696,
+     "max_drawdown": -0.11978764716854229,
+     "return_per_drawdown": 0.3824462005943262
     },
     "benchmark": {
-     "cagr": 0.06555121883531556,
-     "max_drawdown": -0.1309723506456123,
-     "return_per_drawdown": 0.5004966201811969
+     "cagr": 0.06555116517078474,
+     "max_drawdown": -0.13097225534924328,
+     "return_per_drawdown": 0.5004965746065049
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.029165336842631825,
+   "mean_gross_if_sold_next_open": 0.029165286840683598,
    "holdout": {
     "trades": 23,
     "excess": 0.026413630108715665,
@@ -2627,26 +2627,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.06922888099874899,
+    "mean_excess": 0.06922888093556205,
     "mean_net": 0.06976712997343237,
-    "band_lower": -0.014953495153313123,
+    "band_lower": -0.014953520588736679,
     "status": "too few",
-    "development_mean_excess": 0.02778111346169359,
-    "development_sd": 0.021367304307503356,
+    "development_mean_excess": 0.02778107718616078,
+    "development_sd": 0.02136729888744873,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 26,
-    "mean_net": 0.0780581143056071,
-    "median_net": 0.07029059792090431,
+    "mean_net": 0.07805806732645873,
+    "median_net": 0.07029054059271622,
     "win_rate": 0.8846153846153846,
-    "worst_net": -0.02700394967912345,
-    "mae_median": -0.042215202299387855,
+    "worst_net": -0.027004303234912874,
+    "mae_median": -0.04221524154546974,
     "mae_worst": -0.28959947300598454,
-    "mean_gross": 0.07827376905941894,
-    "mean_gross_1x": 0.029843913744775328,
-    "ratio_to_1x": 2.622771588499248
+    "mean_gross": 0.07827372207087285,
+    "mean_gross_1x": 0.029843877497760723,
+    "ratio_to_1x": 2.622773199519599
    },
    "filters": [],
    "ideas": [
@@ -2698,57 +2698,57 @@
    "trades": 26,
    "quarters": 21,
    "win_rate": 0.9230769230769231,
-   "mean_net": 0.02814671279695885,
-   "excess": 0.02679166641437026,
+   "mean_net": 0.028146729707311583,
+   "excess": 0.026791683355709497,
    "excess_ci90": [
-    0.018537312084545128,
-    0.037033007879255224
+    0.018537286501679764,
+    0.03703303398993364
    ],
    "p": 9.999000099990002e-05,
    "q": 0.0005999400059994001,
-   "best5_share": 0.5468775280032605,
+   "best5_share": 0.546877702867506,
    "net_distribution": {
     "net_p10": 0.007106038271180504,
-    "median_net": 0.016961310545054564,
-    "net_p90": 0.0663784621291369,
-    "worst_net": -0.016332878068967327,
-    "best_net": 0.1400840601287625
+    "median_net": 0.016961355928357458,
+    "net_p90": 0.06637843455990045,
+    "worst_net": -0.016333044019233744,
+    "best_net": 0.14008422551339028
    },
    "inside_trades": {
-    "mae_median": -0.01455187388047774,
-    "mae_p10": -0.04028492145670759,
-    "mae_worst": -0.1164725543186943,
+    "mae_median": -0.014551916754952432,
+    "mae_p10": -0.04028497045705792,
+    "mae_worst": -0.11647270927318765,
     "trades_mae_below_5pct": 2,
     "trades_mae_below_10pct": 2,
-    "mfe_median": 0.02581385657560198
+    "mfe_median": 0.025813856575601868
    },
-   "mean_net_without_best3": 0.017794337483443227,
-   "profit_factor": 43.09503627611933,
+   "mean_net_without_best3": 0.017794330654431968,
+   "profit_factor": 43.09523397425986,
    "mean_net_at_cost_bp": {
-    "2": 0.02814671279695885,
-    "5": 0.027838207081976787,
-    "10": 0.027324030890339943,
-    "20": 0.026295678507066315
+    "2": 0.028146729707311583,
+    "5": 0.027838223987255387,
+    "10": 0.02732404778716168,
+    "20": 0.026295695386974308
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.3261125001018097,
+    "fraction": 0.3261122133276382,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.0675851588232304,
-    "benchmark_annual_volatility": 0.0675851588232304,
+    "strategy_annual_volatility": 0.06758510600132975,
+    "benchmark_annual_volatility": 0.06758510600132975,
     "strategy": {
-     "cagr": 0.043037921290574044,
-     "max_drawdown": -0.11978798703173599,
-     "return_per_drawdown": 0.3592841181910153
+     "cagr": 0.04303794555537621,
+     "max_drawdown": -0.11978764716854229,
+     "return_per_drawdown": 0.3592853401221032
     },
     "benchmark": {
-     "cagr": 0.06162135336647445,
-     "max_drawdown": -0.12330823613858277,
-     "return_per_drawdown": 0.4997342861771203
+     "cagr": 0.061621296738012976,
+     "max_drawdown": -0.12330813335333302,
+     "return_per_drawdown": 0.49973424349422574
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.027695213913404994,
+   "mean_gross_if_sold_next_open": 0.027695212865080174,
    "holdout": {
     "trades": 23,
     "excess": 0.02337425444927589,
@@ -2758,26 +2758,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.007795038933016833,
+    "mean_excess": -0.007795038933016831,
     "mean_net": -0.0077443783789014065,
-    "band_lower": -0.039249074466808954,
+    "band_lower": -0.03924915969574333,
     "status": "too few",
-    "development_mean_excess": 0.02679166641437026,
-    "development_sd": 0.03302037044058961,
+    "development_mean_excess": 0.026791683355709497,
+    "development_sd": 0.033020421525726415,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 26,
-    "mean_net": 0.07634894718839938,
-    "median_net": 0.050862627574221,
+    "mean_net": 0.07634892360261879,
+    "median_net": 0.050862525978604745,
     "win_rate": 0.9230769230769231,
-    "worst_net": -0.16632271276662902,
-    "mae_median": -0.045114820041708026,
-    "mae_worst": -0.3822740254742617,
-    "mean_gross": 0.07656426004040744,
-    "mean_gross_1x": 0.028352383273613543,
-    "ratio_to_1x": 2.700452350037988
+    "worst_net": -0.16632304277268095,
+    "mae_median": -0.04511472081781648,
+    "mae_worst": -0.3822741562414771,
+    "mean_gross": 0.07656423644990876,
+    "mean_gross_1x": 0.028352400187349018,
+    "ratio_to_1x": 2.7004499070266403
    },
    "filters": [
     {
@@ -2786,10 +2786,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 14,
      "rest": 12,
-     "diff": -0.027231848946230063,
+     "diff": -0.02723194730103295,
      "ci90": [
-      -0.0496185900295437,
-      -0.0063566966093135235
+      -0.049618829030835004,
+      -0.006356741673899223
      ],
      "p": 0.030996900309969003,
      "q": 0.1084891510848915
@@ -2800,10 +2800,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 17,
      "rest": 9,
-     "diff": 0.014186120898343292,
+     "diff": 0.014186153324425046,
      "ci90": [
-      0.0007525874468045574,
-      0.03181423716390144
+      0.0007525156074848315,
+      0.03181431569075116
      ],
      "p": 0.0788,
      "q": 0.20684999999999998
@@ -2836,10 +2836,10 @@
      "group_label": "a release within 5 sessions",
      "group": 13,
      "rest": 13,
-     "diff": 0.0014313994720475745,
+     "diff": 0.0014314297278390682,
      "ci90": [
-      -0.015701705686732126,
-      0.02129292954545841
+      -0.015701675276300266,
+      0.021293012085294622
      ],
      "p": 0.9419058094190581,
      "q": 0.941905809419058
@@ -2850,10 +2850,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.024971128067053476,
+     "diff": 0.024971148586896016,
      "ci90": [
-      0.01688259235500261,
-      0.03517774008620403
+      0.016882615193362045,
+      0.03517776825696711
      ],
      "p": 9.999000099990002e-05,
      "q": 0.0020997900209979003
@@ -2922,57 +2922,57 @@
    "trades": 97,
    "quarters": 49,
    "win_rate": 0.5670103092783505,
-   "mean_net": 0.006262336869316885,
-   "excess": 0.002748449753345694,
+   "mean_net": 0.006262336277180621,
+   "excess": 0.0027484492371595798,
    "excess_ci90": [
-    -0.0021785440679267386,
-    0.007305055428628187
+    -0.002178547559558278,
+    0.0073050018726719705
    ],
    "p": 0.17228277172282772,
    "q": 0.2584241575842416,
-   "best5_share": 0.5821065578997636,
+   "best5_share": 0.5821049559207252,
    "net_distribution": {
-    "net_p10": -0.030569715252102614,
-    "median_net": 0.005815740758209786,
-    "net_p90": 0.04377284131277826,
-    "worst_net": -0.12555613040619962,
-    "best_net": 0.09364128594710386
+    "net_p10": -0.03056978883921173,
+    "median_net": 0.00581564711054372,
+    "net_p90": 0.043773038919577234,
+    "worst_net": -0.1255557923117827,
+    "best_net": 0.09364076093773299
    },
    "inside_trades": {
-    "mae_median": -0.019918942835790876,
-    "mae_p10": -0.05590102329684125,
-    "mae_worst": -0.20862914216339368,
+    "mae_median": -0.01991887754409416,
+    "mae_p10": -0.05590096952962559,
+    "mae_worst": -0.2086292698444855,
     "trades_mae_below_5pct": 12,
     "trades_mae_below_10pct": 5,
     "mfe_median": 0.024312098538027627
    },
-   "mean_net_without_best3": 0.003894146798935547,
-   "profit_factor": 1.6218375078786178,
+   "mean_net_without_best3": 0.0038941516966373583,
+   "profit_factor": 1.6218373768363172,
    "mean_net_at_cost_bp": {
-    "2": 0.006262336869316885,
-    "5": 0.005960397780438352,
-    "10": 0.005457165965640677,
-    "20": 0.0044507023360454215
+    "2": 0.006262336277180621,
+    "5": 0.005960397188479763,
+    "10": 0.00545716537397821,
+    "20": 0.004450701744975232
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5213247115008482,
+    "fraction": 0.521324599131125,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.108041897855065,
-    "benchmark_annual_volatility": 0.108041897855065,
+    "strategy_annual_volatility": 0.10804188513473176,
+    "benchmark_annual_volatility": 0.10804188513473177,
     "strategy": {
-     "cagr": 0.033289336041601114,
-     "max_drawdown": -0.192336202810364,
-     "return_per_drawdown": 0.17307888767266089
+     "cagr": 0.03328933951214208,
+     "max_drawdown": -0.19233627886351934,
+     "return_per_drawdown": 0.17307883727834827
     },
     "benchmark": {
-     "cagr": 0.09789867015984455,
-     "max_drawdown": -0.1931424687098071,
-     "return_per_drawdown": 0.5068728323387822
+     "cagr": 0.09789864409528226,
+     "max_drawdown": -0.19314244311515838,
+     "return_per_drawdown": 0.5068727645580812
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.008645267586020994,
+   "mean_gross_if_sold_next_open": 0.008645260640660617,
    "holdout": {
     "trades": 66,
     "excess": 0.009174366726560973,
@@ -2981,27 +2981,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.002748449753345694,
-    "development_sd": 0.03360987368040737,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 0.0779678035687573,
+    "mean_net": 0.08146664673791193,
+    "band_lower": -0.06447122689852129,
+    "status": "too few",
+    "development_mean_excess": 0.0027484492371595798,
+    "development_sd": 0.03360983806784044,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 96,
-    "mean_net": 0.01645799489702292,
-    "median_net": 0.015344263378622158,
+    "mean_net": 0.01645799777611803,
+    "median_net": 0.01534437815355183,
     "win_rate": 0.5625,
-    "worst_net": -0.3917596207809324,
-    "mae_median": -0.060246781362503166,
-    "mae_worst": -0.3958842064191471,
-    "mean_gross": 0.01666132716245539,
-    "mean_gross_1x": 0.006854117883630834,
-    "ratio_to_1x": 2.430849227476283
+    "worst_net": -0.39175963497451094,
+    "mae_median": -0.06024683328167668,
+    "mae_worst": -0.3958842205164764,
+    "mean_gross": 0.016661330042126433,
+    "mean_gross_1x": 0.006854119201921107,
+    "ratio_to_1x": 2.4308491800750285
    },
    "filters": [],
    "ideas": [
@@ -3052,57 +3052,57 @@
    "trades": 97,
    "quarters": 49,
    "win_rate": 0.5876288659793815,
-   "mean_net": 0.005600671805085381,
-   "excess": 0.0025890576329927516,
+   "mean_net": 0.005600720738559267,
+   "excess": 0.002589106692883647,
    "excess_ci90": [
-    -0.002929997942738956,
-    0.007309197629625224
+    -0.002929954614356987,
+    0.007309218499167058
    ],
    "p": 0.20737926207379262,
    "q": 0.2682931706829317,
-   "best5_share": 0.7038513194977891,
+   "best5_share": 0.703844957150903,
    "net_distribution": {
-    "net_p10": -0.03175604597381121,
-    "median_net": 0.007334022288666198,
-    "net_p90": 0.043958575089693246,
-    "worst_net": -0.1583406724764902,
-    "best_net": 0.10487590007942371
+    "net_p10": -0.031756227074975336,
+    "median_net": 0.00733445579842118,
+    "net_p90": 0.04395845425176749,
+    "worst_net": -0.1583402126369562,
+    "best_net": 0.10487555720502217
    },
    "inside_trades": {
-    "mae_median": -0.019391582001481944,
-    "mae_p10": -0.05844262124263254,
-    "mae_worst": -0.1973098629402772,
+    "mae_median": -0.019391582001481833,
+    "mae_p10": -0.05844258220969499,
+    "mae_worst": -0.19731012502963996,
     "trades_mae_below_5pct": 12,
     "trades_mae_below_10pct": 4,
-    "mfe_median": 0.022782920823527064
+    "mfe_median": 0.02278253413430753
    },
-   "mean_net_without_best3": 0.0029601109383141965,
-   "profit_factor": 1.5130223056741412,
+   "mean_net_without_best3": 0.00296016298592813,
+   "profit_factor": 1.5130280709009052,
    "mean_net_at_cost_bp": {
-    "2": 0.005600671805085381,
-    "5": 0.005298931255433956,
-    "10": 0.004796030339348154,
-    "20": 0.0037902285071766276
+    "2": 0.005600720738559267,
+    "5": 0.005298980174224857,
+    "10": 0.004796079233667405,
+    "20": 0.00379027735255263
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.5108622329556292,
+    "fraction": 0.5108620055526609,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.10587360233145729,
-    "benchmark_annual_volatility": 0.1058736023314573,
+    "strategy_annual_volatility": 0.10587356555898224,
+    "benchmark_annual_volatility": 0.10587356555898222,
     "strategy": {
-     "cagr": 0.028909007460329983,
-     "max_drawdown": -0.23659095069822678,
-     "return_per_drawdown": 0.12218982752727343
+     "cagr": 0.02890930578978801,
+     "max_drawdown": -0.2365908848239595,
+     "return_per_drawdown": 0.12219112249949356
     },
     "benchmark": {
-     "cagr": 0.09596901457198115,
-     "max_drawdown": -0.18947951588930922,
-     "return_per_drawdown": 0.5064875436352954
+     "cagr": 0.09596896740408334,
+     "max_drawdown": -0.18947944909357894,
+     "return_per_drawdown": 0.5064874732493378
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.007963737973962017,
+   "mean_gross_if_sold_next_open": 0.007963780900464998,
    "holdout": {
     "trades": 66,
     "excess": 0.009744129121147325,
@@ -3111,27 +3111,27 @@
    },
    "forward": {
     "since": "2026-11-13",
-    "trades": 0,
-    "mean_excess": null,
-    "mean_net": null,
-    "band_lower": null,
-    "status": "none yet",
-    "development_mean_excess": 0.0025890576329927516,
-    "development_sd": 0.035740965290265055,
-    "last_signal": null
+    "trades": 1,
+    "mean_excess": 9.532035221610034e-05,
+    "mean_net": 0.0031074331551599332,
+    "band_lower": -0.068892737124715,
+    "status": "too few",
+    "development_mean_excess": 0.002589106692883647,
+    "development_sd": 0.03574092190879932,
+    "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 96,
-    "mean_net": 0.01636136332364277,
-    "median_net": 0.017938338165012113,
+    "mean_net": 0.016361379219794827,
+    "median_net": 0.01793840224623966,
     "win_rate": 0.5729166666666666,
-    "worst_net": -0.4521543225058289,
-    "mae_median": -0.05979280177775398,
-    "mae_worst": -0.4558693609849441,
-    "mean_gross": 0.016564676258894528,
-    "mean_gross_1x": 0.006246769790119409,
-    "ratio_to_1x": 2.651718698693695
+    "worst_net": -0.45215432562365176,
+    "mae_median": -0.05979268162339907,
+    "mae_worst": -0.4558693640816246,
+    "mean_gross": 0.01656469215822644,
+    "mean_gross_1x": 0.006246819136938558,
+    "ratio_to_1x": 2.6517002965999854
    },
    "filters": [],
    "ideas": [
@@ -3181,57 +3181,57 @@
    "trades": 104,
    "quarters": 49,
    "win_rate": 0.7980769230769231,
-   "mean_net": 0.008370165780865881,
-   "excess": 0.005938439117256173,
+   "mean_net": 0.008370132342098238,
+   "excess": 0.005938405690630124,
    "excess_ci90": [
-    0.002593745356859934,
-    0.008803952581281613
+    0.002593707315952346,
+    0.008803851793541623
    ],
    "p": 0.004399560043995601,
    "q": 0.021117888211178885,
-   "best5_share": 0.2068141479451419,
+   "best5_share": 0.2068145790966759,
    "net_distribution": {
-    "net_p10": -0.015039410021203535,
-    "median_net": 0.012291886881456104,
-    "net_p90": 0.027289283402988997,
-    "worst_net": -0.11768814986286225,
-    "best_net": 0.046525070649253486
+    "net_p10": -0.01503914208184197,
+    "median_net": 0.012291978220515754,
+    "net_p90": 0.027289460605066054,
+    "worst_net": -0.11768830414164744,
+    "best_net": 0.046524808177762056
    },
    "inside_trades": {
-    "mae_median": -0.016536524094845517,
-    "mae_p10": -0.05363298046849391,
-    "mae_worst": -0.20862914216339368,
+    "mae_median": -0.016536661895663607,
+    "mae_p10": -0.053632960463716836,
+    "mae_worst": -0.2086292698444855,
     "trades_mae_below_5pct": 14,
     "trades_mae_below_10pct": 5,
-    "mfe_median": 0.01883290740303112
+    "mfe_median": 0.018832715214203044
    },
-   "mean_net_without_best3": 0.007475868236126325,
-   "profit_factor": 2.80589883414347,
+   "mean_net_without_best3": 0.007475833341662557,
+   "profit_factor": 2.80589174949142,
    "mean_net_at_cost_bp": {
-    "2": 0.008370165780865881,
-    "5": 0.008067594216818842,
-    "10": 0.007563308276740331,
-    "20": 0.006554736396583421
+    "2": 0.008370132342098238,
+    "5": 0.008067560788084847,
+    "10": 0.007563274864729067,
+    "20": 0.006554703018017623
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.49517882461973073,
+    "fraction": 0.4951785046497667,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.10262329563379818,
-    "benchmark_annual_volatility": 0.10262329563379818,
+    "strategy_annual_volatility": 0.10262323935936477,
+    "benchmark_annual_volatility": 0.10262323935936477,
     "strategy": {
-     "cagr": 0.05127192544133363,
-     "max_drawdown": -0.17054545412142785,
-     "return_per_drawdown": 0.3006349580260766
+     "cagr": 0.051271713133742125,
+     "max_drawdown": -0.17054500094996106,
+     "return_per_drawdown": 0.3006345119947876
     },
     "benchmark": {
-     "cagr": 0.09307310816807135,
-     "max_drawdown": -0.18397150035584642,
-     "return_per_drawdown": 0.5059104697632237
+     "cagr": 0.09307304404877637,
+     "max_drawdown": -0.18397139955481412,
+     "return_per_drawdown": 0.5059103984314982
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.008594095129905792,
+   "mean_gross_if_sold_next_open": 0.008594084803416049,
    "holdout": {
     "trades": 63,
     "excess": 0.014633278069833788,
@@ -3241,26 +3241,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": 0.06922888099874899,
+    "mean_excess": 0.06922888093556205,
     "mean_net": 0.06976712997343237,
-    "band_lower": -0.039567249494528896,
+    "band_lower": -0.039567236035855935,
     "status": "too few",
-    "development_mean_excess": 0.005938439117256173,
-    "development_sd": 0.022752844305892535,
+    "development_mean_excess": 0.005938405690630124,
+    "development_sd": 0.02275282086324303,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 102,
-    "mean_net": 0.02036419045594566,
-    "median_net": 0.03545919415032073,
+    "mean_net": 0.02036417970389617,
+    "median_net": 0.035458975468643184,
     "win_rate": 0.7647058823529411,
-    "worst_net": -0.41837535458607333,
-    "mae_median": -0.050790295158655296,
-    "mae_worst": -0.4729707273130803,
-    "mean_gross": 0.020568304116769003,
-    "mean_gross_1x": 0.0085975571024475,
-    "ratio_to_1x": 2.392342833165219
+    "worst_net": -0.41837543078421013,
+    "mae_median": -0.0507901064064758,
+    "mae_worst": -0.4729707963587251,
+    "mean_gross": 0.02056829336256865,
+    "mean_gross_1x": 0.008597526826199608,
+    "ratio_to_1x": 2.392350006968285
    },
    "filters": [],
    "ideas": [
@@ -3311,57 +3311,57 @@
    "trades": 104,
    "quarters": 49,
    "win_rate": 0.7403846153846154,
-   "mean_net": 0.00788875476616825,
-   "excess": 0.00595941129544912,
+   "mean_net": 0.007888763078527762,
+   "excess": 0.005959419671644434,
    "excess_ci90": [
-    0.0019524336155591477,
-    0.009249986395374984
+    0.0019524190140690993,
+    0.009250030036844957
    ],
    "p": 0.010798920107989201,
    "q": 0.0323967603239676,
-   "best5_share": 0.3248813738273271,
+   "best5_share": 0.324881881658464,
    "net_distribution": {
-    "net_p10": -0.012692105133259612,
-    "median_net": 0.011303517447767808,
-    "net_p90": 0.025948640282810277,
-    "worst_net": -0.1507676772925346,
+    "net_p10": -0.01269222766894541,
+    "median_net": 0.011303739592836481,
+    "net_p90": 0.0259486121270861,
+    "worst_net": -0.15076769015680458,
     "best_net": 0.06768879734763944
    },
    "inside_trades": {
-    "mae_median": -0.014276707360600771,
-    "mae_p10": -0.055008859376366445,
-    "mae_worst": -0.1973098629402772,
+    "mae_median": -0.014276707001263433,
+    "mae_p10": -0.05500876835779569,
+    "mae_worst": -0.19731012502963996,
     "trades_mae_below_5pct": 13,
     "trades_mae_below_10pct": 4,
-    "mfe_median": 0.01594643211826563
+    "mfe_median": 0.01594658636897106
    },
-   "mean_net_without_best3": 0.006258333983122501,
-   "profit_factor": 2.5981028699834474,
+   "mean_net_without_best3": 0.0062583426255921875,
+   "profit_factor": 2.5981078687766312,
    "mean_net_at_cost_bp": {
-    "2": 0.00788875476616825,
-    "5": 0.007586327654316069,
-    "10": 0.007082282467895647,
-    "20": 0.006074192095054899
+    "2": 0.007888763078527762,
+    "5": 0.00758633596418137,
+    "10": 0.007082290773603922,
+    "20": 0.006074200392449171
    },
    "account_comparison": {
     "status": "ok",
-    "fraction": 0.48771824516930223,
+    "fraction": 0.48771795190986983,
     "sessions": 4243,
-    "strategy_annual_volatility": 0.10107712844636095,
-    "benchmark_annual_volatility": 0.10107712844636095,
+    "strategy_annual_volatility": 0.10107707755631737,
+    "benchmark_annual_volatility": 0.10107707755631737,
     "strategy": {
-     "cagr": 0.04770335620524402,
-     "max_drawdown": -0.1743449500806329,
-     "return_per_drawdown": 0.27361478599283584
+     "cagr": 0.04770340992257527,
+     "max_drawdown": -0.17434505210639584,
+     "return_per_drawdown": 0.27361493398426806
     },
     "benchmark": {
-     "cagr": 0.09169414726643299,
-     "max_drawdown": -0.1813441233111972,
-     "return_per_drawdown": 0.5056361661584171
+     "cagr": 0.09169408814649094,
+     "max_drawdown": -0.1813440311981367,
+     "return_per_drawdown": 0.5056360969846638
     },
     "note": "Retrospective equal account volatility, including cash days. Fraction is fitted to this sample, not a live allocation. Cash earns zero; no financing or benchmark rebalancing costs. Registered Lead verdicts retain their original benchmark."
    },
-   "mean_gross_if_sold_next_open": 0.008092832317151048,
+   "mean_gross_if_sold_next_open": 0.00809286423721307,
    "holdout": {
     "trades": 63,
     "excess": 0.014407217788689239,
@@ -3371,26 +3371,26 @@
    "forward": {
     "since": "2026-11-13",
     "trades": 1,
-    "mean_excess": -0.007795038933016833,
+    "mean_excess": -0.007795038933016831,
     "mean_net": -0.0077443783789014065,
-    "band_lower": -0.045267680611469706,
+    "band_lower": -0.04526766960448153,
     "status": "too few",
-    "development_mean_excess": 0.00595941129544912,
-    "development_sd": 0.025613545953459414,
+    "development_mean_excess": 0.005959419671644434,
+    "development_sd": 0.025613544638062983,
     "last_signal": "2026-11-20"
    },
    "leveraged": {
     "instrument": "TQQQ",
     "trades": 102,
-    "mean_net": 0.021012499559031134,
-    "median_net": 0.030819522111229514,
+    "mean_net": 0.021012498991847678,
+    "median_net": 0.030819507477059083,
     "win_rate": 0.7450980392156863,
-    "worst_net": -0.47612727007172917,
-    "mae_median": -0.04157072548129476,
-    "mae_worst": -0.5253016425428166,
-    "mean_gross": 0.021216742907612635,
-    "mean_gross_1x": 0.008247480759308869,
-    "ratio_to_1x": 2.572511961748496
+    "worst_net": -0.47612732946041103,
+    "mae_median": -0.041570725481294646,
+    "mae_worst": -0.52530169635686,
+    "mean_gross": 0.021216742340315717,
+    "mean_gross_1x": 0.008247498033685545,
+    "ratio_to_1x": 2.572506504840551
    },
    "filters": [
     {
@@ -3399,10 +3399,10 @@
      "group_label": "gap up 0.5% or more",
      "group": 29,
      "rest": 75,
-     "diff": -0.01270334415269433,
+     "diff": -0.012703430434147218,
      "ci90": [
-      -0.02529657119087609,
-      -0.002428111478986508
+      -0.02529665316506656,
+      -0.0024282819593042385
      ],
      "p": 0.029797020297970205,
      "q": 0.1084891510848915
@@ -3413,10 +3413,10 @@
      "group_label": "SPY below its 200-day average",
      "group": 30,
      "rest": 74,
-     "diff": -0.00266751504093365,
+     "diff": -0.0026675178946517194,
      "ci90": [
-      -0.016879548533555975,
-      0.009656944598343634
+      -0.016879523008147077,
+      0.009657017574608098
      ],
      "p": 0.7483251674832517,
      "q": 0.941905809419058
@@ -3427,10 +3427,10 @@
      "group_label": "VIX 20 or higher",
      "group": 60,
      "rest": 44,
-     "diff": 0.001976907933366966,
+     "diff": 0.001976916429989874,
      "ci90": [
-      -0.00603167758252679,
-      0.009337136526518925
+      -0.006031707663238937,
+      0.009337190960380463
      ],
      "p": 0.642935706429357,
      "q": 0.941905809419058
@@ -3441,10 +3441,10 @@
      "group_label": "VIX above VIX3M",
      "group": 38,
      "rest": 66,
-     "diff": 0.003917467585095117,
+     "diff": 0.003917395493692612,
      "ci90": [
-      -0.0075852172014463665,
-      0.015072394717198206
+      -0.007585312890467643,
+      0.015072302834518466
      ],
      "p": 0.5475452454754525,
      "q": 0.941905809419058
@@ -3455,10 +3455,10 @@
      "group_label": "a release within 5 sessions",
      "group": 51,
      "rest": 53,
-     "diff": -0.0011678275690879128,
+     "diff": -0.0011679874443220823,
      "ci90": [
-      -0.009697992086968126,
-      0.006339624094277567
+      -0.00969809797699375,
+      0.006339411073563027
      ],
      "p": 0.8115188481151885,
      "q": 0.941905809419058
@@ -3469,10 +3469,10 @@
      "group_label": null,
      "group": null,
      "rest": null,
-     "diff": 0.004971494605358387,
+     "diff": 0.004971503880848826,
      "ci90": [
-      0.0009030141508496012,
-      0.008318172357127703
+      0.000903005616624729,
+      0.008318177795227815
      ],
      "p": 0.025097490250974904,
      "q": 0.1084891510848915
