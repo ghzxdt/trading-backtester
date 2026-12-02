@@ -1,10 +1,10 @@
 {
  "kind": "trade_simulation",
  "schema": 1,
- "generated_at": "2026-12-01T21:53:01+00:00",
- "code": "f79d0ae",
- "data_fingerprint": "2bc28890a549569f",
- "report": "2026-12-01-215301-trade-simulation.md",
+ "generated_at": "2026-12-02T02:32:30+00:00",
+ "code": "9e4a051",
+ "data_fingerprint": "d826604f893efda9",
+ "report": "2026-12-02-023230-trade-simulation.md",
  "verdict_definition": "v3, registered 2026-11-18: v2's tests and thresholds on a development window fixed at 2010-01-01 to 2026-11-13, so a verdict no longer moves as data is added. Lead: the average trade beats the average of every possible trade of the same length (development p < 0.05 by resampling the rule's trades by calendar quarter, q < 0.10 across the run's strategy-and-entry tests; 1993-2009 p < 0.10), and CAGR is above buy-and-hold scaled to the same time in the market and volatility in a trade, in both periods. Trades signalled after 2026-11-13 are kept apart as the forward record; from 5 forward trades, a Lead whose forward mean excess falls below its development mean minus 2 standard errors is labelled 'Forward below band'. 1993-2009 also helped choose these signals, so it can remove a Lead but not confirm one.",
  "verdict_version": "v3",
  "verdict_parameters": {
@@ -58,7 +58,7 @@
   },
   "verdict_cost": "etf"
  },
- "trade_list": "exports/trades/2026-12-01-215301-trade-simulation.csv",
+ "trade_list": "exports/trades/2026-12-02-023230-trade-simulation.csv",
  "trade_list_sha256": "77952b7fb8868b97c57011edd6bbe6b2cd3e8155ad8e66dfa2520d533b737adc",
  "periods": {
   "development": {
